@@ -1,4 +1,4 @@
-Chaque application que vous installez peut en apprendre étonnamment beaucoup sur votre téléphone sans rien demander : son modèle et ses réglages, votre langue et votre fuseau horaire, le niveau de batterie, votre réseau, les appareils de votre Wi-Fi, et bien plus encore. Glimpse lit ces valeurs avec les mêmes API Android publiques que n'importe quelle application peut utiliser, vous montre ce qu'elles révèlent et explique comment elles peuvent former une empreinte qui permet de reconnaître votre téléphone.
+Chaque application que vous installez peut en apprendre étonnamment beaucoup sur votre téléphone sans rien demander : son modèle et ses réglages, votre langue et votre fuseau horaire, le niveau de batterie, votre réseau, et bien plus encore. Glimpse lit ces valeurs avec les mêmes API Android publiques que n'importe quelle application peut utiliser, vous montre ce qu'elles révèlent et explique comment elles peuvent former une empreinte qui permet de reconnaître votre téléphone.
 
 Glimpse classe ce qu'il trouve en trois groupes :
 

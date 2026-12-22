@@ -13,11 +13,13 @@ import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 
 private data class Nav(val depth: Int, val screen: Screen)
 
@@ -29,7 +31,9 @@ fun GlimpseRoot(vm: AppViewModel) {
 
     // Hoisted so the home list keeps its scroll position while a detail screen is open.
     val homeList = rememberLazyListState()
-    val homeBar = rememberTopAppBarState()
+    // The bar saves its scroll offset in pixels. After a change of display size the offset can be larger
+    // than the bar, which crashes the layout. A new density therefore starts with a new state.
+    val homeBar = key(LocalDensity.current.density) { rememberTopAppBarState() }
 
     val language = LocalConfiguration.current.locales[0].toLanguageTag()
     LaunchedEffect(language) { vm.syncLanguage(language) }

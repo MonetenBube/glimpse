@@ -39,7 +39,7 @@ Glimpse doesn't upload anything. It uses the network only to talk to devices on 
 
 ## Build
 
-Requirements: JDK 17 and the Android SDK (platform 35). The path to this folder must not contain a colon, because Java uses it to separate paths and the build then can't start.
+Requirements: JDK 17 and the Android SDK (platform 36). The path to this folder must not contain a colon, because Java uses it to separate paths and the build then can't start.
 
 ```bash
 ./gradlew assembleRelease

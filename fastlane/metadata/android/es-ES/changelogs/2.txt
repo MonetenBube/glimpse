@@ -1,0 +1,1 @@
+Lista para Android 16. «Red local» explica ahora qué cambia con Android 17: las apps más nuevas tienen que pedir permiso antes de explorar tu red. Se ha corregido un cierre inesperado al cambiar el tamaño de visualización con la página de inicio desplazada hacia abajo.

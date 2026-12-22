@@ -1,0 +1,1 @@
+Prêt pour Android 16. « Réseau local » explique maintenant ce qui change avec Android 17 : les applications récentes doivent demander l'autorisation avant d'explorer votre réseau. Correction d'un plantage lorsque la taille d'affichage changeait alors que la page d'accueil était défilée vers le bas.

@@ -140,14 +140,14 @@
 
     <!-- Signal name: number of devices and services that answered a local network scan -->
     <string name="net_localnet_total_name">Devices and services found</string>
-    <string name="net_localnet_total_why">Found by asking the network who\'s out there for a few seconds, the same way your TV remote app does. On Android, apps can do this without a prompt.</string>
+    <string name="net_localnet_total_why">Found by asking the network who\'s out there for a few seconds, the same way your TV remote app does. Up to Android 16, any app can do this without a prompt.</string>
     <!-- Signal name: result of the local network scan when nothing was found -->
     <string name="net_localnet_none_name">Result</string>
     <string name="net_localnet_none_why">Some networks block discovery, and mobile data has nothing to find.</string>
     <string name="net_localnet_none_value">Nothing answered. Try again on your home Wi-Fi.</string>
     <!-- Signal name for the user's router. %1$s is the name the router reports, such as FRITZ!Box 7590. -->
     <string name="net_localnet_upnp_router_name">Your router: %1$s</string>
-    <string name="net_localnet_upnp_why">This device answered a UPnP search and described itself. Names, models, and serial numbers come straight from the device, and any app on your Wi-Fi can ask.</string>
+    <string name="net_localnet_upnp_why">This device answered a UPnP search and described itself. Names, models, and serial numbers come straight from the device, and any app with access to your network can ask.</string>
     <!-- Entry label: kind of device -->
     <string name="net_localnet_upnp_type_label">Type</string>
     <!-- Entry label: the device manufacturer -->

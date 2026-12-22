@@ -129,4 +129,6 @@
     <string name="ui_tip_webview">Apri i link nel tuo browser invece che dentro un\'app. Un\'app può osservare ciò che fai nel suo browser integrato.</string>
     <string name="ui_tip_reinstall">Se non ti fidi di un\'app, usa il suo sito web. I browser non passano questi ID ai siti.</string>
     <string name="ui_tip_local_network">Se il tuo router ha una rete per gli ospiti, collega lì i tuoi dispositivi smart per la casa. Le app sulla tua rete Wi-Fi principale di solito non potranno più vederli.</string>
+    <string name="ui_tip_local_network_before_17">Android 17 inizia a colmare questa lacuna: le app create per questa versione devono chiedere il permesso prima di esplorare la tua rete. Quelle create per versioni precedenti possono ancora farlo senza chiedere.</string>
+    <string name="ui_tip_local_network_since_17">Sulla tua versione di Android, le app più recenti devono chiedere il permesso prima di esplorare la tua rete. Quelle create per versioni precedenti, come Glimpse, possono ancora farlo senza chiedere, a meno che tu non tolga loro l\'autorizzazione Dispositivi nelle vicinanze nella gestione autorizzazioni.</string>
 </resources>

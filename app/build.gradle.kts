@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "app.glimpse"
-    compileSdk = 35
+    compileSdk = 36
 
     // Lists the translated languages so Android 13+ offers them under Settings > Apps > Glimpse > Language.
     androidResources {
@@ -17,9 +17,9 @@ android {
         // The ID can't change once people have installed the app.
         applicationId = "io.github.monetenbube.glimpse"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 36
+        versionCode = 2
+        versionName = "1.1"
     }
 
     // Leaves out the encrypted dependency list only Google can read. F-Droid rejects APKs that have it.

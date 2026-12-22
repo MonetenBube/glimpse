@@ -128,4 +128,6 @@
     <string name="ui_tip_webview">Öffne Links in deinem Browser statt in einer App. In ihrem eingebauten Browser kann eine App mitverfolgen, was du tust.</string>
     <string name="ui_tip_reinstall">Wenn du einer App nicht vertraust, nutz stattdessen ihre Website. Browser geben diese IDs nicht an Websites weiter.</string>
     <string name="ui_tip_local_network">Wenn dein Router ein Gastnetz hat, verbinde deine Smart-Home-Geräte damit. Apps in deinem Haupt-WLAN sehen sie dann meist nicht mehr.</string>
+    <string name="ui_tip_local_network_before_17">Android 17 beginnt, diese Lücke zu schließen: Apps, die dafür entwickelt wurden, müssen fragen, bevor sie sich in deinem Netzwerk umsehen können. Apps für ältere Versionen können das weiterhin ohne Nachfrage.</string>
+    <string name="ui_tip_local_network_since_17">Unter deiner Android-Version müssen neuere Apps fragen, bevor sie sich in deinem Netzwerk umsehen können. Apps für ältere Versionen, wie Glimpse, können das weiterhin ohne Nachfrage, außer du schaltest für sie im Berechtigungsmanager „Geräte in der Nähe“ aus.</string>
 </resources>

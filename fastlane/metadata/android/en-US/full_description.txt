@@ -1,4 +1,4 @@
-Every app you install can learn a surprising amount about your phone without asking: its model and settings, your language and time zone, your battery level, your network, the devices on your Wi-Fi, and much more. Glimpse reads these values through the same public Android APIs that any app can use, shows you what they reveal, and explains how they can add up to a fingerprint that recognizes your phone.
+Every app you install can learn a surprising amount about your phone without asking: its model and settings, your language and time zone, your battery level, your network, and much more. Glimpse reads these values through the same public Android APIs that any app can use, shows you what they reveal, and explains how they can add up to a fingerprint that recognizes your phone.
 
 Glimpse sorts what it finds into three groups:
 

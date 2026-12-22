@@ -1,0 +1,1 @@
+Ready for Android 16. Local Network now explains what Android 17 changes: newer apps have to ask before they can look around your network. Fixed a crash when the display size changed while the start page was scrolled down.

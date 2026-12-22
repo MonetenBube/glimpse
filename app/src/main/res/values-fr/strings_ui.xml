@@ -108,4 +108,6 @@
     <string name="ui_tip_webview">Ouvrez les liens dans votre navigateur plutôt que dans une application. Une application peut observer ce que vous faites dans son navigateur intégré.</string>
     <string name="ui_tip_reinstall">Si vous ne faites pas confiance à une application, utilisez plutôt son site web. Les navigateurs ne transmettent pas ces identifiants aux sites.</string>
     <string name="ui_tip_local_network">Si votre routeur a un réseau invité, connectez-y vos appareils domestiques connectés. Les applications sur votre réseau Wi-Fi principal ne peuvent alors généralement plus les voir.</string>
+    <string name="ui_tip_local_network_before_17">Android 17 commence à combler cette faille : les applications conçues pour cette version doivent demander l\'autorisation avant d\'explorer votre réseau. Celles conçues pour des versions antérieures peuvent toujours le faire sans demander.</string>
+    <string name="ui_tip_local_network_since_17">Sur votre version d\'Android, les applications récentes doivent demander l\'autorisation avant d\'explorer votre réseau. Celles conçues pour des versions antérieures, comme Glimpse, peuvent toujours le faire sans demander, sauf si vous leur retirez l\'autorisation « Appareils à proximité » dans le gestionnaire d\'autorisations.</string>
 </resources>

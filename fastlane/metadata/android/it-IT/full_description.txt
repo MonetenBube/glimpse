@@ -1,4 +1,4 @@
-Ogni app che installi può scoprire moltissimo sul tuo telefono senza chiedere nulla: modello e impostazioni, lingua e fuso orario, livello della batteria, la tua rete, i dispositivi sul tuo Wi-Fi e molto altro. Glimpse legge questi valori con le stesse API pubbliche di Android che qualsiasi app può usare, ti mostra cosa rivelano e ti spiega come possono sommarsi in un'impronta che permette di riconoscere il tuo telefono.
+Ogni app che installi può scoprire moltissimo sul tuo telefono senza chiedere nulla: modello e impostazioni, lingua e fuso orario, livello della batteria, la tua rete e molto altro. Glimpse legge questi valori con le stesse API pubbliche di Android che qualsiasi app può usare, ti mostra cosa rivelano e ti spiega come possono sommarsi in un'impronta che permette di riconoscere il tuo telefono.
 
 Glimpse divide ciò che trova in tre gruppi:
 

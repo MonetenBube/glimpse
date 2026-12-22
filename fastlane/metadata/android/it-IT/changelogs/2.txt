@@ -1,0 +1,1 @@
+Pronta per Android 16. «Rete locale» ora spiega cosa cambia con Android 17: le app più recenti devono chiedere il permesso prima di esplorare la tua rete. Corretto un arresto anomalo quando cambiavano le dimensioni di visualizzazione con la pagina iniziale fatta scorrere verso il basso.

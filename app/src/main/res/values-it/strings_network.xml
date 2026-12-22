@@ -86,12 +86,12 @@
     <!-- ===== Local network ===== -->
 
     <string name="net_localnet_total_name">Dispositivi e servizi trovati</string>
-    <string name="net_localnet_total_why">Trovati chiedendo alla rete, per qualche secondo, chi è presente, come fa l\'app che usi come telecomando della TV. Su Android, le app possono farlo senza alcuna richiesta.</string>
+    <string name="net_localnet_total_why">Trovati chiedendo alla rete, per qualche secondo, chi è presente, come fa l\'app che usi come telecomando della TV. Fino ad Android 16, qualsiasi app può farlo senza alcuna richiesta.</string>
     <string name="net_localnet_none_name">Risultato</string>
     <string name="net_localnet_none_why">Alcune reti bloccano il rilevamento, e con i dati mobili non c\'è niente da trovare.</string>
     <string name="net_localnet_none_value">Nessuna risposta. Riprova sulla rete Wi-Fi di casa.</string>
     <string name="net_localnet_upnp_router_name">Il tuo router: %1$s</string>
-    <string name="net_localnet_upnp_why">Questo dispositivo ha risposto a una ricerca UPnP e si è descritto. Nomi, modelli e numeri di serie arrivano direttamente dal dispositivo, e qualsiasi app sulla tua rete Wi-Fi può chiederli.</string>
+    <string name="net_localnet_upnp_why">Questo dispositivo ha risposto a una ricerca UPnP e si è descritto. Nomi, modelli e numeri di serie arrivano direttamente dal dispositivo, e qualsiasi app con accesso alla tua rete può chiederli.</string>
     <string name="net_localnet_upnp_type_label">Tipo</string>
     <string name="net_localnet_upnp_maker_label">Produttore</string>
     <string name="net_localnet_upnp_model_label">Modello</string>

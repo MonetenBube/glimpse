@@ -1,4 +1,4 @@
-Jede App, die du installierst, kann ohne Nachfrage erstaunlich viel über dein Smartphone erfahren: Modell und Einstellungen, deine Sprache und Zeitzone, deinen Akkustand, dein Netzwerk, die Geräte in deinem WLAN und vieles mehr. Glimpse liest diese Werte über dieselben öffentlichen Android-Schnittstellen, die jede App nutzen kann, zeigt dir, was sie verraten, und erklärt, wie sie sich zu einem Fingerabdruck zusammenfügen, an dem dein Smartphone wiedererkannt werden kann.
+Jede App, die du installierst, kann ohne Nachfrage erstaunlich viel über dein Smartphone erfahren: Modell und Einstellungen, deine Sprache und Zeitzone, deinen Akkustand, dein Netzwerk und vieles mehr. Glimpse liest diese Werte über dieselben öffentlichen Android-Schnittstellen, die jede App nutzen kann, zeigt dir, was sie verraten, und erklärt, wie sie sich zu einem Fingerabdruck zusammenfügen, an dem dein Smartphone wiedererkannt werden kann.
 
 Glimpse ordnet alles in drei Gruppen ein:
 

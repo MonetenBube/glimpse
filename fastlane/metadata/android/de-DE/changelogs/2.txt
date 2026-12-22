@@ -1,0 +1,1 @@
+Bereit für Android 16. „Lokales Netzwerk“ erklärt jetzt, was Android 17 ändert: Neuere Apps müssen fragen, bevor sie sich in deinem Netzwerk umsehen können. Absturz behoben, wenn sich die Anzeigegröße änderte, während die Startseite nach unten gescrollt war.

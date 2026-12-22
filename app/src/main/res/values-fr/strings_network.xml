@@ -79,12 +79,12 @@
     <string name="net_carrier_capabilities_privileges_label">Privilèges opérateur pour cette application</string>
 
     <string name="net_localnet_total_name">Appareils et services trouvés</string>
-    <string name="net_localnet_total_why">Trouvés en demandant au réseau, pendant quelques secondes, qui est présent, comme le fait l\'application de télécommande de votre téléviseur. Sur Android, les applications peuvent le faire sans demande d\'autorisation.</string>
+    <string name="net_localnet_total_why">Trouvés en demandant au réseau, pendant quelques secondes, qui est présent, comme le fait l\'application de télécommande de votre téléviseur. Jusqu\'à Android 16, n\'importe quelle application peut le faire sans demande d\'autorisation.</string>
     <string name="net_localnet_none_name">Résultat</string>
     <string name="net_localnet_none_why">Certains réseaux bloquent la découverte, et il n\'y a rien à trouver sur les données mobiles.</string>
     <string name="net_localnet_none_value">Aucune réponse. Réessayez sur le Wi-Fi de votre domicile.</string>
     <string name="net_localnet_upnp_router_name">Votre routeur : %1$s</string>
-    <string name="net_localnet_upnp_why">Cet appareil a répondu à une recherche UPnP et s\'est décrit. Les noms, modèles et numéros de série proviennent directement de l\'appareil, et n\'importe quelle application connectée à votre Wi-Fi peut les demander.</string>
+    <string name="net_localnet_upnp_why">Cet appareil a répondu à une recherche UPnP et s\'est décrit. Les noms, modèles et numéros de série proviennent directement de l\'appareil, et n\'importe quelle application ayant accès à votre réseau peut les demander.</string>
     <string name="net_localnet_upnp_type_label">Type</string>
     <string name="net_localnet_upnp_maker_label">Fabricant</string>
     <string name="net_localnet_upnp_model_label">Modèle</string>

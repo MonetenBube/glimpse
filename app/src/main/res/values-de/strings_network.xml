@@ -85,12 +85,12 @@
     <!-- ===== Local network ===== -->
 
     <string name="net_localnet_total_name">Gefundene Geräte und Dienste</string>
-    <string name="net_localnet_total_why">Gefunden, indem ein paar Sekunden lang im Netzwerk gefragt wird, wer da ist, genau wie es die Fernbedienungs-App für deinen Fernseher macht. Unter Android können Apps das ohne Anfrage tun.</string>
+    <string name="net_localnet_total_why">Gefunden, indem ein paar Sekunden lang im Netzwerk gefragt wird, wer da ist, genau wie es die Fernbedienungs-App für deinen Fernseher macht. Bis Android 16 kann das jede App ohne Anfrage tun.</string>
     <string name="net_localnet_none_name">Ergebnis</string>
     <string name="net_localnet_none_why">Manche Netzwerke blockieren die Suche, und über mobile Daten gibt es nichts zu finden.</string>
     <string name="net_localnet_none_value">Nichts hat geantwortet. Versuch es noch einmal in deinem WLAN zu Hause.</string>
     <string name="net_localnet_upnp_router_name">Dein Router: %1$s</string>
-    <string name="net_localnet_upnp_why">Dieses Gerät hat auf eine UPnP-Suche geantwortet und sich selbst beschrieben. Namen, Modelle und Seriennummern kommen direkt vom Gerät, und jede App in deinem WLAN kann danach fragen.</string>
+    <string name="net_localnet_upnp_why">Dieses Gerät hat auf eine UPnP-Suche geantwortet und sich selbst beschrieben. Namen, Modelle und Seriennummern kommen direkt vom Gerät, und jede App mit Zugriff auf dein Netzwerk kann danach fragen.</string>
     <string name="net_localnet_upnp_type_label">Typ</string>
     <string name="net_localnet_upnp_maker_label">Hersteller</string>
     <string name="net_localnet_upnp_model_label">Modell</string>
