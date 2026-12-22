@@ -15,6 +15,10 @@ Glimpse's code was written by Claude, an AI model made by Anthropic.
 
 The screenshots come from a virtual Android phone with a made-up name and no personal data.
 
+## Download
+
+Get the APK from the [latest release](https://github.com/MonetenBube/glimpse/releases/latest) and open it on your phone. Glimpse needs Android 8.0 or later. The release page has the install steps and checksums.
+
 ## What it covers
 
 39 categories in three tiers:
@@ -53,7 +57,7 @@ For APKs you publish yourself, sign with your own release key instead, and keep 
 
 The store listing, prepared for F-Droid in all five languages, is in `fastlane/metadata/android/`.
 
-## Install
+## Install your own build
 
 With USB debugging on:
 
