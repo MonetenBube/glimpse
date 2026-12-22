@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="nar_uptime_headline">Votre %1$s est allumé depuis %2$s.</string>
+    <string name="nar_uptime_basis">D\'après l\'heure du dernier redémarrage, visible par n\'importe quelle application.</string>
+
+    <string name="nar_country_headline">Votre région est définie sur %1$s.</string>
+    <string name="nar_country_basis">D\'après le paramètre de région de votre %1$s. Un VPN ne le modifie pas.</string>
+
+    <string name="nar_languages_keyboards_headline">Vos claviers laissent penser que vous écrivez en %1$s.</string>
+    <string name="nar_languages_keyboards_basis">D\'après les langues de clavier activées.</string>
+    <string name="nar_languages_settings_headline">Vos paramètres de langue laissent penser que vous parlez %1$s.</string>
+    <string name="nar_languages_settings_basis">D\'après votre liste de langues préférées.</string>
+
+    <string name="nar_travel_headline">Votre fuseau horaire laisse penser que vous êtes peut-être en visite ou en voyage dans ce pays ou cette région : %1$s.</string>
+    <string name="nar_travel_basis">Déduit d\'un fuseau horaire (%1$s) qui ne correspond pas au paramètre de région de votre %2$s.</string>
+
+    <string name="nar_birthday_headline">Votre %1$s a été configuré ou réinitialisé pour la dernière fois le %2$s.</string>
+    <string name="nar_birthday_basis">D\'après la date à laquelle Android a installé ses propres applications système pour la première fois. Selon vous, combien d\'autres appareils %1$s ont été configurés à cette seconde précise ?</string>
+
+    <string name="nar_device_name_owner_headline">Votre %1$s s\'appelle « %2$s »… vous vous appelez donc peut-être %3$s ?</string>
+    <string name="nar_device_name_headline">Votre %1$s s\'appelle « %2$s ».</string>
+    <string name="nar_device_name_basis">D\'après le nom de votre %1$s, que les appareils à proximité peuvent aussi voir.</string>
+
+    <string name="nar_headphones_owner_headline">Votre accessoire audio s\'appelle « %1$s »… vous vous appelez donc peut-être %2$s ?</string>
+    <string name="nar_headphones_headline">Votre accessoire audio s\'appelle « %1$s ».</string>
+    <string name="nar_headphones_basis">D\'après le nom de l\'appareil audio connecté.</string>
+
+    <string name="nar_region_headline">Votre région est définie sur %1$s, mais vous %2$s.</string>
+    <string name="nar_region_basis">Comparaison entre les valeurs par défaut de votre région et les paramètres que vous avez personnalisés.</string>
+    <string name="nar_region_calendar_clause">utilisez le %1$s au lieu du %2$s</string>
+    <string name="nar_region_clock_24_clause">préférez le format 24 heures au format 12 heures</string>
+    <string name="nar_region_clock_12_clause">préférez le format 12 heures au format 24 heures</string>
+    <string name="nar_region_week_clause">commencez la semaine le %1$s au lieu du %2$s</string>
+    <string name="nar_region_units_clause">préférez les unités %1$s aux unités %2$s</string>
+    <string name="nar_units_imperial">impériales</string>
+    <string name="nar_units_metric">métriques</string>
+    <string name="nar_units_imperial_uk">impériales (Royaume-Uni)</string>
+    <string name="nar_region_temperature_clause">préférez les degrés %1$s aux degrés %2$s</string>
+    <string name="nar_region_dates_clause">écrivez les dates au format « %1$s » au lieu de « %2$s »</string>
+    <string name="nar_region_numbers_clause">écrivez les nombres au format %1$s au lieu de %2$s</string>
+
+    <string name="nar_vision_headline">Vous avez activé des paramètres d\'accessibilité : %1$s.</string>
+    <string name="nar_vision_basis">D\'après les paramètres d\'accessibilité que n\'importe quelle application peut vérifier.</string>
+    <string name="nar_vision_very_large_text">texte très grand</string>
+    <string name="nar_vision_larger_text">texte agrandi</string>
+    <string name="nar_vision_bold_text">texte en gras</string>
+    <string name="nar_vision_display_size">une taille d\'affichage agrandie</string>
+    <string name="nar_vision_high_contrast">texte à contraste élevé</string>
+    <string name="nar_vision_inversion">inversion des couleurs</string>
+    <string name="nar_vision_correction">correction des couleurs</string>
+    <string name="nar_vision_no_animations">animations désactivées</string>
+    <string name="nar_vision_screen_reader">un lecteur d\'écran</string>
+
+    <string name="nar_clipboard_headline">Vous avez copié quelque chose pour la dernière fois %1$s.</string>
+    <string name="nar_clipboard_headline_sensitive">Vous avez copié quelque chose pour la dernière fois %1$s. Le contenu était marqué comme sensible, comme un mot de passe.</string>
+    <string name="nar_clipboard_basis">D\'après l\'horodatage du presse-papiers. L\'application au premier plan peut le lire sans voir ce que vous avez copié.</string>
+
+    <string name="nar_developer_adb_headline">Les options pour les développeurs et le débogage USB sont activés sur votre %1$s.</string>
+    <string name="nar_developer_headline">Les options pour les développeurs sont activées sur votre %1$s.</string>
+    <string name="nar_developer_basis">Les options pour les développeurs sont peu courantes et doivent être activées manuellement.</string>
+
+    <string name="nar_ad_id_deleted_headline">Vous avez supprimé votre identifiant publicitaire.</string>
+    <string name="nar_ad_id_deleted_basis">Les applications reçoivent désormais une suite de zéros au lieu d\'un identifiant qui vous suit d\'une application à l\'autre. La plupart des gens ne le font jamais.</string>
+    <string name="nar_ad_id_headline">N\'importe quelle application peut lire votre identifiant publicitaire sans rien demander.</string>
+    <string name="nar_ad_id_basis">Le vôtre commence par %1$s. Les régies publicitaires l\'utilisent pour relier ce que vous faites d\'une application à l\'autre. Sur iPhone, ce type d\'identifiant est protégé par une demande d\'autorisation.</string>
+
+    <string name="nar_origin_headline">Le modèle de votre %1$s est sorti avec Android %2$s.</string>
+    <string name="nar_origin_headline_year">Le modèle de votre %1$s est sorti avec Android %2$s, vers %3$d.</string>
+    <string name="nar_origin_basis">Défini en usine et lisible par n\'importe quelle application, même après des mises à jour.</string>
+    <string name="nar_origin_basis_sales">Défini en usine et lisible par n\'importe quelle application, même après des mises à jour. Son code de vente correspond à ce marché : %1$s.</string>
+
+    <plurals name="nar_profiles_headline">
+        <item quantity="one">Votre %1$s compte %2$d profil, pas seulement le vôtre.</item>
+        <item quantity="many">Votre %1$s compte %2$d profils, pas seulement le vôtre.</item>
+        <item quantity="other">Votre %1$s compte %2$d profils, pas seulement le vôtre.</item>
+    </plurals>
+    <string name="nar_profiles_basis">N\'importe quelle application peut les compter. Un deuxième profil correspond généralement à un profil professionnel ou à des applications clonées, comme un deuxième WhatsApp.</string>
+
+    <string name="nar_managed_headline">Une organisation gère votre %1$s via %2$s.</string>
+    <string name="nar_managed_basis">N\'importe quelle application peut lister les applications qui gèrent un %1$s.</string>
+
+    <plurals name="nar_certificates_headline">
+        <item quantity="one">%1$d certificat de sécurité a été ajouté à votre %2$s.</item>
+        <item quantity="many">%1$d certificats de sécurité ont été ajoutés à votre %2$s.</item>
+        <item quantity="other">%1$d certificats de sécurité ont été ajoutés à votre %2$s.</item>
+    </plurals>
+    <string name="nar_certificates_basis_single">Il s\'appelle %1$s. Les certificats ajoutés proviennent généralement d\'un réseau professionnel ou scolaire, d\'une application de surveillance ou d\'un outil qui inspecte le trafic.</string>
+    <string name="nar_certificates_basis_multiple">L\'un d\'eux s\'appelle %1$s. Les certificats ajoutés proviennent généralement d\'un réseau professionnel ou scolaire, d\'une application de surveillance ou d\'un outil qui inspecte le trafic.</string>
+
+    <plurals name="nar_boot_count_headline">
+        <item quantity="one">Votre %2$s a démarré %1$s fois depuis sa configuration.</item>
+        <item quantity="many">Votre %2$s a démarré %1$s fois depuis sa configuration.</item>
+        <item quantity="other">Votre %2$s a démarré %1$s fois depuis sa configuration.</item>
+    </plurals>
+    <string name="nar_boot_count_basis">D\'après un compteur de démarrages que n\'importe quelle application peut lire.</string>
+
+    <string name="nar_infer_privacy_headline">La protection de votre vie privée semble vous tenir à cœur.</string>
+    <string name="nar_infer_dating_headline">Vous êtes peut-être en quête de rencontres.</string>
+    <string name="nar_infer_gaming_headline">Vous êtes peut-être fan de jeux vidéo.</string>
+    <string name="nar_infer_developer_headline">Vous travaillez peut-être dans le développement ou dans la tech.</string>
+    <string name="nar_infer_finance_headline">Vous vous intéressez peut-être à la finance ou à l\'investissement.</string>
+    <string name="nar_infer_learner_headline">Le développement personnel vous intéresse peut-être.</string>
+    <string name="nar_infer_tesla_headline">Vous possédez probablement une Tesla.</string>
+    <string name="nar_infer_travel_headline">Vous voyagez peut-être souvent.</string>
+    <string name="nar_infer_fitness_headline">Vous faites peut-être régulièrement de la course à pied ou du vélo.</string>
+    <string name="nar_infer_social_headline">Vous utilisez peut-être beaucoup les réseaux sociaux.</string>
+    <string name="nar_infer_basis">Déduit des applications installées : %1$s.</string>
+    <string name="nar_infer_other_headline">Vous avez aussi quelques autres applications installées.</string>
+    <string name="nar_infer_other_basis">Nous avons aussi repéré %1$s. Prise isolément, chacune ne révèle pas grand-chose, mais elle contribue tout de même à votre empreinte.</string>
+</resources>

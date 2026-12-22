@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals in the Fonts, Text-to-Speech, Default Apps & Services and App & Install categories (providers/SoftwareProviders.kt). -->
+<resources>
+
+    <!-- Fonts -->
+
+    <string name="sw_fonts_count_name">File dei caratteri</string>
+    <string name="sw_fonts_count_why">Quanti file di caratteri ha il sistema. Produttori, aggiornamenti e lingue aggiuntive aggiungono i propri.</string>
+    <string name="sw_fonts_families_name">Famiglie di caratteri</string>
+    <string name="sw_fonts_families_why">Nomi dei caratteri senza pesi e stili. I temi del produttore e i pacchetti di lingua aggiungono famiglie che altri telefoni non hanno.</string>
+    <string name="sw_fonts_files_name">Tutti i file dei caratteri</string>
+    <string name="sw_fonts_files_why">L\'elenco completo, così come è salvato sul tuo %1$s.</string>
+
+    <!-- Text-to-Speech -->
+
+    <string name="sw_voices_engines_name">Motori di sintesi vocale</string>
+    <string name="sw_voices_engines_why">App di sintesi vocale installate sul tuo %1$s. I motori aggiuntivi sono poco comuni.</string>
+    <string name="sw_voices_default_engine_name">Motore predefinito</string>
+    <string name="sw_voices_default_engine_why">Il motore che le app usano se non ne scelgono un altro.</string>
+    <string name="sw_voices_voice_count_name">Voci disponibili</string>
+    <string name="sw_voices_voice_count_why">Quante voci offre il motore predefinito.</string>
+    <string name="sw_voices_downloaded_name">Lingue delle voci scaricate</string>
+    <string name="sw_voices_downloaded_why">Lingue con voci salvate sul tuo %1$s. Scaricare voci aggiuntive è una scelta personale che fanno in pochi.</string>
+    <string name="sw_voices_default_voice_name">Voce predefinita</string>
+    <string name="sw_voices_default_voice_why">La voce usata quando un\'app non ne sceglie una.</string>
+    <string name="sw_voices_speech_name">Velocità e tono della voce</string>
+    <string name="sw_voices_speech_why">La velocità di lettura e il tono che preferisci. La maggior parte delle persone non li cambia mai.</string>
+    <string name="sw_voices_speech_rate_label">Velocità</string>
+    <string name="sw_voices_speech_pitch_label">Tono</string>
+    <string name="sw_voices_speech_default_value">predefinito</string>
+
+    <!-- Default Apps & Services -->
+
+    <string name="sw_default_apps_not_chosen_value">Nessuna scelta (chiede ogni volta)</string>
+    <string name="sw_default_apps_not_installed_value">Non installata</string>
+    <string name="sw_default_apps_browser_name">Browser</string>
+    <string name="sw_default_apps_browser_why">La maggior parte delle persone non cambia mai il browser preinstallato sul telefono, quindi una scelta diversa si nota.</string>
+    <string name="sw_default_apps_launcher_name">Schermata Home</string>
+    <string name="sw_default_apps_launcher_why">L\'app launcher che disegna la tua schermata Home.</string>
+    <string name="sw_default_apps_keyboard_name">Tastiera</string>
+    <string name="sw_default_apps_keyboard_why">La tastiera con cui scrivi. Le tastiere di terze parti sono scelte da una minoranza.</string>
+    <string name="sw_default_apps_autofill_name">Compilazione automatica delle password</string>
+    <string name="sw_default_apps_autofill_why">L\'app che inserisce le tue password. Di solito indica il tuo gestore delle password.</string>
+    <string name="sw_default_apps_autofill_none_value">Nessuna o nascosta</string>
+    <string name="sw_default_apps_dialer_name">App Telefono</string>
+    <string name="sw_default_apps_dialer_why">La tua app per le chiamate.</string>
+    <string name="sw_default_apps_sms_name">App di messaggistica</string>
+    <string name="sw_default_apps_sms_why">L\'app che gestisce i tuoi SMS.</string>
+    <string name="sw_default_apps_assistant_name">Assistente</string>
+    <string name="sw_default_apps_assistant_why">L\'assistente che si apre quando tieni premuto il tasto Home o il tasto di accensione.</string>
+    <string name="sw_default_apps_camera_name">App Fotocamera</string>
+    <string name="sw_default_apps_camera_why">L\'app che si apre quando un\'altra app chiede di scattare una foto.</string>
+    <string name="sw_default_apps_email_name">App email</string>
+    <string name="sw_default_apps_email_why">L\'app che apre i link email.</string>
+    <string name="sw_default_apps_maps_name">App mappe</string>
+    <string name="sw_default_apps_maps_why">L\'app che apre i link delle mappe.</string>
+    <string name="sw_default_apps_google_why">Se i servizi Google sono installati e quali sono le loro versioni esatte. I telefoni che non li hanno si notano subito.</string>
+    <string name="sw_default_apps_google_play_services_label">Play Services</string>
+    <string name="sw_default_apps_webview_name">Motore WebView</string>
+    <string name="sw_default_apps_webview_why">Il motore che mostra le pagine web all\'interno delle app, con la sua versione esatta.</string>
+
+    <!-- App & Install -->
+
+    <string name="sw_app_info_package_name">Nome del pacchetto</string>
+    <string name="sw_app_info_package_why">L\'ID di questa app su Android.</string>
+    <string name="sw_app_info_version_name">Versione</string>
+    <string name="sw_app_info_version_why">La versione installata e il numero di build.</string>
+    <string name="sw_app_info_installed_name">Installata</string>
+    <string name="sw_app_info_installed_why">Quando è stata installata questa copia. Data e ora sono uniche per te.</string>
+    <string name="sw_app_info_updated_name">Ultimo aggiornamento</string>
+    <string name="sw_app_info_updated_why">Quando questa copia è stata aggiornata l\'ultima volta.</string>
+    <string name="sw_app_info_installer_name">Installata da</string>
+    <string name="sw_app_info_installer_why">Lo store o l\'app che ha installato questa app. Le app installate al di fuori di uno store si notano.</string>
+    <string name="sw_app_info_installer_unknown_value">Origine sconosciuta (installata da un file o da un computer)</string>
+    <string name="sw_app_info_uid_name">ID utente dell\'app</string>
+    <string name="sw_app_info_uid_why">Android numera le app man mano che vengono installate, quindi questo valore fa intuire quante app sono state installate su questo %1$s prima di questa.</string>
+    <string name="sw_app_info_profile_name">Utente Android</string>
+    <string name="sw_app_info_profile_why">L\'utente o il profilo di lavoro in cui viene eseguita questa app. 0 è l\'utente principale.</string>
+    <string name="sw_app_info_signing_name">Certificato di firma</string>
+    <string name="sw_app_info_signing_why">Un hash SHA-256 del certificato con cui è stata firmata questa app. Identifica lo sviluppatore, e Android vi collega l\'Android ID.</string>
+    <string name="sw_app_info_launches_name">Numero di aperture</string>
+    <string name="sw_app_info_launches_why">Quante volte hai aperto questa app, conteggiate su questo %1$s. Le app tengono spesso contatori come questo.</string>
+    <string name="sw_app_info_target_name">Versione Android di destinazione</string>
+    <string name="sw_app_info_target_why">La versione di Android per cui è stata creata questa app, che determina le regole sulla privacy che segue.</string>
+</resources>

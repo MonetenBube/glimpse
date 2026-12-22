@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Installed Apps Probe -->
+
+    <string name="adv_apps_detected_name">Erkannte Apps</string>
+    <string name="adv_apps_detected_why">Gefunden, indem Android für jede App gefragt wird, ob sie installiert ist. Seit Android 11 muss eine App jede App benennen, die sie prüfen will, aber sie kann so viele benennen, wie sie möchte.</string>
+    <string name="adv_apps_dates_name">Wann du sie installiert hast</string>
+    <string name="adv_apps_dates_why">Jede erkannte App verrät auch, wann du sie installiert hast. Das gibt Hinweise darauf, wann du mit der Partnersuche begonnen, eine Reise angetreten oder den Job gewechselt hast.</string>
+    <string name="adv_apps_missing_name">Fehlende Apps</string>
+    <string name="adv_apps_missing_why">Apps aus derselben Liste, die nicht installiert sind. Auch was fehlt, grenzt den Kreis ein.</string>
+    <string name="adv_apps_all_count_name">Apps mit Symbol auf dem Startbildschirm</string>
+    <string name="adv_apps_all_count_why">Eine App, die alle Apps mit Launcher-Symbol sehen möchte, erhält die vollständige Liste ohne Anfrage. Diese App fragt danach, damit sie sie dir zeigen kann.</string>
+    <string name="adv_apps_user_count_name">Selbst installierte Apps</string>
+    <string name="adv_apps_user_count_why">Die Apps, die nicht auf deinem %1$s vorinstalliert waren. Die genaue Kombination ist nahezu einzigartig.</string>
+    <string name="adv_apps_user_apps_name">Deine installierten Apps</string>
+    <string name="adv_apps_user_apps_why">Jede App mit Symbol auf dem Startbildschirm, die du installiert hast.</string>
+
+    <!-- WebView Fingerprint -->
+
+    <string name="adv_webview_failed_why">Die versteckte Webseite hat nicht rechtzeitig geantwortet.</string>
+    <string name="adv_webview_failed_value">Keine Antwort</string>
+    <string name="adv_webview_user_agent_why">Die ID-Zeichenfolge des Browsers. Sie nennt deine Android-Version, dein Modell und deine WebView-Version.</string>
+    <string name="adv_webview_brands_why">Browsermarken und -versionen, der neuere Ersatz für den User-Agent.</string>
+    <string name="adv_webview_platform_why">Die Plattformangabe, die der Browser meldet.</string>
+    <string name="adv_webview_languages_why">Bevorzugte Sprachen, wie Webseiten sie sehen.</string>
+    <string name="adv_webview_hardware_name">CPU und Arbeitsspeicher</string>
+    <string name="adv_webview_hardware_why">Anzahl der Kerne und ungefähre Größe des Arbeitsspeichers, wie sie Webseiten gemeldet werden.</string>
+    <string name="adv_webview_hardware_cores_label">Kerne</string>
+    <string name="adv_webview_hardware_memory_label">Arbeitsspeicher (GB)</string>
+    <string name="adv_webview_hardware_touch_label">Berührungspunkte</string>
+    <string name="adv_webview_tz_name">Zeitzone</string>
+    <string name="adv_webview_tz_why">Was JavaScript für deine Zeitzone meldet.</string>
+    <string name="adv_webview_tz_zone_label">Zone</string>
+    <string name="adv_webview_tz_offset_label">Versatz (Min.)</string>
+    <string name="adv_webview_screen_why">Bildschirmgröße, Pixelverhältnis und Farbtiefe, wie JavaScript sie sieht.</string>
+    <string name="adv_webview_canvas_name">Canvas-Fingerabdruck</string>
+    <string name="adv_webview_canvas_why">Ein Hash einer Zeichnung in einem versteckten Canvas. Winzige Unterschiede bei der Darstellung zwischen GPUs, Treibern und Schriftarten verändern das Ergebnis.</string>
+    <string name="adv_webview_audio_name">Audio-Fingerabdruck</string>
+    <string name="adv_webview_audio_why">Eine Summe von Samples eines Tons, der in einem versteckten Audio-Graphen verarbeitet wird. Mathematik- und Audiobibliotheken unterscheiden sich von Gerät zu Gerät leicht.</string>
+    <string name="adv_webview_webgl_name">WebGL-Renderer</string>
+    <string name="adv_webview_webgl_why">Der GPU-Name, den WebGL an Webseiten meldet.</string>
+    <string name="adv_webview_webgl_ext_name">WebGL-Erweiterungen</string>
+    <string name="adv_webview_webgl_ext_why">Wie viele WebGL-Erweiterungen verfügbar sind.</string>
+    <string name="adv_webview_fonts_name">Erkannte Schriftarten</string>
+    <string name="adv_webview_fonts_why">Gefunden, indem Text in jeder Schriftart vermessen wird. Schriftarten der Hersteller verraten die Marke, auch wenn der User-Agent es nicht tut.</string>
+    <string name="adv_webview_na_value">n. v.</string>
+    <string name="adv_webview_unavailable_value">nicht verfügbar</string>
+    <string name="adv_webview_timed_out_value">Zeitüberschreitung</string>
+    <string name="adv_webview_error_value">Fehler: %1$s</string>
+
+    <!-- Reinstall Tracking -->
+
+    <string name="adv_reinstall_android_id_name">Android ID</string>
+    <string name="adv_reinstall_android_id_why">An den Signaturschlüssel des Entwicklers gebunden, deshalb übersteht sie das Deinstallieren und Neuinstallieren. Nur ein Zurücksetzen auf die Werkseinstellungen ändert sie.</string>
+    <string name="adv_reinstall_google_id_name">Google-Geräte-ID</string>
+    <string name="adv_reinstall_google_id_why">Diese Nummer gibt Google deinem Gerät, wenn es sich zum ersten Mal mit Google verbindet. Jede App, die danach fragt, bekommt dieselbe, und das Löschen deiner Werbe-ID ändert sie nicht.</string>
+    <string name="adv_reinstall_google_id_none_value">Nicht verfügbar. Dieses Gerät hat keine Google-Dienste, oder sie haben nicht geantwortet.</string>
+    <string name="adv_reinstall_widevine_name">Widevine-DRM-ID</string>
+    <string name="adv_reinstall_widevine_why">Der Kopierschutz für Streamingvideos gibt jeder App eine Geräte-ID. Sie übersteht Neuinstallationen und auf vielen Geräten sogar ein Zurücksetzen auf die Werkseinstellungen.</string>
+    <string name="adv_reinstall_widevine_device_id_label">Geräte-ID</string>
+    <string name="adv_reinstall_widevine_security_level_label">Sicherheitsstufe</string>
+    <string name="adv_reinstall_widevine_system_id_label">System-ID</string>
+    <string name="adv_reinstall_widevine_vendor_label">Anbieter</string>
+    <string name="adv_reinstall_widevine_version_label">Version</string>
+    <string name="adv_reinstall_widevine_max_hdcp_label">Max. HDCP</string>
+    <string name="adv_reinstall_count_name">Erfasste Installationen</string>
+    <string name="adv_reinstall_count_why">Diese App führt ein kleines Installationsprotokoll und lässt Android es sichern. Wenn du sie neu installierst und Android deine Sicherung wiederherstellt, kommt das Protokoll mit zurück.</string>
+    <string name="adv_reinstall_history_name">Installationsverlauf</string>
+    <string name="adv_reinstall_history_why">Zeitstempel jeder erfassten Installation.</string>
+    <string name="adv_reinstall_setup_name">Eingerichtet oder zuletzt zurückgesetzt</string>
+    <string name="adv_reinstall_setup_why">Wann dieses %1$s eingerichtet wurde. Zusammen mit den IDs oben kann ein Tracker eine Neuinstallation von einem neuen Gerät unterscheiden.</string>
+
+    <string name="adv_perms_most_name">Apps mit den meisten Zugriffen</string>
+    <string name="adv_perms_most_why">Apps mit mindestens drei der Berechtigungen unten, auch vorinstallierte. Dein %1$s verrät jeder App, was den anderen erlaubt wurde.</string>
+    <string name="adv_perms_location_name">Können deinen Standort sehen</string>
+    <string name="adv_perms_location_why">Auch Apps, denen du das nur während der Nutzung erlaubst, und Apps, die nur ein ungefähres Gebiet erfahren.</string>
+    <string name="adv_perms_background_name">Können deinen Standort immer sehen</string>
+    <string name="adv_perms_background_why">Sie können auch dann abfragen, wo du bist, wenn du sie nicht benutzt. Das brauchen nur wenige Apps.</string>
+    <string name="adv_perms_camera_name">Können deine Kamera nutzen</string>
+    <string name="adv_perms_camera_why">Seit Android 12 erscheint ein grüner Punkt in der Ecke des Bildschirms, solange eine App die Kamera nutzt.</string>
+    <string name="adv_perms_microphone_name">Können dein Mikrofon nutzen</string>
+    <string name="adv_perms_microphone_why">Derselbe grüne Punkt zeigt, wenn eine App mithört.</string>
+    <string name="adv_perms_photos_name">Können alle deine Fotos oder Videos sehen</string>
+    <string name="adv_perms_photos_why">Die ganze Mediathek, nicht nur das, was du für eine App auswählst.</string>
+    <string name="adv_perms_contacts_name">Können deine Kontakte lesen</string>
+    <string name="adv_perms_contacts_why">Auch Namen und Nummern von Menschen, die dem nie zugestimmt haben.</string>
+    <string name="adv_perms_calendar_name">Können deinen Kalender lesen</string>
+    <string name="adv_perms_calendar_why">Termine zeigen, wo du wann mit wem sein wirst.</string>
+    <string name="adv_perms_sms_name">Können deine SMS lesen</string>
+    <string name="adv_perms_sms_why">SMS enthalten oft Codes, mit denen du dich anmeldest. Meist braucht das nur deine Nachrichten-App.</string>
+    <string name="adv_perms_calls_name">Können deine Anrufliste lesen</string>
+    <string name="adv_perms_calls_why">Mit wem du wann und wie lange telefonierst.</string>
+    <string name="adv_perms_camera_label">Kamera</string>
+    <string name="adv_perms_microphone_label">Mikrofon</string>
+    <string name="adv_perms_sms_label">SMS</string>
+    <string name="adv_perms_calls_label">Anrufliste</string>
+</resources>

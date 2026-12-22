@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Fonts -->
+
+    <string name="sw_fonts_count_name">Schriftartdateien</string>
+    <string name="sw_fonts_count_why">Wie viele Schriftartdateien das System hat. Hersteller, Updates und zusätzliche Sprachen fügen jeweils eigene hinzu.</string>
+    <string name="sw_fonts_families_name">Schriftfamilien</string>
+    <string name="sw_fonts_families_why">Schriftnamen ohne Stärken und Stile. Designs der Hersteller und Sprachpakete fügen Familien hinzu, die andere Geräte nicht haben.</string>
+    <string name="sw_fonts_files_name">Alle Schriftartdateien</string>
+    <string name="sw_fonts_files_why">Die vollständige Liste, wie sie auf deinem %1$s gespeichert ist.</string>
+
+    <!-- Text-to-Speech -->
+
+    <string name="sw_voices_engines_name">Sprach-Engines</string>
+    <string name="sw_voices_engines_why">Auf deinem %1$s installierte Text-in-Sprache-Apps. Zusätzliche Engines sind selten.</string>
+    <string name="sw_voices_default_engine_name">Standard-Engine</string>
+    <string name="sw_voices_default_engine_why">Die Engine, die Apps nutzen, sofern sie keine andere wählen.</string>
+    <string name="sw_voices_voice_count_name">Angebotene Stimmen</string>
+    <string name="sw_voices_voice_count_why">Wie viele Stimmen die Standard-Engine anbietet.</string>
+    <string name="sw_voices_downloaded_name">Sprachen mit heruntergeladenen Stimmen</string>
+    <string name="sw_voices_downloaded_why">Sprachen, deren Stimmen auf deinem %1$s gespeichert sind. Zusätzliche Stimmen herunterzuladen ist eine persönliche Entscheidung, die nur wenige treffen.</string>
+    <string name="sw_voices_default_voice_name">Standardstimme</string>
+    <string name="sw_voices_default_voice_why">Die Stimme, die verwendet wird, wenn eine App keine auswählt.</string>
+    <string name="sw_voices_speech_name">Sprechgeschwindigkeit und Stimmlage</string>
+    <string name="sw_voices_speech_why">Deine bevorzugte Sprechgeschwindigkeit und Stimmlage. Die meisten ändern sie nie.</string>
+    <string name="sw_voices_speech_rate_label">Geschwindigkeit</string>
+    <string name="sw_voices_speech_pitch_label">Stimmlage</string>
+    <string name="sw_voices_speech_default_value">Standard</string>
+
+    <!-- Default Apps & Services -->
+
+    <string name="sw_default_apps_not_chosen_value">Nicht festgelegt (wird jedes Mal gefragt)</string>
+    <string name="sw_default_apps_not_installed_value">Nicht installiert</string>
+    <string name="sw_default_apps_browser_name">Browser</string>
+    <string name="sw_default_apps_browser_why">Die meisten wechseln nie den Browser, der auf ihrem Gerät vorinstalliert war. Eine andere Wahl fällt daher auf.</string>
+    <string name="sw_default_apps_launcher_name">Startbildschirm</string>
+    <string name="sw_default_apps_launcher_why">Die Launcher-App, die deinen Startbildschirm anzeigt.</string>
+    <string name="sw_default_apps_keyboard_name">Tastatur</string>
+    <string name="sw_default_apps_keyboard_why">Die Tastatur, mit der du tippst. Tastaturen von Drittanbietern nutzt nur eine Minderheit.</string>
+    <string name="sw_default_apps_autofill_name">Passwort-Autofill</string>
+    <string name="sw_default_apps_autofill_why">Die App, die deine Passwörter ausfüllt. Meist verrät sie deinen Passwortmanager.</string>
+    <string name="sw_default_apps_autofill_none_value">Keine oder verborgen</string>
+    <string name="sw_default_apps_dialer_name">Telefon-App</string>
+    <string name="sw_default_apps_dialer_why">Deine App zum Telefonieren.</string>
+    <string name="sw_default_apps_sms_name">SMS-App</string>
+    <string name="sw_default_apps_sms_why">Die App, die deine SMS verarbeitet.</string>
+    <string name="sw_default_apps_assistant_name">Assistent</string>
+    <string name="sw_default_apps_assistant_why">Der Assistent, der sich öffnet, wenn du die Startbildschirmtaste oder die Ein/Aus-Taste gedrückt hältst.</string>
+    <string name="sw_default_apps_camera_name">Kamera-App</string>
+    <string name="sw_default_apps_camera_why">Die App, die sich öffnet, wenn eine andere App ein Foto aufnehmen möchte.</string>
+    <string name="sw_default_apps_email_name">E-Mail-App</string>
+    <string name="sw_default_apps_email_why">Die App, die E-Mail-Links öffnet.</string>
+    <string name="sw_default_apps_maps_name">Karten-App</string>
+    <string name="sw_default_apps_maps_why">Die App, die Kartenlinks öffnet.</string>
+    <string name="sw_default_apps_google_why">Ob die Google-Dienste installiert sind, und ihre genauen Versionen. Geräte ohne sie fallen sofort auf.</string>
+    <string name="sw_default_apps_google_play_services_label">Play-Dienste</string>
+    <string name="sw_default_apps_webview_name">WebView-Engine</string>
+    <string name="sw_default_apps_webview_why">Die Engine, die Webseiten in Apps anzeigt, mit ihrer genauen Version.</string>
+
+    <!-- App & Install -->
+
+    <string name="sw_app_info_package_name">Paketname</string>
+    <string name="sw_app_info_package_why">Die ID dieser App auf Android.</string>
+    <string name="sw_app_info_version_name">Version</string>
+    <string name="sw_app_info_version_why">Die installierte Version und Build-Nummer.</string>
+    <string name="sw_app_info_installed_name">Installiert</string>
+    <string name="sw_app_info_installed_why">Wann diese Kopie installiert wurde. Diesen Zeitstempel gibt es nur bei dir.</string>
+    <string name="sw_app_info_updated_name">Zuletzt aktualisiert</string>
+    <string name="sw_app_info_updated_why">Wann diese Kopie zuletzt aktualisiert wurde.</string>
+    <string name="sw_app_info_installer_name">Installiert über</string>
+    <string name="sw_app_info_installer_why">Der Store oder die App, über die diese App installiert wurde. Apps, die nicht aus einem Store stammen, fallen auf.</string>
+    <string name="sw_app_info_installer_unknown_value">Unbekannt (aus einer Datei oder über einen Computer installiert)</string>
+    <string name="sw_app_info_uid_name">App-Nutzer-ID</string>
+    <string name="sw_app_info_uid_why">Android nummeriert Apps bei der Installation durch. Daran lässt sich ablesen, wie viele Apps vor dieser auf diesem %1$s installiert wurden.</string>
+    <string name="sw_app_info_profile_name">Android-Nutzer</string>
+    <string name="sw_app_info_profile_why">In welchem Nutzer oder Arbeitsprofil diese App läuft. 0 ist der Hauptnutzer.</string>
+    <string name="sw_app_info_signing_name">Signaturzertifikat</string>
+    <string name="sw_app_info_signing_why">Ein SHA-256-Hash des Zertifikats, mit dem diese App signiert wurde. Er identifiziert den Entwickler, und Android knüpft die Android ID daran.</string>
+    <string name="sw_app_info_launches_name">Wie oft geöffnet</string>
+    <string name="sw_app_info_launches_why">Wie oft du diese App geöffnet hast, gezählt auf diesem %1$s. Apps führen häufig solche Zähler.</string>
+    <string name="sw_app_info_target_name">Ziel-Android-Version</string>
+    <string name="sw_app_info_target_why">Die Android-Version, für die diese App entwickelt wurde. Sie bestimmt, welche Datenschutzregeln die App befolgt.</string>
+</resources>

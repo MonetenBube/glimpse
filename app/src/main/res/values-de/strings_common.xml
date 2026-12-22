@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Both nouns are neuter: "dein Smartphone", "auf deinem Tablet". -->
+    <string name="noun_phone">Smartphone</string>
+    <string name="noun_tablet">Tablet</string>
+
+    <string name="common_yes">Ja</string>
+    <string name="common_no">Nein</string>
+    <string name="common_on">An</string>
+    <string name="common_off">Aus</string>
+    <string name="common_none">(keine)</string>
+    <string name="common_empty">(leer)</string>
+    <string name="common_unknown">Unbekannt</string>
+    <string name="common_not_present">Nicht vorhanden</string>
+    <string name="common_blocked">Von Android blockiert</string>
+    <string name="common_not_supported">Auf diesem Gerät nicht unterstützt</string>
+    <string name="common_unavailable">Nicht verfügbar (%1$s)</string>
+    <string name="common_just_now">gerade eben</string>
+</resources>

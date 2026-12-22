@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tier_passive_title">Passif</string>
+    <string name="tier_permissioned_title">Nécessite une autorisation</string>
+    <string name="tier_advanced_title">Avancé</string>
+    <string name="tier_passive_blurb">N\'importe quelle application sur votre %1$s peut lire ces valeurs. Aucune demande ne s\'affiche, et vous n\'avez rien à voir ni à approuver.</string>
+    <string name="tier_permissioned_blurb">Android affiche une demande d\'autorisation la première fois qu\'une application demande l\'accès.</string>
+    <string name="tier_advanced_blurb">Des utilisations astucieuses d\'API publiques pour en extraire plus de détails que prévu.</string>
+
+    <string name="cat_device_identity_title">Identité de l\'appareil</string>
+    <string name="cat_device_identity_subtitle">Modèle, build et identifiants matériels</string>
+
+    <string name="cat_advertising_title">Identifiant publicitaire</string>
+    <string name="cat_advertising_subtitle">L\'identifiant que les régies publicitaires utilisent pour vous suivre</string>
+
+    <string name="cat_right_now_title">En ce moment</string>
+    <string name="cat_right_now_subtitle">Appels, caméra, micro et déverrouillages, en direct</string>
+
+    <string name="cat_system_info_title">Infos système</string>
+    <string name="cat_system_info_subtitle">Noyau, environnement d\'exécution, mémoire et fonctionnalités matérielles</string>
+
+    <string name="cat_origin_title">Origine et âge</string>
+    <string name="cat_origin_subtitle">Quand votre modèle est sorti et où il a été vendu</string>
+
+    <string name="cat_system_settings_title">Paramètres système</string>
+    <string name="cat_system_settings_subtitle">Des paramètres que n\'importe quelle application peut lire discrètement</string>
+
+    <string name="cat_management_title">Travail et gestion</string>
+    <string name="cat_management_subtitle">Profils professionnels, applications d\'administration et restrictions</string>
+
+    <string name="cat_certificates_title">Certificats</string>
+    <string name="cat_certificates_subtitle">Certificats de confiance, y compris ceux que quelqu\'un a ajoutés</string>
+
+    <string name="cat_battery_title">Batterie et alimentation</string>
+    <string name="cat_battery_subtitle">Charge, état de la batterie et état thermique</string>
+
+    <string name="cat_storage_title">Stockage</string>
+    <string name="cat_storage_subtitle">Capacité, espace libre et volumes</string>
+
+    <string name="cat_display_title">Écran</string>
+    <string name="cat_display_subtitle">Caractéristiques de l\'écran et capacités de rendu</string>
+
+    <string name="cat_audio_title">Audio</string>
+    <string name="cat_audio_subtitle">Appareils audio, volumes et capacités</string>
+
+    <string name="cat_locale_title">Langue et région</string>
+    <string name="cat_locale_subtitle">Paramètres de langue, de région et d\'heure</string>
+
+    <string name="cat_accessibility_title">Accessibilité</string>
+    <string name="cat_accessibility_subtitle">Paramètres et services d\'accessibilité</string>
+
+    <string name="cat_clipboard_title">Presse-papiers</string>
+    <string name="cat_clipboard_subtitle">Activité du presse-papiers et types de contenu</string>
+
+    <string name="cat_sensors_title">Capteurs</string>
+    <string name="cat_sensors_subtitle">Capteurs de mouvement et d\'environnement, en direct</string>
+
+    <string name="cat_network_title">Réseau</string>
+    <string name="cat_network_subtitle">Interfaces, adresses, DNS et signaux VPN</string>
+
+    <string name="cat_carrier_title">Opérateur et SIM</string>
+    <string name="cat_carrier_subtitle">Infos sur l\'opérateur mobile, partagées sans rien demander</string>
+
+    <string name="cat_cameras_title">Caméras</string>
+    <string name="cat_cameras_subtitle">Caméras disponibles et leurs capacités</string>
+
+    <string name="cat_graphics_title">Graphismes</string>
+    <string name="cat_graphics_subtitle">Infos sur le GPU, OpenGL et Vulkan</string>
+
+    <string name="cat_fonts_title">Polices</string>
+    <string name="cat_fonts_subtitle">Polices système installées</string>
+
+    <string name="cat_voices_title">Synthèse vocale</string>
+    <string name="cat_voices_subtitle">Moteurs de synthèse vocale et voix installées</string>
+
+    <string name="cat_default_apps_title">Applications et services par défaut</string>
+    <string name="cat_default_apps_subtitle">Votre navigateur, votre clavier, votre lanceur et plus encore</string>
+
+    <string name="cat_app_info_title">Application et installation</string>
+    <string name="cat_app_info_subtitle">Version et détails d\'installation de cette application</string>
+
+    <string name="cat_activity_title">Activité et pas</string>
+    <string name="cat_activity_subtitle">Nombre de pas depuis votre dernier redémarrage</string>
+
+    <string name="cat_location_title">Position</string>
+    <string name="cat_location_subtitle">Coordonnées, réseaux Wi-Fi et antennes-relais</string>
+
+    <string name="cat_bluetooth_subtitle">Appareils associés et équipements à proximité</string>
+
+    <string name="cat_google_account_title">Compte Google</string>
+    <string name="cat_google_account_subtitle">Votre adresse e-mail Google et les autres comptes connectés</string>
+
+    <string name="cat_contacts_title">Contacts</string>
+    <string name="cat_contacts_subtitle">Métadonnées du carnet d\'adresses</string>
+
+    <string name="cat_photos_title">Photos et vidéos</string>
+    <string name="cat_photos_subtitle">Taille de la bibliothèque, lieux et appareils photo utilisés</string>
+
+    <string name="cat_calendar_title">Agenda</string>
+    <string name="cat_calendar_subtitle">Agendas, comptes et événements</string>
+
+    <string name="cat_phone_title">Téléphone et SIM</string>
+    <string name="cat_phone_subtitle">Numéro de téléphone, cartes SIM et réseau</string>
+
+    <string name="cat_music_title">Musique</string>
+    <string name="cat_music_subtitle">Taille de la bibliothèque et goûts musicaux</string>
+
+    <string name="cat_installed_apps_title">Détection des applications installées</string>
+    <string name="cat_installed_apps_subtitle">Détection d\'applications via la visibilité des packages</string>
+    <string name="cat_app_permissions_title">Autorisations des applications</string>
+    <string name="cat_app_permissions_subtitle">Ce que vos autres applications ont le droit de faire</string>
+
+    <string name="cat_webview_title">Empreinte WebView</string>
+    <string name="cat_webview_subtitle">Fingerprinting de type navigateur</string>
+
+    <string name="cat_reinstall_title">Suivi après réinstallation</string>
+    <string name="cat_reinstall_subtitle">Des identifiants qui survivent à la désinstallation d\'une application</string>
+
+    <string name="cat_local_network_title">Réseau local</string>
+    <string name="cat_local_network_subtitle">Smart TV, enceintes et votre routeur sur votre réseau Wi-Fi</string>
+
+    <string name="cat_activity_perm_title">Activité physique</string>
+    <string name="cat_location_perm_title">Position</string>
+    <string name="cat_bluetooth_perm_title">Appareils à proximité</string>
+    <string name="cat_bluetooth_perm_title_legacy">Position (pour le Bluetooth)</string>
+    <string name="cat_contacts_perm_title">Contacts</string>
+    <string name="cat_photos_perm_title">Photos et vidéos</string>
+    <string name="cat_calendar_perm_title">Agenda</string>
+    <string name="cat_phone_perm_title">Téléphone</string>
+    <string name="cat_music_perm_title">Musique et audio</string>
+
+    <string name="cat_activity_perm_why">Votre podomètre fait le total de vos pas depuis le dernier redémarrage de votre %1$s. Rapporté à la durée de fonctionnement, il montre votre niveau d\'activité.</string>
+    <string name="cat_location_perm_why">Une seule mesure de coordonnées peut vous situer à quelques mètres près. L\'altitude affine encore le résultat, souvent jusqu\'à l\'étage précis d\'un bâtiment.</string>
+    <string name="cat_bluetooth_perm_why">Vos appareils associés et une courte recherche des appareils à proximité révèlent les enceintes, écouteurs, montres et voitures qui vous entourent, souvent avec le nom de leurs propriétaires.</string>
+    <string name="cat_google_account_perm_why">Android masque vos comptes aux applications, mais pas à celles qui peuvent lire vos contacts. Vos contacts sont enregistrés dans votre compte Google : son adresse e-mail est donc transmise avec eux.</string>
+    <string name="cat_contacts_perm_why">Le nombre de contacts, les applications depuis lesquelles ils sont synchronisés et les libellés que vous utilisez (Maman, Conjoint, Travail) donnent une idée de votre entourage et de vos relations.</string>
+    <string name="cat_photos_perm_why">Le nombre de photos, le nom des albums, les lieux où vous avez pris vos photos et les appareils photo utilisés révèlent vos habitudes et les téléphones que vous avez eus, sans qu\'une application vous montre une seule image.</string>
+    <string name="cat_calendar_perm_why">Le nombre d\'événements, les agendas que vous synchronisez et les comptes associés (Google, Exchange, Samsung) reflètent vos habitudes et les services que vous utilisez.</string>
+    <string name="cat_phone_perm_why">Votre numéro de téléphone, vos cartes SIM et les informations sur votre opérateur associent votre %1$s à un compte réel.</string>
+    <string name="cat_music_perm_why">La taille de votre bibliothèque musicale ainsi que vos artistes et genres préférés sont des indices sur vos goûts, que les régies publicitaires et les réseaux de recommandation paient pour obtenir.</string>
+
+    <string name="cat_screen_time_title">Temps d\'écran</string>
+    <string name="cat_screen_time_subtitle">Utilisation des applications, déverrouillages et heures de sommeil</string>
+    <string name="cat_screen_time_perm_title">Accès aux données d\'utilisation</string>
+    <string name="cat_screen_time_perm_why">Avec l\'accès aux données d\'utilisation, une application voit combien de temps vous passez dans chaque application, combien de fois vous déverrouillez votre %1$s et quand vous le posez pour la nuit. Les applications iPhone ne peuvent pas lire ce type de données.</string>
+</resources>

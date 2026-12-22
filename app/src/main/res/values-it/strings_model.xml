@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text from model/Model.kt: sensitivity tiers and signal categories. -->
+<resources>
+
+    <!-- ========== Sensitivity tiers ========== -->
+
+    <string name="tier_passive_title">Passivo</string>
+    <string name="tier_permissioned_title">Richiede autorizzazione</string>
+    <string name="tier_advanced_title">Avanzato</string>
+    <string name="tier_passive_blurb">Qualsiasi app sul tuo %1$s può leggere questi dati. Non compare alcuna richiesta e non c\'è niente da vedere o da approvare.</string>
+    <string name="tier_permissioned_blurb">Android mostra una richiesta la prima volta che un\'app chiede l\'accesso.</string>
+    <string name="tier_advanced_blurb">Usi astuti delle API pubbliche per ricavare più dettagli di quanti dovrebbero rivelarne.</string>
+
+    <!-- ========== Signal categories ========== -->
+
+    <string name="cat_device_identity_title">Identità del dispositivo</string>
+    <string name="cat_device_identity_subtitle">Modello, build e identificatori hardware</string>
+
+    <string name="cat_advertising_title">ID pubblicità</string>
+    <string name="cat_advertising_subtitle">L\'ID che le reti pubblicitarie usano per seguirti</string>
+
+    <string name="cat_right_now_title">In questo momento</string>
+    <string name="cat_right_now_subtitle">Chiamate, fotocamera, microfono e sblocchi, in tempo reale</string>
+
+    <string name="cat_system_info_title">Informazioni di sistema</string>
+    <string name="cat_system_info_subtitle">Kernel, runtime, memoria e funzionalità hardware</string>
+
+    <string name="cat_origin_title">Origine ed età</string>
+    <string name="cat_origin_subtitle">Quando è uscito il tuo modello e dove è stato venduto</string>
+
+    <string name="cat_system_settings_title">Impostazioni di sistema</string>
+    <string name="cat_system_settings_subtitle">Impostazioni che qualsiasi app può leggere in silenzio</string>
+
+    <string name="cat_management_title">Lavoro e gestione</string>
+    <string name="cat_management_subtitle">Profili di lavoro, app di amministrazione e restrizioni</string>
+
+    <string name="cat_certificates_title">Certificati</string>
+    <string name="cat_certificates_subtitle">Certificati attendibili, compresi quelli aggiunti da qualcuno</string>
+
+    <string name="cat_battery_title">Batteria e alimentazione</string>
+    <string name="cat_battery_subtitle">Carica, salute della batteria e stato termico</string>
+
+    <string name="cat_storage_title">Spazio di archiviazione</string>
+    <string name="cat_storage_subtitle">Capacità, spazio libero e volumi</string>
+
+    <string name="cat_display_title">Schermo</string>
+    <string name="cat_display_subtitle">Specifiche dello schermo e capacità di rendering</string>
+
+    <string name="cat_audio_title">Audio</string>
+    <string name="cat_audio_subtitle">Dispositivi audio, volumi e funzionalità</string>
+
+    <string name="cat_locale_title">Lingua e regione</string>
+    <string name="cat_locale_subtitle">Impostazioni di lingua, regione e ora</string>
+
+    <string name="cat_accessibility_title">Accessibilità</string>
+    <string name="cat_accessibility_subtitle">Impostazioni e servizi di accessibilità</string>
+
+    <string name="cat_clipboard_title">Appunti</string>
+    <string name="cat_clipboard_subtitle">Attività degli appunti e tipi di contenuto</string>
+
+    <string name="cat_sensors_title">Sensori</string>
+    <string name="cat_sensors_subtitle">Sensori di movimento e ambientali, in tempo reale</string>
+
+    <string name="cat_network_title">Rete</string>
+    <string name="cat_network_subtitle">Interfacce, indirizzi, DNS e segnali VPN</string>
+
+    <string name="cat_carrier_title">Operatore e SIM</string>
+    <string name="cat_carrier_subtitle">Dettagli dell\'operatore mobile condivisi senza chiedere</string>
+
+    <string name="cat_cameras_title">Fotocamere</string>
+    <string name="cat_cameras_subtitle">Gamma di fotocamere e funzionalità</string>
+
+    <string name="cat_graphics_title">Grafica</string>
+    <string name="cat_graphics_subtitle">Dettagli su GPU, OpenGL e Vulkan</string>
+
+    <string name="cat_fonts_title">Caratteri</string>
+    <string name="cat_fonts_subtitle">Caratteri di sistema installati</string>
+
+    <string name="cat_voices_title">Sintesi vocale</string>
+    <string name="cat_voices_subtitle">Motori di sintesi vocale e voci installate</string>
+
+    <string name="cat_default_apps_title">App e servizi predefiniti</string>
+    <string name="cat_default_apps_subtitle">Il tuo browser, la tastiera, il launcher e altro</string>
+
+    <string name="cat_app_info_title">App e installazione</string>
+    <string name="cat_app_info_subtitle">Build e dettagli di installazione di questa app</string>
+
+    <string name="cat_activity_title">Attività e passi</string>
+    <string name="cat_activity_subtitle">Passi contati dall\'ultimo riavvio</string>
+
+    <string name="cat_location_title">Posizione</string>
+    <string name="cat_location_subtitle">Coordinate, reti Wi-Fi e celle telefoniche</string>
+
+    <string name="cat_bluetooth_subtitle">Dispositivi accoppiati e apparecchi nelle vicinanze</string>
+
+    <string name="cat_google_account_title">Account Google</string>
+    <string name="cat_google_account_subtitle">La tua email Google e gli altri account a cui hai eseguito l\'accesso</string>
+
+    <string name="cat_contacts_title">Contatti</string>
+    <string name="cat_contacts_subtitle">Metadati della rubrica</string>
+
+    <string name="cat_photos_title">Foto e video</string>
+    <string name="cat_photos_subtitle">Dimensioni della libreria, luoghi e fotocamere usate</string>
+
+    <string name="cat_calendar_title">Calendario</string>
+    <string name="cat_calendar_subtitle">Calendari, account ed eventi</string>
+
+    <string name="cat_phone_title">Telefono e SIM</string>
+    <string name="cat_phone_subtitle">Numero di telefono, SIM e rete</string>
+
+    <string name="cat_music_title">Musica</string>
+    <string name="cat_music_subtitle">Dimensioni della libreria e gusti musicali</string>
+
+    <string name="cat_installed_apps_title">Scansione delle app installate</string>
+    <string name="cat_installed_apps_subtitle">Rilevamento delle app tramite la visibilità dei pacchetti</string>
+    <string name="cat_app_permissions_title">Autorizzazioni delle app</string>
+    <string name="cat_app_permissions_subtitle">Cosa possono fare le tue altre app</string>
+
+    <string name="cat_webview_title">Impronta digitale della WebView</string>
+    <string name="cat_webview_subtitle">Impronta digitale in stile browser</string>
+
+    <string name="cat_reinstall_title">Tracciamento delle reinstallazioni</string>
+    <string name="cat_reinstall_subtitle">ID che sopravvivono alla disinstallazione di un\'app</string>
+
+    <string name="cat_local_network_title">Rete locale</string>
+    <string name="cat_local_network_subtitle">Smart TV, altoparlanti e il tuo router sulla tua rete Wi-Fi</string>
+
+    <!-- ========== Permission screen ========== -->
+
+    <string name="cat_activity_perm_title">Attività fisica</string>
+    <string name="cat_location_perm_title">Posizione</string>
+    <string name="cat_bluetooth_perm_title">Dispositivi nelle vicinanze</string>
+    <string name="cat_bluetooth_perm_title_legacy">Posizione (per il Bluetooth)</string>
+    <string name="cat_contacts_perm_title">Contatti</string>
+    <string name="cat_photos_perm_title">Foto e video</string>
+    <string name="cat_calendar_perm_title">Calendario</string>
+    <string name="cat_phone_perm_title">Telefono</string>
+    <string name="cat_music_perm_title">Musica e audio</string>
+
+    <!-- Permission rationales -->
+    <string name="cat_activity_perm_why">Il contapassi tiene un totale progressivo dall\'ultimo riavvio del tuo %1$s. Insieme al tempo di attività, mostra il tuo livello di attività fisica.</string>
+    <string name="cat_location_perm_why">Una singola lettura delle coordinate può individuarti con un margine di pochi metri. L\'altitudine restringe ancora di più il campo, spesso fino a un piano specifico di un edificio.</string>
+    <string name="cat_bluetooth_perm_why">I tuoi dispositivi accoppiati e una breve scansione di quelli vicini rivelano gli altoparlanti, le cuffie, gli orologi e le auto intorno a te, spesso con i nomi dei loro proprietari.</string>
+    <string name="cat_google_account_perm_why">Android nasconde i tuoi account alle app, ma non a quelle che possono leggere i tuoi contatti. I tuoi contatti sono salvati nel tuo account Google, quindi il suo indirizzo email arriva insieme a loro.</string>
+    <string name="cat_contacts_perm_why">Il numero di contatti, le app da cui si sincronizzano e le etichette che usi (Mamma, Coniuge, Lavoro) rivelano la tua cerchia sociale e le tue relazioni.</string>
+    <string name="cat_photos_perm_why">Il numero di foto, i nomi degli album, i luoghi in cui hai scattato le foto e le fotocamere usate rivelano le tue abitudini e i telefoni che hai avuto, senza che un\'app ti mostri una sola immagine.</string>
+    <string name="cat_calendar_perm_why">Il numero di eventi, i calendari che sincronizzi e gli account da cui provengono (Google, Exchange, Samsung) riflettono la tua routine e i servizi che usi.</string>
+    <string name="cat_phone_perm_why">Il tuo numero di telefono, le tue SIM e i dettagli del tuo operatore collegano questo %1$s a un account reale.</string>
+    <string name="cat_music_perm_why">Il numero di brani nella libreria e i tuoi artisti e generi preferiti sono segnali sui tuoi gusti che le reti pubblicitarie e di raccomandazione pagano per ottenere.</string>
+
+    <string name="cat_screen_time_title">Tempo di utilizzo</string>
+    <string name="cat_screen_time_subtitle">Uso delle app, sblocchi e orari del sonno</string>
+    <string name="cat_screen_time_perm_title">Accesso ai dati di utilizzo</string>
+    <string name="cat_screen_time_perm_why">Con l\'accesso ai dati di utilizzo, un\'app vede quanto tempo passi in ogni app, quante volte sblocchi il tuo %1$s e quando lo metti giù per la notte. Le app per iPhone non possono leggere questo tipo di dati.</string>
+</resources>

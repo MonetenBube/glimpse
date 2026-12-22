@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals in the categories that need a permission: Location, Bluetooth, Contacts, Google Account, Photos & Videos, Calendar, Phone & SIM and Music (providers/PermissionedProviders.kt). -->
+<resources>
+
+    <!-- Location -->
+
+    <!-- Entry label: satellites of a navigation system other than GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS or NavIC -->
+    <string name="perm_location_constellation_other_label">Other</string>
+    <!-- Signal name: whether the app may see the precise location or only an approximate area -->
+    <string name="perm_location_access_name">Access level</string>
+    <string name="perm_location_access_why">Android lets you share an approximate area instead of an exact spot.</string>
+    <!-- Value: the app may see the exact location -->
+    <string name="perm_location_access_precise_value">Precise</string>
+    <!-- Value: the app may only see an approximate area -->
+    <string name="perm_location_access_approximate_value">Approximate</string>
+    <!-- Signal name: the device location (shown when no reading was available) -->
+    <string name="perm_location_none_name">Location</string>
+    <string name="perm_location_none_why">No reading was available.</string>
+    <!-- Value: no location reading could be taken. "Fix" means a location reading. -->
+    <string name="perm_location_none_value">No fix. Turn on location services, or try again near a window.</string>
+    <!-- Signal name: latitude and longitude -->
+    <string name="perm_location_coordinates_name">Coordinates</string>
+    <string name="perm_location_coordinates_why">Latitude and longitude. A precise reading can pin you to a single building.</string>
+    <string name="perm_location_coordinates_latitude_label">Latitude</string>
+    <string name="perm_location_coordinates_longitude_label">Longitude</string>
+    <!-- Signal name: how accurate the location reading is -->
+    <string name="perm_location_accuracy_name">Accuracy</string>
+    <string name="perm_location_accuracy_why">How sure the reading is, as a radius around the point.</string>
+    <!-- Signal name: height above sea level -->
+    <string name="perm_location_altitude_name">Altitude</string>
+    <string name="perm_location_altitude_why">Height above sea level. With the coordinates it can place you on a particular floor.</string>
+    <!-- Signal name: how fast the device was moving -->
+    <string name="perm_location_speed_name">Speed</string>
+    <string name="perm_location_speed_why">How fast you were moving at the time.</string>
+    <!-- Signal name: which location system produced the reading -->
+    <string name="perm_location_source_name">Source</string>
+    <string name="perm_location_source_why">Which location system produced the reading.</string>
+    <!-- Signal name: how long ago the location reading was taken -->
+    <string name="perm_location_age_name">Reading taken</string>
+    <string name="perm_location_age_why">How old the reading is.</string>
+    <!-- Signal name: whether the location came from an app that fakes the location -->
+    <string name="perm_location_mock_name">From a fake-location app</string>
+    <string name="perm_location_mock_why">Apps check this to catch location spoofing.</string>
+    <!-- Signal name: Wi-Fi networks in range -->
+    <string name="perm_location_wifi_name">Wi-Fi networks around you</string>
+    <!-- The value lists each network's name and its router's hardware address -->
+    <string name="perm_location_wifi_why">Listed with each router\'s hardware address, strongest signal first. Large databases know where these routers stand, so this list alone can show where you are.</string>
+    <!-- Entry label: how many networks were found -->
+    <string name="perm_location_wifi_count_label">Networks found</string>
+    <!-- Shown instead of the name for a network that hides it -->
+    <string name="perm_location_wifi_hidden_label">(hidden)</string>
+    <!-- Signal name: mobile network cells in range -->
+    <string name="perm_location_cells_name">Cell towers around you</string>
+    <!-- The value lists numbers such as 262-02 / 12345 / 27447297 -->
+    <string name="perm_location_cells_why">Each number names a country and network, an area, and one cell. Databases turn it into a place on the map.</string>
+    <!-- Entry label: how many cells the phone hears -->
+    <string name="perm_location_cells_count_label">Cells in range</string>
+    <!-- Entry label for the cell the phone is using. %1$s is the network generation, such as 4G. -->
+    <string name="perm_location_cells_connected_label">%1$s, connected</string>
+    <!-- Signal name: navigation satellites the receiver can hear -->
+    <string name="perm_location_satellites_name">Satellites in view</string>
+    <string name="perm_location_satellites_why">Which navigation systems your receiver hears right now. Support for each system depends on the chip.</string>
+    <!-- %1$d is how many satellites of one navigation system the receiver sees, %2$d is how many of them it uses for the location reading -->
+    <string name="perm_location_satellites_value">%1$d seen, %2$d used</string>
+    <!-- Signal name: the satellite navigation (GNSS) chip -->
+    <string name="perm_location_gnss_name">Satellite receiver</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_location_gnss_why">The model and hardware year of your %1$s\'s GNSS chip.</string>
+    <!-- Entry label: model name of the GNSS chip -->
+    <string name="perm_location_gnss_model_label">Model</string>
+    <!-- Entry label: the year of the GNSS chip hardware -->
+    <string name="perm_location_gnss_year_label">Year</string>
+    <!-- Signal name: location systems built into Android -->
+    <string name="perm_location_providers_name">Location providers</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_location_providers_why">The location systems built into Android on this %1$s.</string>
+
+    <!-- Bluetooth -->
+
+    <!-- Type of a paired Bluetooth device: headphones, speakers and other audio or video gear -->
+    <string name="perm_bluetooth_class_audio_value">Audio</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_computer_value">Computer</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_phone_value">Phone</string>
+    <!-- Type of a paired Bluetooth device: a watch, fitness band or similar worn device -->
+    <string name="perm_bluetooth_class_wearable_value">Wearable</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_peripheral_value">Keyboard, mouse, or controller</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_health_value">Health device</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_toy_value">Toy</string>
+    <!-- Type of a paired Bluetooth device -->
+    <string name="perm_bluetooth_class_imaging_value">Printer or camera</string>
+    <!-- Type of a paired Bluetooth device: a router or other network device -->
+    <string name="perm_bluetooth_class_networking_value">Network device</string>
+    <!-- Type of a paired Bluetooth device that fits no other type -->
+    <string name="perm_bluetooth_class_other_value">Other</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_bluetooth_none_why">This %1$s has no Bluetooth radio.</string>
+    <!-- Signal name: whether Bluetooth is turned on -->
+    <string name="perm_bluetooth_on_name">Bluetooth on</string>
+    <string name="perm_bluetooth_on_why">Whether the radio is on. It needs to be on for a scan.</string>
+    <!-- Signal name: the name this device shows to other Bluetooth devices -->
+    <string name="perm_bluetooth_name_name">Your Bluetooth name</string>
+    <string name="perm_bluetooth_name_why">What nearby devices see when they look for yours. It often includes your name.</string>
+    <!-- Signal name: Bluetooth devices this device has been paired with -->
+    <string name="perm_bluetooth_paired_name">Paired devices</string>
+    <string name="perm_bluetooth_paired_why">Everything you\'ve paired with: headphones, cars, watches, speakers. The list is close to unique, and names often include their owners\'.</string>
+    <!-- Signal name: Bluetooth devices broadcasting nearby -->
+    <string name="perm_bluetooth_nearby_name">Nearby devices</string>
+    <string name="perm_bluetooth_nearby_count_why">Bluetooth devices broadcasting around you during a six-second scan. A busy café and a quiet home look very different.</string>
+    <!-- Signal name: names broadcast by nearby Bluetooth devices -->
+    <string name="perm_bluetooth_nearby_names_name">Nearby device names</string>
+    <string name="perm_bluetooth_nearby_names_why">Names that nearby devices broadcast to anyone listening.</string>
+    <!-- Signal name: brands of nearby Bluetooth devices -->
+    <string name="perm_bluetooth_makers_name">Nearby brands</string>
+    <string name="perm_bluetooth_makers_why">Brands of the nearby devices, read from their broadcast data.</string>
+    <!-- Entry label for a company with no known name. %1$s is a four-digit hexadecimal Bluetooth company code, such as 004C. -->
+    <string name="perm_bluetooth_makers_company_label">Company 0x%1$s</string>
+    <!-- How many nearby devices of one brand were seen. %1$d is the number of devices. -->
+    <plurals name="perm_bluetooth_makers_devices_value">
+        <item quantity="one">%1$d device</item>
+        <item quantity="other">%1$d devices</item>
+    </plurals>
+    <string name="perm_bluetooth_off_why">Turn Bluetooth on and refresh to scan.</string>
+    <string name="perm_bluetooth_off_value">Bluetooth is off</string>
+    <!-- Signal name: newer Bluetooth features the chip supports -->
+    <string name="perm_bluetooth_features_name">Bluetooth features</string>
+    <string name="perm_bluetooth_features_why">Which newer Bluetooth features the chip supports.</string>
+    <!-- Entry label: Bluetooth Low Energy long range mode. "Coded PHY" is the technical name; keep it. -->
+    <string name="perm_bluetooth_features_long_range_label">Long range (Coded PHY)</string>
+    <!-- Entry label: Bluetooth Low Energy extended advertising (larger broadcast packets) -->
+    <string name="perm_bluetooth_features_extended_adv_label">Extended advertising</string>
+
+    <!-- Account types (Contacts and Google Account) -->
+
+    <!-- Account type: contacts that Samsung phones store on the device itself -->
+    <string name="perm_account_samsung_device_label">Samsung (on device)</string>
+    <!-- Account type: a Samsung account -->
+    <string name="perm_account_samsung_label">Samsung account</string>
+    <!-- Account type: a Microsoft work or school account -->
+    <string name="perm_account_microsoft_work_label">Microsoft work account</string>
+
+    <!-- Contacts -->
+
+    <!-- Signal name: number of contacts in the address book -->
+    <string name="perm_contacts_total_name">Contacts</string>
+    <string name="perm_contacts_total_why">How many people are in your address book.</string>
+    <!-- Signal name: contacts counted by favorites, phone numbers and photos -->
+    <string name="perm_contacts_breakdown_name">Breakdown</string>
+    <string name="perm_contacts_breakdown_why">Favorites, numbers, and photos. They show how carefully you keep your contacts.</string>
+    <!-- Entry label: number of contacts marked as favorites -->
+    <string name="perm_contacts_breakdown_favorites_label">Favorites</string>
+    <!-- Entry label: number of contacts with a phone number -->
+    <string name="perm_contacts_breakdown_number_label">With number</string>
+    <!-- Entry label: number of contacts with a photo -->
+    <string name="perm_contacts_breakdown_photo_label">With photo</string>
+    <!-- Signal name: accounts and apps the contacts are synced from -->
+    <string name="perm_contacts_accounts_name">Synced from</string>
+    <string name="perm_contacts_accounts_why">Which accounts and apps store contacts here. Messaging apps like WhatsApp and Signal add their own.</string>
+    <!-- Entry label: contacts stored only on this device, not in any account -->
+    <string name="perm_contacts_accounts_local_label">This device only</string>
+    <!-- How many contact entries one account holds. %1$d is the number of entries. -->
+    <plurals name="perm_contacts_accounts_entries_value">
+        <item quantity="one">%1$d entry</item>
+        <item quantity="other">%1$d entries</item>
+    </plurals>
+    <!-- Signal name: custom phone number labels and relationships in contacts -->
+    <string name="perm_contacts_labels_name">Custom labels and relationships</string>
+    <string name="perm_contacts_labels_why">Labels you\'ve given numbers and relationships, like Mom or Work.</string>
+    <!-- Signal name: contact groups -->
+    <string name="perm_contacts_groups_name">Groups</string>
+    <string name="perm_contacts_groups_why">Contact groups and labels you\'ve created or synced.</string>
+    <!-- Signal name: when a contact was last added or edited -->
+    <string name="perm_contacts_last_edit_name">Last contact change</string>
+    <string name="perm_contacts_last_edit_why">When a contact was last added or edited. It hints at how recently you met someone.</string>
+
+    <!-- Google Account -->
+
+    <!-- Signal name: Google accounts signed in on the device -->
+    <string name="perm_google_account_google_name">Google accounts</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_google_account_google_why">The email addresses you\'re signed in to Google with on this %1$s. Any app you let read your contacts can see them. Unlike an advertising ID, you can\'t reset an email address.</string>
+    <!-- Signal name: non-Google accounts on the device -->
+    <string name="perm_google_account_others_name">Other accounts</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_google_account_others_why">Accounts other apps added to your %1$s. Messaging apps often use your phone number as the account name.</string>
+    <!-- Signal name: the user's own name from their contact card -->
+    <string name="perm_google_account_name_name">Your name</string>
+    <string name="perm_google_account_name_why">The name on your own contact card. Some phones fill it in during setup from your account.</string>
+    <!-- Signal name. %1$s is the app name (Glimpse). "them" means the accounts. -->
+    <string name="perm_google_account_sources_name">Where %1$s found them</string>
+    <string name="perm_google_account_sources_why">How each source exposed your accounts. Without any permission, the account list shows none of them.</string>
+    <!-- Entry label: the list of accounts Android gives to apps -->
+    <string name="perm_google_account_sources_list_label">Account list</string>
+    <!-- Entry label: accounts found through the contacts -->
+    <string name="perm_google_account_sources_contacts_label">Contacts</string>
+    <!-- Entry label: accounts found through the calendars -->
+    <string name="perm_google_account_sources_calendars_label">Calendars</string>
+    <!-- Signal name: apps that can add accounts to the device -->
+    <string name="perm_google_account_services_name">Apps that hold accounts</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_google_account_services_why">Apps that can add accounts to your %1$s, like messaging, email, and work apps. Any app can read this list without asking.</string>
+
+    <!-- Photos & Videos -->
+
+    <!-- Signal name: whether the app may see all photos or only selected ones -->
+    <string name="perm_photos_access_name">Access level</string>
+    <string name="perm_photos_access_why">Since Android 14 you can share only some photos. Apps can still tell how many you picked.</string>
+    <!-- Value: the app may only see the photos the user picked -->
+    <string name="perm_photos_access_partial_value">Selected photos only</string>
+    <!-- Value: the app may see the whole photo library -->
+    <string name="perm_photos_access_full_value">Full library</string>
+    <!-- Signal name: number of photos -->
+    <string name="perm_photos_photos_name">Photos</string>
+    <string name="perm_photos_photos_why">How many photos you keep.</string>
+    <!-- Signal name: number and total length of videos -->
+    <string name="perm_photos_videos_name">Videos</string>
+    <string name="perm_photos_videos_why">How many videos you keep and their total length.</string>
+    <!-- Entry label: number of videos -->
+    <string name="perm_photos_videos_count_label">Count</string>
+    <!-- Entry label: combined length of all videos -->
+    <string name="perm_photos_videos_length_label">Total length</string>
+    <!-- Signal name: dates of the oldest and newest photos -->
+    <string name="perm_photos_range_name">Oldest and newest</string>
+    <string name="perm_photos_range_why">When your library starts and ends. The oldest date hints at how long you\'ve carried your photos from phone to phone.</string>
+    <!-- Entry label: date of the oldest photo -->
+    <string name="perm_photos_range_oldest_label">Oldest</string>
+    <!-- Entry label: date of the newest photo -->
+    <string name="perm_photos_range_newest_label">Newest</string>
+    <!-- Signal name: how many photos have a GPS position saved inside -->
+    <string name="perm_photos_located_name">Photos with a location</string>
+    <!-- %1$s is the app name, %2$d is a number such as 500 -->
+    <string name="perm_photos_located_why">Your camera app can save the exact spot inside each photo. %1$s checks up to %2$d of your newest ones.</string>
+    <!-- Entry label: how many photos were checked -->
+    <string name="perm_photos_located_checked_label">Checked</string>
+    <!-- Entry label: how many of the checked photos have a location -->
+    <string name="perm_photos_located_found_label">With a location</string>
+    <!-- Value when the permission to read photo locations is missing. %1$s is the app name. -->
+    <string name="perm_photos_located_blocked_value">Hidden by Android. %1$s isn\'t allowed to read photo locations.</string>
+    <!-- Signal name: places where photos were taken, as rounded coordinates -->
+    <string name="perm_photos_places_name">Places in your photos</string>
+    <string name="perm_photos_places_why">Rounded to about a kilometer here. The photos hold the exact spot, and the place that comes up most is often home.</string>
+    <!-- Next to a place: how many photos were taken there. %1$d is the count, %2$s is the date of the newest one, such as 2026-05-01. -->
+    <plurals name="perm_photos_places_count_value">
+        <item quantity="one">%1$d photo, last on %2$s</item>
+        <item quantity="other">%1$d photos, last on %2$s</item>
+    </plurals>
+    <!-- Signal name: photo albums and folders -->
+    <string name="perm_photos_albums_name">Albums</string>
+    <string name="perm_photos_albums_why">Album and folder names with their photo counts. Names like Screenshots, WhatsApp Images, or a trip say a lot.</string>
+    <!-- Entry label: photos that are not in any album -->
+    <string name="perm_photos_albums_none_label">(no album)</string>
+    <!-- Signal name: camera models that took the newest photos -->
+    <string name="perm_photos_cameras_name">Cameras that took your recent photos</string>
+    <string name="perm_photos_cameras_why">Read from the camera details saved inside your 30 newest photos. Older phones in the list reveal the devices you\'ve owned.</string>
+
+    <!-- Calendar -->
+
+    <!-- Account type of a calendar stored only on this device -->
+    <string name="perm_calendar_account_local_value">On this device</string>
+    <!-- Signal name: calendars on the device -->
+    <string name="perm_calendar_calendars_name">Calendars</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_calendar_calendars_why">Every calendar on your %1$s and the kind of account it syncs from. Holiday and sports calendars hint at where you\'re from and what you follow.</string>
+    <!-- Entry label: a calendar that has no name -->
+    <string name="perm_calendar_calendars_unnamed_label">(unnamed)</string>
+    <!-- Signal name: accounts the calendars sync from -->
+    <string name="perm_calendar_accounts_name">Accounts</string>
+    <string name="perm_calendar_accounts_why">The accounts your calendars sync from. They\'re usually email addresses.</string>
+    <!-- Signal name: number of calendar events stored -->
+    <string name="perm_calendar_events_name">Events stored</string>
+    <string name="perm_calendar_events_why">How many events your calendars hold.</string>
+    <!-- Signal name: how many events are around the current date -->
+    <string name="perm_calendar_busy_name">Around today</string>
+    <string name="perm_calendar_busy_why">How busy your calendar is. A packed schedule and an empty one look very different.</string>
+    <!-- Entry label: number of events in the past 30 days -->
+    <string name="perm_calendar_busy_past_label">Past 30 days</string>
+    <!-- Entry label: number of events in the next 30 days -->
+    <string name="perm_calendar_busy_next_label">Next 30 days</string>
+    <!-- Signal name: date of the earliest calendar event -->
+    <string name="perm_calendar_oldest_name">Oldest event</string>
+    <string name="perm_calendar_oldest_why">The earliest event you still have. It shows how long you\'ve kept the same calendar.</string>
+
+    <!-- Phone & SIM -->
+
+    <!-- Mobile network type: calls and data over Wi-Fi -->
+    <string name="perm_phone_network_wifi_calling_value">Wi-Fi calling</string>
+    <!-- Mobile network type with no known name. %1$d is Android's numeric code for the network type. -->
+    <string name="perm_phone_network_type_code_value">Type %1$d</string>
+    <!-- Signal name: the mobile (cellular) radio -->
+    <string name="perm_phone_none_name">Cellular</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_phone_none_why">This %1$s has no mobile radio.</string>
+    <!-- Signal name: the user's own phone number -->
+    <string name="perm_phone_number_name">Phone number</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_phone_number_why">Your number, if your carrier stored it on the SIM. It ties this %1$s straight to you.</string>
+    <!-- Value: the carrier did not store the phone number on the SIM card -->
+    <string name="perm_phone_number_not_stored_value">(not stored on the SIM)</string>
+    <!-- Signal name: number of SIM cards in use -->
+    <string name="perm_phone_sims_name">Active SIMs</string>
+    <string name="perm_phone_sims_why">How many SIMs are in use right now.</string>
+    <!-- Signal name for one SIM card. %1$d is the SIM slot number, starting at 1. -->
+    <string name="perm_phone_sim_name">SIM in slot %1$d</string>
+    <string name="perm_phone_sim_why">Each SIM\'s name, carrier, country, and type.</string>
+    <!-- Entry label: the name of the SIM card -->
+    <string name="perm_phone_sim_display_name_label">Name</string>
+    <!-- Entry label: the mobile carrier (operator) -->
+    <string name="perm_phone_sim_carrier_label">Carrier</string>
+    <!-- Entry label: the SIM card's country -->
+    <string name="perm_phone_sim_country_label">Country</string>
+    <!-- Entry label: the mobile network code (MCC-MNC) -->
+    <string name="perm_phone_sim_network_code_label">Network code</string>
+    <!-- Entry label: the phone number of the SIM card -->
+    <string name="perm_phone_sim_number_label">Number</string>
+    <!-- Signal name: the mobile network technology in use, such as 4G or 5G -->
+    <string name="perm_phone_network_type_name">Network type</string>
+    <string name="perm_phone_network_type_why">The mobile technology you\'re on right now.</string>
+    <!-- Signal name: mobile signal strength -->
+    <string name="perm_phone_signal_name">Signal strength</string>
+    <string name="perm_phone_signal_why">Your signal level right now. It changes as you move.</string>
+    <!-- %1$d is the signal level from 0 to 4 -->
+    <string name="perm_phone_signal_level_value">Level %1$d of 4</string>
+    <!-- %1$d is the signal level from 0 to 4, %2$d is the signal strength in dBm (a negative number) -->
+    <string name="perm_phone_signal_level_dbm_value">Level %1$d of 4, %2$d dBm</string>
+    <!-- Signal name: mobile data settings -->
+    <string name="perm_phone_data_name">Mobile data</string>
+    <string name="perm_phone_data_why">Whether mobile data and data roaming are allowed.</string>
+    <!-- Entry label: whether data roaming is allowed -->
+    <string name="perm_phone_data_roaming_label">Roaming allowed</string>
+    <!-- Signal name: the voicemail phone number -->
+    <string name="perm_phone_voicemail_name">Voicemail number</string>
+    <string name="perm_phone_voicemail_why">The number your carrier uses for voicemail.</string>
+    <string name="perm_phone_imei_why">The radio\'s hardware serial number. Since Android 10, regular apps can\'t read it, even with this permission.</string>
+
+    <!-- Music -->
+
+    <!-- Signal name: number of songs stored on the device -->
+    <string name="perm_music_tracks_name">Songs</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="perm_music_tracks_why">How many songs you keep on your %1$s. Local music libraries are getting rare.</string>
+    <!-- Signal name: the music library -->
+    <string name="perm_music_library_name">Library</string>
+    <string name="perm_music_library_why">Total listening time and album count.</string>
+    <!-- Entry label: total playing time of all songs -->
+    <string name="perm_music_library_length_label">Length</string>
+    <!-- Entry label: number of music albums -->
+    <string name="perm_music_library_albums_label">Albums</string>
+    <!-- Entry label: number of music artists -->
+    <string name="perm_music_library_artists_label">Artists</string>
+    <!-- Signal name: artists with the most songs -->
+    <string name="perm_music_artists_name">Top artists</string>
+    <string name="perm_music_artists_why">Your most-collected artists, by number of songs.</string>
+    <!-- How many songs one artist or genre has. %1$d is the number of songs. -->
+    <plurals name="perm_music_songs_value">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+    <!-- Signal name: most common music genres -->
+    <string name="perm_music_genres_name">Top genres</string>
+    <string name="perm_music_genres_why">Your most common genres. Taste in music is a classic ad-targeting signal.</string>
+    <!-- Signal name: years the songs were released -->
+    <string name="perm_music_years_name">Release years</string>
+    <string name="perm_music_years_why">The span of your music. It hints at your age and the era you grew up in.</string>
+    <!-- Entry label: release year of the oldest song -->
+    <string name="perm_music_years_oldest_label">Oldest</string>
+    <!-- Entry label: release year of the newest song -->
+    <string name="perm_music_years_newest_label">Newest</string>
+    <!-- Entry label: the decade with the most songs -->
+    <string name="perm_music_years_top_decade_label">Top decade</string>
+    <!-- A decade. %1$d is its first year, such as 1990; English writes "1990s". -->
+    <string name="perm_music_years_decade_value">%1$ds</string>
+
+    <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
+    <!-- Row label for the current day -->
+    <string name="perm_screen_today_label">Today</string>
+    <!-- Signal name -->
+    <string name="perm_screen_today_name">Screen time today</string>
+    <string name="perm_screen_today_why">Time spent in apps since midnight, worked out from Android\'s own usage log.</string>
+    <!-- Signal name: screen time for each of the last few days -->
+    <string name="perm_screen_daily_name">Past week</string>
+    <string name="perm_screen_daily_why">Screen time for each day Android still has in its log, usually about a week.</string>
+    <!-- Signal name -->
+    <string name="perm_screen_top_apps_name">Most used apps</string>
+    <string name="perm_screen_top_apps_why">Where your time went this week. Usage like this says more about your interests and habits than the list of apps you have installed.</string>
+    <!-- Signal name: how often the phone was unlocked -->
+    <string name="perm_screen_unlocks_name">Unlocks</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="perm_screen_unlocks_why">How often you unlock your %1$s. Each unlock is logged with its exact time.</string>
+    <!-- Row label -->
+    <string name="perm_screen_unlocks_average_label">Daily average</string>
+    <!-- Signal name: estimated sleep times, from the longest break in phone use each night -->
+    <string name="perm_screen_sleep_name">When you sleep</string>
+    <string name="perm_screen_sleep_why">The longest break from your screen each night. It\'s a good guess at when you go to bed and wake up.</string>
+    <!-- %1$s and %2$s are clock times, %3$s is a duration such as "7 hours, 31 minutes". -->
+    <string name="perm_screen_sleep_value">%1$s to %2$s (%3$s)</string>
+    <!-- Signal name -->
+    <string name="perm_screen_first_app_name">First app after waking</string>
+    <string name="perm_screen_first_app_why">The first app you opened after each night\'s break.</string>
+    <!-- %1$s is an app name, %2$s a clock time. -->
+    <string name="perm_screen_first_app_value">%1$s at %2$s</string>
+    <!-- Signal name: how far back Android's usage history goes -->
+    <string name="perm_screen_history_name">How far back it goes</string>
+    <string name="perm_screen_history_why">Android keeps a rougher record of app use for up to two years, and an app with Usage access can read all of it.</string>
+    <!-- Row label before a date -->
+    <string name="perm_screen_history_since_label">Since</string>
+    <!-- Row label before a number of apps -->
+    <string name="perm_screen_history_apps_label">Apps used</string>
+</resources>

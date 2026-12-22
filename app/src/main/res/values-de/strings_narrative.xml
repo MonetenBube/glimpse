@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========== Uptime ========== -->
+
+    <!-- %2$s is an ICU duration in the nominative ("3 Tage, 4 Stunden …"), so "seit" (dative) is avoided. -->
+    <string name="nar_uptime_headline">Dieses %1$s läuft schon %2$s lang.</string>
+    <string name="nar_uptime_basis">Aus dem Zeitpunkt des letzten Neustarts gelesen, der für jede App sichtbar ist.</string>
+
+    <!-- ========== Region ========== -->
+
+    <string name="nar_country_headline">Deine Region ist auf %1$s eingestellt.</string>
+    <string name="nar_country_basis">Aus der Regionseinstellung auf deinem %1$s gelesen. Ein VPN ändert daran nichts.</string>
+
+    <!-- ========== Languages ========== -->
+
+    <string name="nar_languages_keyboards_headline">Deine Tastaturen lassen vermuten, dass du %1$s verwendest.</string>
+    <string name="nar_languages_keyboards_basis">Aus den aktivierten Tastatursprachen gelesen.</string>
+    <string name="nar_languages_settings_headline">Deine Spracheinstellungen lassen vermuten, dass du %1$s sprichst.</string>
+    <string name="nar_languages_settings_basis">Aus deiner Liste bevorzugter Sprachen gelesen.</string>
+
+    <!-- ========== Travel ========== -->
+
+    <string name="nar_travel_headline">Deine Zeitzone deutet darauf hin, dass du vielleicht gerade in %1$s zu Besuch oder unterwegs bist.</string>
+    <string name="nar_travel_basis">Abgeleitet aus einer Zeitzone (%1$s), die nicht zur Regionseinstellung auf deinem %2$s passt.</string>
+
+    <!-- ========== Setup date ========== -->
+
+    <string name="nar_birthday_headline">Dieses %1$s wurde am %2$s eingerichtet oder zuletzt zurückgesetzt.</string>
+    <string name="nar_birthday_basis">Aus dem Zeitpunkt gelesen, an dem Android seine eigenen Kern-Apps zum ersten Mal installiert hat. Wie viele andere %1$s wurden wohl in genau derselben Sekunde eingerichtet?</string>
+
+    <!-- ========== Device name ========== -->
+
+    <string name="nar_device_name_owner_headline">Dein %1$s heißt „%2$s“… heißt du dann vielleicht %3$s?</string>
+    <string name="nar_device_name_headline">Dein %1$s heißt „%2$s“.</string>
+    <string name="nar_device_name_basis">Aus dem Gerätenamen gelesen, den du deinem %1$s gegeben hast. Auch Geräte in der Nähe können ihn sehen.</string>
+
+    <!-- ========== Headphones and other audio accessories ========== -->
+
+    <string name="nar_headphones_owner_headline">Dein Audiozubehör heißt „%1$s“… heißt du dann vielleicht %2$s?</string>
+    <string name="nar_headphones_headline">Dein Audiozubehör heißt „%1$s“.</string>
+    <string name="nar_headphones_basis">Aus dem Namen des verbundenen Audiogeräts gelesen.</string>
+
+    <!-- ========== Region settings that differ from the region's defaults ==========
+         Each clause continues "…, aber du" with a verb in the 2nd person singular,
+         so the joined list reads "aber du bevorzugst …, beginnst … und schreibst …". -->
+
+    <string name="nar_region_headline">Deine Region ist auf %1$s eingestellt, aber du %2$s.</string>
+    <string name="nar_region_basis">Vergleich der Standardwerte deiner Region mit den Einstellungen, die du angepasst hast.</string>
+    <!-- Calendar names come from ICU in the nominative ("Buddhistischer Kalender"), so they are quoted. -->
+    <string name="nar_region_calendar_clause">verwendest „%1$s“ statt „%2$s“</string>
+    <string name="nar_region_clock_24_clause">bevorzugst das 24-Stunden-Format statt des 12-Stunden-Formats</string>
+    <string name="nar_region_clock_12_clause">bevorzugst das 12-Stunden-Format statt des 24-Stunden-Formats</string>
+    <string name="nar_region_week_clause">beginnst deine Woche am %1$s statt am %2$s</string>
+    <!-- The unit names below are only used here and are written in the dative plural ("in metrischen Einheiten"). -->
+    <string name="nar_region_units_clause">misst lieber in %1$s Einheiten als in %2$s</string>
+    <string name="nar_units_imperial">imperialen</string>
+    <string name="nar_units_metric">metrischen</string>
+    <string name="nar_units_imperial_uk">britisch-imperialen</string>
+    <string name="nar_region_temperature_clause">bevorzugst %1$s statt %2$s</string>
+    <string name="nar_region_dates_clause">schreibst Datumsangaben als „%1$s“ statt als „%2$s“</string>
+    <string name="nar_region_numbers_clause">schreibst Zahlen als %1$s statt als %2$s</string>
+
+    <!-- ========== Accessibility settings ========== -->
+
+    <string name="nar_vision_headline">Du hast Bedienungshilfen aktiviert: %1$s.</string>
+    <string name="nar_vision_basis">Aus Bedienungshilfen-Einstellungen gelesen, die jede App prüfen kann.</string>
+    <string name="nar_vision_very_large_text">sehr großer Text</string>
+    <string name="nar_vision_larger_text">größerer Text</string>
+    <string name="nar_vision_bold_text">Fettdruck</string>
+    <string name="nar_vision_display_size">eine größere Anzeigegröße</string>
+    <string name="nar_vision_high_contrast">Text mit hohem Kontrast</string>
+    <string name="nar_vision_inversion">Farbumkehr</string>
+    <string name="nar_vision_correction">Farbkorrektur</string>
+    <string name="nar_vision_no_animations">keine Animationen</string>
+    <string name="nar_vision_screen_reader">ein Screenreader</string>
+
+    <!-- ========== Clipboard ========== -->
+
+    <string name="nar_clipboard_headline">Zuletzt hast du %1$s etwas kopiert.</string>
+    <string name="nar_clipboard_headline_sensitive">Zuletzt hast du %1$s etwas kopiert. Es war als vertraulich markiert, etwa ein Passwort.</string>
+    <string name="nar_clipboard_basis">Aus dem Zeitstempel der Zwischenablage gelesen. Die App im Vordergrund kann ihn lesen, ohne zu sehen, was du kopiert hast.</string>
+
+    <!-- ========== Developer options ========== -->
+
+    <string name="nar_developer_adb_headline">Die Entwickleroptionen und das USB-Debugging sind auf diesem %1$s aktiviert.</string>
+    <string name="nar_developer_headline">Die Entwickleroptionen sind auf diesem %1$s aktiviert.</string>
+    <string name="nar_developer_basis">Entwickleroptionen sind selten und müssen von Hand aktiviert werden.</string>
+
+    <!-- ========== Advertising ID ========== -->
+
+    <string name="nar_ad_id_deleted_headline">Du hast deine Werbe-ID gelöscht.</string>
+    <string name="nar_ad_id_deleted_basis">Apps erhalten jetzt nur eine Reihe von Nullen statt einer ID, die dich über Apps hinweg verknüpft. Die meisten Leute machen das nie.</string>
+    <string name="nar_ad_id_headline">Jede App kann deine Werbe-ID lesen, ohne zu fragen.</string>
+    <string name="nar_ad_id_basis">Deine beginnt mit %1$s. Werbenetzwerke nutzen sie, um zu verknüpfen, was du in verschiedenen Apps tust. Auf dem iPhone ist diese Art von ID durch eine Berechtigungsanfrage geschützt.</string>
+
+    <!-- ========== Model origin ========== -->
+
+    <!-- "%1$s-Modell" gives "Smartphone-Modell" / "Tablet-Modell" and avoids the genitive. -->
+    <string name="nar_origin_headline">Dein %1$s-Modell kam ursprünglich mit Android %2$s auf den Markt.</string>
+    <string name="nar_origin_headline_year">Dein %1$s-Modell kam ursprünglich mit Android %2$s auf den Markt, etwa im Jahr %3$d.</string>
+    <string name="nar_origin_basis">Ab Werk festgelegt und für jede App lesbar, auch nach Updates.</string>
+    <string name="nar_origin_basis_sales">Ab Werk festgelegt und für jede App lesbar, auch nach Updates. Der Verkaufscode verweist auf diesen Markt: %1$s.</string>
+
+    <!-- ========== User profiles ========== -->
+
+    <plurals name="nar_profiles_headline">
+        <item quantity="one">Auf diesem %1$s gibt es %2$d Profil, nicht nur deins.</item>
+        <item quantity="other">Auf diesem %1$s gibt es %2$d Profile, nicht nur deins.</item>
+    </plurals>
+    <string name="nar_profiles_basis">Jede App kann sie zählen. Ein zweites Profil bedeutet meist ein Arbeitsprofil oder geklonte Apps, etwa ein zweites WhatsApp.</string>
+
+    <!-- ========== Device management ========== -->
+
+    <string name="nar_managed_headline">Eine Organisation verwaltet dieses %1$s über %2$s.</string>
+    <string name="nar_managed_basis">Jede App kann die Apps auflisten, die ein %1$s verwalten.</string>
+
+    <!-- ========== Added certificates ========== -->
+
+    <plurals name="nar_certificates_headline">
+        <item quantity="one">Auf diesem %2$s wurde ein Sicherheitszertifikat hinzugefügt.</item>
+        <item quantity="other">Auf diesem %2$s wurden %1$d Sicherheitszertifikate hinzugefügt.</item>
+    </plurals>
+    <string name="nar_certificates_basis_single">Es heißt %1$s. Hinzugefügte Zertifikate stammen meist aus einem Arbeits- oder Schulnetzwerk, von einer Überwachungs-App oder von einem Tool, das den Datenverkehr untersucht.</string>
+    <string name="nar_certificates_basis_multiple">Eines davon heißt %1$s. Hinzugefügte Zertifikate stammen meist aus einem Arbeits- oder Schulnetzwerk, von einer Überwachungs-App oder von einem Tool, das den Datenverkehr untersucht.</string>
+
+    <!-- ========== Boot count ========== -->
+
+    <plurals name="nar_boot_count_headline">
+        <item quantity="one">Dieses %2$s wurde seit der Einrichtung einmal gestartet.</item>
+        <item quantity="other">Dieses %2$s wurde seit der Einrichtung %1$s-mal gestartet.</item>
+    </plurals>
+    <string name="nar_boot_count_basis">Aus einem Startzähler gelesen, den jede App lesen kann.</string>
+
+    <!-- ========== Interests guessed from installed apps ========== -->
+
+    <string name="nar_infer_privacy_headline">Dir scheint deine Privatsphäre wichtig zu sein.</string>
+    <string name="nar_infer_dating_headline">Du bist vielleicht gerade auf Partnersuche.</string>
+    <string name="nar_infer_gaming_headline">Du spielst vielleicht gern Videospiele.</string>
+    <string name="nar_infer_developer_headline">Du entwickelst vielleicht Software oder arbeitest in der Tech-Branche.</string>
+    <string name="nar_infer_finance_headline">Du interessierst dich vielleicht für Finanzen oder Geldanlagen.</string>
+    <string name="nar_infer_learner_headline">Du beschäftigst dich vielleicht mit Selbstoptimierung.</string>
+    <string name="nar_infer_tesla_headline">Du besitzt vermutlich einen Tesla.</string>
+    <string name="nar_infer_travel_headline">Du reist vielleicht viel.</string>
+    <string name="nar_infer_fitness_headline">Du läufst oder fährst vielleicht regelmäßig Rad.</string>
+    <string name="nar_infer_social_headline">Du nutzt soziale Medien vielleicht intensiv.</string>
+    <!-- A list of app names; a colon avoids singular/plural agreement with "ist/sind". -->
+    <string name="nar_infer_basis">Abgeleitet aus diesen installierten Apps: %1$s.</string>
+    <string name="nar_infer_other_headline">Du hast außerdem ein paar andere Apps installiert.</string>
+    <string name="nar_infer_other_basis">Wir haben außerdem %1$s entdeckt. Für sich allein verrät das wenig, aber es trägt trotzdem zu deinem Fingerabdruck bei.</string>
+</resources>

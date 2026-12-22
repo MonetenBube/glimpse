@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals only Android exposes: advertising ID, live activity, certificates, work management, and device origin. -->
+<resources>
+
+    <!-- ===== Advertising ID ===== -->
+
+    <string name="ao_adid_problem_no_gms">Non disponibile. Questo %1$s non ha Google Play Services.</string>
+    <string name="ao_adid_problem_no_answer">Google Play Services non ha risposto.</string>
+
+    <string name="ao_adid_id_name">ID pubblicità</string>
+    <string name="ao_adid_id_why">L\'ID di Google per il tracciamento pubblicitario. Ogni app che lo chiede riceve lo stesso valore, quindi le reti pubblicitarie lo usano per collegare ciò che fai nelle diverse app. Qualsiasi app può leggerlo senza alcuna richiesta. Su iPhone, lo stesso tipo di ID è protetto da una richiesta di autorizzazione.</string>
+    <string name="ao_adid_id_deleted_value">Eliminato. Le app ricevono invece una serie di zeri.</string>
+
+    <string name="ao_adid_limited_name">Annunci personalizzati</string>
+    <string name="ao_adid_limited_why">Se hai chiesto alle app di non usare l\'ID per gli annunci personalizzati. Le app dovrebbero rispettare questa scelta, ma niente sul %1$s le obbliga a farlo.</string>
+    <string name="ao_adid_limited_opted_out_value">Disattivati da te</string>
+    <string name="ao_adid_limited_allowed_value">Consentiti</string>
+
+    <!-- "Annunci", "Impostazioni", "Google" and "Privacy" are the Android settings screens in Italian. -->
+
+    <string name="ao_adid_fire_name">ID pubblicità Amazon</string>
+    <string name="ao_adid_fire_why">I tablet Fire conservano un proprio ID pubblicità in un\'impostazione di sistema che le app possono leggere.</string>
+
+    <!-- ===== Right now: camera names and event log ===== -->
+
+    <!-- Every camera name starts with "Fotocamera" (feminine), so the event log entries use feminine forms. -->
+    <string name="ao_now_camera_fallback_label">Fotocamera %1$s</string>
+    <string name="ao_now_camera_back_label">Fotocamera posteriore (%1$s)</string>
+    <string name="ao_now_camera_front_label">Fotocamera anteriore (%1$s)</string>
+    <string name="ao_now_camera_external_label">Fotocamera esterna (%1$s)</string>
+    <string name="ao_now_camera_other_label">Fotocamera (%1$s)</string>
+
+    <string name="ao_now_event_camera_opened">%1$s aperta da un\'app</string>
+    <string name="ao_now_event_camera_closed">%1$s chiusa</string>
+    <string name="ao_now_event_torch_on">Torcia accesa</string>
+    <string name="ao_now_event_torch_off">Torcia spenta</string>
+    <string name="ao_now_event_mic_in_use">Microfono in uso: %1$s</string>
+    <string name="ao_now_event_mic_stopped">Microfono non più in uso</string>
+    <string name="ao_now_event_audio_opened">Audio aperto: %1$s</string>
+    <string name="ao_now_event_audio_closed">Audio chiuso: %1$s</string>
+    <string name="ao_now_event_call_ended">Chiamata terminata</string>
+    <string name="ao_now_event_ringing_stopped">Squillo terminato</string>
+
+    <string name="ao_now_mode_normal_value">Nessuna chiamata in corso</string>
+    <string name="ao_now_mode_ringtone_value">Squillo in corso</string>
+    <string name="ao_now_mode_in_call_value">Chiamata telefonica in corso</string>
+    <string name="ao_now_mode_in_communication_value">Chiamata vocale o videochiamata in corso in un\'app</string>
+    <string name="ao_now_mode_screening_value">Filtro chiamate in corso</string>
+    <string name="ao_now_mode_handed_over_value">Chiamata in corso trasferita su un altro dispositivo</string>
+    <string name="ao_now_mode_other_value">Modalità audio %1$d</string>
+
+    <string name="ao_now_source_mic_value">Microfono</string>
+    <string name="ao_now_source_call_value">Audio della chiamata telefonica</string>
+    <string name="ao_now_source_video_value">Registrazione video</string>
+    <string name="ao_now_source_assistant_value">Assistente vocale o dettatura</string>
+    <string name="ao_now_source_voip_value">Chiamata vocale o videochiamata in un\'app</string>
+    <string name="ao_now_source_raw_value">Microfono non elaborato</string>
+    <string name="ao_now_source_performance_value">Esibizione dal vivo</string>
+    <string name="ao_now_source_hotword_value">Ascolto della parola di attivazione</string>
+    <string name="ao_now_source_other_value">Sorgente audio %1$d</string>
+
+    <string name="ao_now_usage_media_value">Contenuti multimediali</string>
+    <string name="ao_now_usage_call_value">Audio delle chiamate</string>
+    <string name="ao_now_usage_call_tones_value">Toni di chiamata</string>
+    <string name="ao_now_usage_alarm_value">Sveglia</string>
+    <string name="ao_now_usage_notification_value">Notifica</string>
+    <string name="ao_now_usage_ringtone_value">Suoneria</string>
+    <string name="ao_now_usage_accessibility_value">Accessibilità</string>
+    <string name="ao_now_usage_navigation_value">Indicazioni stradali</string>
+    <string name="ao_now_usage_system_value">Suoni di sistema</string>
+    <string name="ao_now_usage_game_value">Gioco</string>
+    <string name="ao_now_usage_assistant_value">Assistente</string>
+    <string name="ao_now_usage_other_value">Altro audio</string>
+
+    <!-- ===== Right now: signals ===== -->
+
+    <string name="ao_now_call_name">Chiamate</string>
+    <string name="ao_now_call_why">Android fa sapere a ogni app se sei in una chiamata telefonica, in una chiamata in un\'app come WhatsApp o Zoom, oppure se sta suonando la suoneria.</string>
+
+    <string name="ao_now_cameras_name">Fotocamere in uso</string>
+    <string name="ao_now_cameras_why">Android avvisa qualsiasi app che lo chiede quando una fotocamera si apre o si chiude. Non dice quale app la usa, ma già i tempi dicono molto.</string>
+    <string name="ao_now_cameras_none_value">Nessuna</string>
+
+    <string name="ao_now_mic_name">Microfono</string>
+    <string name="ao_now_mic_why">Le app possono vedere quando è in corso una registrazione e di che tipo è, ad esempio una chiamata o un assistente vocale in ascolto.</string>
+    <string name="ao_now_mic_not_in_use_value">Non in uso</string>
+    <string name="ao_now_mic_in_use_value">In uso: %1$s</string>
+
+    <string name="ao_now_audio_name">Audio aperto ora</string>
+    <string name="ao_now_audio_why">Le app che hanno un audio aperto e di che tipo si tratta: musica, una chiamata, indicazioni stradali, un gioco. Android condivide il tipo con tutte le app.</string>
+
+    <string name="ao_now_playing_name">Riproduzione in corso</string>
+    <string name="ao_now_playing_why">Se un\'app sta riproducendo musica o video in questo momento.</string>
+
+    <string name="ao_now_torch_name">Torcia</string>
+    <string name="ao_now_torch_why">Le app vengono avvisate quando la torcia si accende o si spegne.</string>
+
+    <string name="ao_now_screens_name">Trasmissione o duplicazione dello schermo</string>
+    <string name="ao_now_screens_why">Quando trasmetti o duplichi lo schermo, Android elenca il display aggiuntivo e ogni app può vederlo.</string>
+    <string name="ao_now_inputs_name">Tastiere, mouse e controller</string>
+    <string name="ao_now_inputs_why">I dispositivi che hai collegato, con l\'inizio di un ID che resta uguale ogni volta che ricolleghi lo stesso dispositivo. Possono comparire anche cuffie con pulsanti.</string>
+
+    <string name="ao_now_log_name">Eventi rilevati dall\'avvio di %1$s</string>
+    <!-- %2$s is a time of day such as 14:05:31, so "dalle %2$s". -->
+    <string name="ao_now_log_why">%1$s è in ascolto dalle %2$s, come può fare qualsiasi app mentre è in esecuzione. Prova: blocca lo schermo, collega un caricabatterie o apri la fotocamera, poi torna qui. Mentre %1$s aspetta in background, Android trattiene alcuni eventi e li consegna quando torni, quindi per quelli compare un intervallo di tempo. Questo elenco resta in memoria e scompare quando Android chiude %1$s.</string>
+    <string name="ao_now_log_why_screenshots">Gli screenshot compaiono qui solo se li fai mentre %1$s è sullo schermo.</string>
+    <string name="ao_now_log_empty_label">Ancora niente</string>
+    <string name="ao_now_log_empty_value">Blocca lo schermo o apri la fotocamera, poi torna qui.</string>
+
+    <!-- ===== Certificates ===== -->
+
+    <string name="ao_certs_system_name">Certificati integrati</string>
+    <string name="ao_certs_system_why">Android include un elenco di autorità di certificazione considerate attendibili. L\'elenco cambia con gli aggiornamenti e con i produttori di telefoni, e puoi disattivarne le voci, quindi l\'insieme esatto fa intuire la tua versione, la marca e le impostazioni.</string>
+    <plurals name="ao_certs_system_count_value">
+        <item quantity="one">%1$d attendibile per impostazione predefinita</item>
+        <item quantity="many">%1$d attendibili per impostazione predefinita</item>
+        <item quantity="other">%1$d attendibili per impostazione predefinita</item>
+    </plurals>
+
+    <string name="ao_certs_added_name">Certificati aggiunti da qualcuno</string>
+    <string name="ao_certs_added_why">Certificati installati da te o da un\'organizzazione. Di solito provengono da una rete di lavoro o della scuola, da una VPN o da un\'app di controllo genitori, oppure da uno strumento che ispeziona il traffico. Qualsiasi app può elencarli senza chiedere.</string>
+    <string name="ao_certs_added_none_label">Nessuno</string>
+    <string name="ao_certs_added_none_value">Nessuno ha aggiunto un certificato a questo %1$s.</string>
+    <string name="ao_certs_added_issuer_value">emesso da %1$s, scade il %2$s</string>
+    <string name="ao_certs_added_expires_value">scade il %1$s</string>
+
+    <string name="ao_certs_hash_name">Impronta dell\'elenco dei certificati</string>
+    <string name="ao_certs_hash_why">Un breve hash dell\'intero elenco. Resta uguale finché un certificato non viene aggiunto, rimosso o disattivato, o finché un aggiornamento non cambia l\'elenco.</string>
+
+    <!-- ===== Work and management: restrictions ===== -->
+
+    <string name="ao_mgmt_restr_unknown_sources_value">Impossibile installare app al di fuori dello store</string>
+    <string name="ao_mgmt_restr_install_apps_value">Impossibile installare app</string>
+    <string name="ao_mgmt_restr_uninstall_apps_value">Impossibile disinstallare app</string>
+    <string name="ao_mgmt_restr_factory_reset_value">Impossibile ripristinare i dati di fabbrica</string>
+    <string name="ao_mgmt_restr_debugging_value">Opzioni sviluppatore bloccate</string>
+    <string name="ao_mgmt_restr_add_user_value">Impossibile aggiungere utenti</string>
+    <string name="ao_mgmt_restr_modify_accounts_value">Impossibile aggiungere o rimuovere account</string>
+    <string name="ao_mgmt_restr_config_vpn_value">Impossibile modificare le impostazioni VPN</string>
+    <string name="ao_mgmt_restr_config_wifi_value">Impossibile modificare le impostazioni Wi-Fi</string>
+    <string name="ao_mgmt_restr_config_bluetooth_value">Impossibile modificare le impostazioni Bluetooth</string>
+    <string name="ao_mgmt_restr_share_location_value">Condivisione della posizione bloccata</string>
+    <string name="ao_mgmt_restr_usb_transfer_value">Trasferimento di file tramite USB bloccato</string>
+    <string name="ao_mgmt_restr_date_time_value">Impossibile modificare data e ora</string>
+    <string name="ao_mgmt_restr_safe_boot_value">Modalità provvisoria bloccata</string>
+    <string name="ao_mgmt_restr_outgoing_calls_value">Chiamate in uscita bloccate</string>
+    <string name="ao_mgmt_restr_sms_value">SMS bloccati</string>
+    <string name="ao_mgmt_restr_private_dns_value">Impossibile modificare il DNS privato</string>
+    <!-- The gender of %1$s is unknown, so the label comes first. -->
+    <string name="ao_mgmt_restr_other_value">Bloccato: %1$s</string>
+
+    <!-- ===== Work and management: signals ===== -->
+
+    <string name="ao_mgmt_profiles_name">Profili su questo %1$s</string>
+    <string name="ao_mgmt_profiles_why">Qualsiasi app può contare i profili con cui condivide il %1$s. Un secondo profilo di solito indica un profilo di lavoro o app clonate, come un secondo WhatsApp.</string>
+    <string name="ao_mgmt_profiles_single_value">1, solo il tuo profilo personale</string>
+    <string name="ao_mgmt_profiles_more_value">%1$d. C\'è almeno un altro profilo oltre al tuo.</string>
+
+    <!-- Restructured as a label ("Profile Glimpse runs in") so the values read as answers. -->
+    <string name="ao_mgmt_this_name">Profilo in cui viene eseguito %1$s</string>
+    <string name="ao_mgmt_this_why">Le app possono sapere se sono state installate in un profilo di lavoro.</string>
+    <string name="ao_mgmt_this_work_value">Un profilo di lavoro</string>
+    <string name="ao_mgmt_this_personal_value">Il tuo profilo personale</string>
+
+    <string name="ao_mgmt_admins_name">App di amministrazione del dispositivo</string>
+    <string name="ao_mgmt_admins_why">App a cui hai permesso di bloccare o cancellare i dati di questo %1$s, come Trova il mio dispositivo, app di sicurezza e app di lavoro. Qualsiasi app può elencarle.</string>
+    <string name="ao_mgmt_admins_owner_value">Gestisce l\'intero %1$s</string>
+    <string name="ao_mgmt_admins_profile_owner_value">Gestisce questo profilo</string>
+    <string name="ao_mgmt_admins_admin_value">Amministratore del dispositivo</string>
+
+    <string name="ao_mgmt_restrictions_name">Restrizioni</string>
+    <string name="ao_mgmt_restrictions_why">Regole impostate da un datore di lavoro, da una scuola o da un sistema di controllo genitori come Family Link. Android le condivide con ogni app.</string>
+
+    <string name="ao_mgmt_camera_name">Fotocamera bloccata da un amministratore</string>
+    <string name="ao_mgmt_camera_why">I criteri di lavoro e della scuola possono disattivare la fotocamera.</string>
+
+    <string name="ao_mgmt_screenshots_name">Screenshot bloccati da un amministratore</string>
+    <string name="ao_mgmt_screenshots_why">I criteri di lavoro e della scuola possono bloccare gli screenshot.</string>
+
+    <string name="ao_mgmt_encryption_name">Crittografia dello spazio di archiviazione</string>
+    <string name="ao_mgmt_encryption_why">Come è protetto lo spazio di archiviazione del %1$s. Le configurazioni meno recenti o insolite si notano.</string>
+    <string name="ao_mgmt_encryption_unsupported_value">Non supportata</string>
+    <string name="ao_mgmt_encryption_activating_value">Attivazione in corso</string>
+    <string name="ao_mgmt_encryption_default_key_value">Attiva, senza chiave del blocco schermo</string>
+    <string name="ao_mgmt_encryption_per_user_value">Attiva, una chiave per ogni utente</string>
+
+    <!-- ===== Origin and age: Samsung sales codes ===== -->
+    <!-- "sbloccato" means not tied to a carrier; it agrees with the device (masculine). -->
+    <string name="ao_origin_sales_xaa_value">sbloccato, Stati Uniti</string>
+    <string name="ao_origin_sales_vzw_value">Verizon, Stati Uniti</string>
+    <string name="ao_origin_sales_att_value">AT&amp;T, Stati Uniti</string>
+    <string name="ao_origin_sales_tmb_value">T-Mobile, Stati Uniti</string>
+    <string name="ao_origin_sales_spr_value">Sprint, Stati Uniti</string>
+    <string name="ao_origin_sales_usc_value">UScellular, Stati Uniti</string>
+    <string name="ao_origin_sales_xac_value">sbloccato, Canada</string>
+    <string name="ao_origin_sales_btu_value">sbloccato, Regno Unito</string>
+    <string name="ao_origin_sales_eux_value">sbloccato, Europa</string>
+    <string name="ao_origin_sales_dbt_value">sbloccato, Germania</string>
+    <string name="ao_origin_sales_xef_value">sbloccato, Francia</string>
+    <string name="ao_origin_sales_itv_value">sbloccato, Italia</string>
+    <string name="ao_origin_sales_phe_value">sbloccato, Spagna</string>
+    <string name="ao_origin_sales_xeo_value">sbloccato, Polonia</string>
+    <string name="ao_origin_sales_ins_value">India</string>
+    <string name="ao_origin_sales_xsa_value">sbloccato, Australia</string>
+    <string name="ao_origin_sales_koo_value">Corea del Sud</string>
+    <string name="ao_origin_sales_tgy_value">Hong Kong</string>
+    <string name="ao_origin_sales_chc_value">Cina</string>
+    <string name="ao_origin_sales_zto_value">Brasile</string>
+    <string name="ao_origin_sales_xme_value">Malesia</string>
+    <string name="ao_origin_sales_thl_value">Thailandia</string>
+    <string name="ao_origin_sales_xtc_value">Filippine</string>
+
+    <!-- ===== Origin and age: factory region labels ===== -->
+    <string name="ao_origin_region_hwc_label">Regione hardware</string>
+    <string name="ao_origin_region_csc_country_label">Paese di vendita Samsung</string>
+    <string name="ao_origin_region_miui_label">Regione Xiaomi</string>
+    <string name="ao_origin_region_locale_label">Lingua di fabbrica</string>
+    <string name="ao_origin_region_carrier_label">Build per operatore</string>
+    <string name="ao_origin_region_clientid_label">ID partner Google</string>
+    <string name="ao_origin_region_sku_label">SKU hardware</string>
+    <string name="ao_origin_region_sku_android_label">SKU hardware (Android)</string>
+
+    <!-- ===== Origin and age: signals ===== -->
+
+    <string name="ao_origin_shipped_name">Versione Android al lancio</string>
+    <string name="ao_origin_shipped_why">La versione di Android con cui è uscito questo modello. È impostata in fabbrica e non cambia mai, quindi permette di datare il tuo modello anche dopo gli aggiornamenti.</string>
+    <string name="ao_origin_shipped_year_value">Android %1$s (%2$d). Ora usa Android %3$s.</string>
+    <string name="ao_origin_shipped_value">Android %1$s. Ora usa Android %2$s.</string>
+
+    <string name="ao_origin_setup_name">Prima configurazione</string>
+    <string name="ao_origin_setup_why">Quando è stato configurato questo %1$s, in base alla data di installazione delle app di sistema di base.</string>
+
+    <string name="ao_origin_sales_name">Codice di vendita Samsung</string>
+    <string name="ao_origin_sales_why">I telefoni Samsung hanno un codice che indica il paese e l\'operatore per cui sono stati venduti. Sopravvive agli aggiornamenti e ai ripristini dei dati di fabbrica.</string>
+
+    <string name="ao_origin_region_name">Dettagli della regione di fabbrica</string>
+    <string name="ao_origin_region_why">Impostazioni inserite nel software in fabbrica. Spesso rivelano il mercato per cui è stato prodotto un %1$s e gli accordi con gli operatori o con Google.</string>
+
+    <string name="ao_origin_other_name">Altri indizi sulla regione</string>
+    <string name="ao_origin_other_why">Altre impostazioni di fabbrica il cui nome cita una regione, un paese o un canale di vendita. Ogni produttore di telefoni usa le proprie.</string>
+
+    <string name="ao_origin_carrier_apps_name">App dell\'operatore preinstallate</string>
+    <string name="ao_origin_carrier_apps_why">App che un operatore ha installato sul %1$s prima della vendita. Indicano dove l\'hai comprato, anche dopo che hai cambiato operatore.</string>
+
+    <string name="ao_mgmt_other_apps_name">App in un altro profilo</string>
+    <string name="ao_mgmt_work_apps_name">App nel tuo profilo di lavoro</string>
+    <string name="ao_mgmt_clone_apps_name">App clonate</string>
+    <string name="ao_mgmt_private_apps_name">App nel tuo spazio privato</string>
+    <string name="ao_mgmt_other_apps_why">Android mostra a qualsiasi app, senza chiedere, le app della schermata Home dei tuoi altri profili. Un profilo di lavoro rivela gli strumenti usati dal tuo datore di lavoro, e le app clonate mostrano quali app usi con due account. Uno spazio privato resta nascosto.</string>
+    <string name="ao_mgmt_other_apps_none_value">Su questo %1$s non c\'è un profilo di lavoro né un altro profilo.</string>
+    <string name="ao_mgmt_paused_work_name">App di lavoro in pausa</string>
+    <string name="ao_mgmt_paused_other_name">Profilo in pausa</string>
+    <string name="ao_mgmt_paused_why">Se questo profilo è disattivato in questo momento. Molte persone mettono in pausa le app di lavoro fuori dall\'orario lavorativo, quindi fa intuire i tuoi orari.</string>
+    <string name="ao_mgmt_notif_name">App che leggono le tue notifiche</string>
+    <string name="ao_mgmt_notif_why">Le app a cui hai permesso di leggere tutte le notifiche. L\'elenco spesso rivela il tuo smartwatch o fitness tracker e gli strumenti di automazione che usi. Qualsiasi app può vederlo senza chiedere.</string>
+    <string name="ao_now_event_screen_off">Schermo spento</string>
+    <string name="ao_now_event_screen_on">Schermo acceso</string>
+    <string name="ao_now_event_unlocked">Sbloccato</string>
+    <string name="ao_now_event_screenshot">Screenshot scattato</string>
+    <string name="ao_now_event_power_connected">Caricabatterie collegato</string>
+    <string name="ao_now_event_power_disconnected">Caricabatterie scollegato</string>
+    <string name="ao_now_event_accessory_connected">Dispositivo audio collegato: %1$s</string>
+    <string name="ao_now_event_accessory_disconnected">Dispositivo audio scollegato: %1$s</string>
+</resources>

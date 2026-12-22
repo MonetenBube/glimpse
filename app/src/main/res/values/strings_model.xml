@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text from model/Model.kt: sensitivity tiers and signal categories. -->
+<resources>
+
+    <!-- ========== Sensitivity tiers: how much it costs an app to read a signal ========== -->
+
+    <!-- Tier title: signals any app can read without asking -->
+    <string name="tier_passive_title">Passive</string>
+    <!-- Tier title: signals an app can read only after the user grants a runtime permission -->
+    <string name="tier_permissioned_title">Needs Permission</string>
+    <!-- Tier title: signals obtained through clever, technical tricks -->
+    <string name="tier_advanced_title">Advanced</string>
+    <!-- Description of the Passive tier. %1$s is the device noun (phone or tablet). -->
+    <string name="tier_passive_blurb">Any app on your %1$s can read these. There\'s no prompt and nothing for you to see or approve.</string>
+    <!-- Description of the Needs Permission tier -->
+    <string name="tier_permissioned_blurb">Android shows a prompt the first time an app asks.</string>
+    <!-- Description of the Advanced tier -->
+    <string name="tier_advanced_blurb">Clever uses of public APIs to extract more details than they were meant to.</string>
+
+    <!-- ========== Signal categories ==========
+         Each category has a short title (home list row and screen title) and a one-line subtitle. -->
+
+    <!-- Category title: model, manufacturer and build of the device -->
+    <string name="cat_device_identity_title">Device Identity</string>
+    <!-- Subtitle of the category cat_device_identity_title -->
+    <string name="cat_device_identity_subtitle">Model, build, and hardware identifiers</string>
+
+    <!-- Category title: the advertising ID that ad networks use -->
+    <string name="cat_advertising_title">Advertising ID</string>
+    <!-- Subtitle of the category cat_advertising_title -->
+    <string name="cat_advertising_subtitle">The ID ad networks use to follow you</string>
+
+    <!-- Category title: what the device is doing at this moment (calls, camera, microphone) -->
+    <string name="cat_right_now_title">Right Now</string>
+    <!-- Subtitle of the category cat_right_now_title -->
+    <string name="cat_right_now_subtitle">Calls, camera, microphone, and unlocks, live</string>
+
+    <!-- Category title: technical information about the operating system and hardware -->
+    <string name="cat_system_info_title">System Info</string>
+    <!-- Subtitle of the category cat_system_info_title -->
+    <string name="cat_system_info_subtitle">Kernel, runtime, memory, and hardware features</string>
+
+    <!-- Category title: when the device model was released and in which market it was sold -->
+    <string name="cat_origin_title">Origin &amp; Age</string>
+    <!-- Subtitle of the category cat_origin_title -->
+    <string name="cat_origin_subtitle">When your model came out and where it was sold</string>
+
+    <!-- Category title: Android system settings -->
+    <string name="cat_system_settings_title">System Settings</string>
+    <!-- Subtitle of the category cat_system_settings_title -->
+    <string name="cat_system_settings_subtitle">Settings any app can quietly read</string>
+
+    <!-- Category title: work profiles and device management by an organization -->
+    <string name="cat_management_title">Work &amp; Management</string>
+    <!-- Subtitle of the category cat_management_title -->
+    <string name="cat_management_subtitle">Work profiles, admin apps, and restrictions</string>
+
+    <!-- Category title: security (TLS/CA) certificates trusted by the device -->
+    <string name="cat_certificates_title">Certificates</string>
+    <!-- Subtitle of the category cat_certificates_title -->
+    <string name="cat_certificates_subtitle">Trusted certificates, including ones someone added</string>
+
+    <!-- Category title: battery and power state -->
+    <string name="cat_battery_title">Battery &amp; Power</string>
+    <!-- Subtitle of the category cat_battery_title -->
+    <string name="cat_battery_subtitle">Charge, health, and thermal state</string>
+
+    <!-- Category title: device storage space -->
+    <string name="cat_storage_title">Storage</string>
+    <!-- Subtitle of the category cat_storage_title -->
+    <string name="cat_storage_subtitle">Capacity, free space, and volumes</string>
+
+    <!-- Category title: the screen of the device -->
+    <string name="cat_display_title">Display</string>
+    <!-- Subtitle of the category cat_display_title -->
+    <string name="cat_display_subtitle">Screen specs and rendering capabilities</string>
+
+    <!-- Category title: sound output and audio devices -->
+    <string name="cat_audio_title">Audio</string>
+    <!-- Subtitle of the category cat_audio_title -->
+    <string name="cat_audio_subtitle">Audio devices, volumes, and capabilities</string>
+
+    <!-- Category title: language, region and time format settings -->
+    <string name="cat_locale_title">Locale &amp; Region</string>
+    <!-- Subtitle of the category cat_locale_title -->
+    <string name="cat_locale_subtitle">Language, region, and time settings</string>
+
+    <!-- Category title: accessibility settings -->
+    <string name="cat_accessibility_title">Accessibility</string>
+    <!-- Subtitle of the category cat_accessibility_title -->
+    <string name="cat_accessibility_subtitle">Accessibility settings and services</string>
+
+    <!-- Category title: the copy and paste clipboard -->
+    <string name="cat_clipboard_title">Clipboard</string>
+    <!-- Subtitle of the category cat_clipboard_title -->
+    <string name="cat_clipboard_subtitle">Clipboard activity and content types</string>
+
+    <!-- Category title: hardware sensors such as accelerometer and gyroscope -->
+    <string name="cat_sensors_title">Sensors</string>
+    <!-- Subtitle of the category cat_sensors_title -->
+    <string name="cat_sensors_subtitle">Motion and environment sensors, live</string>
+
+    <!-- Category title: network connections -->
+    <string name="cat_network_title">Network</string>
+    <!-- Subtitle of the category cat_network_title -->
+    <string name="cat_network_subtitle">Interfaces, addresses, DNS, and VPN signals</string>
+
+    <!-- Category title: mobile carrier and SIM card -->
+    <string name="cat_carrier_title">Carrier &amp; SIM</string>
+    <!-- Subtitle of the category cat_carrier_title -->
+    <string name="cat_carrier_subtitle">Mobile carrier details shared without asking</string>
+
+    <!-- Category title: the device cameras -->
+    <string name="cat_cameras_title">Cameras</string>
+    <!-- Subtitle of the category cat_cameras_title -->
+    <string name="cat_cameras_subtitle">Camera lineup and capabilities</string>
+
+    <!-- Category title: graphics processor (GPU) details -->
+    <string name="cat_graphics_title">Graphics</string>
+    <!-- Subtitle of the category cat_graphics_title -->
+    <string name="cat_graphics_subtitle">GPU, OpenGL, and Vulkan details</string>
+
+    <!-- Category title: typefaces installed on the device -->
+    <string name="cat_fonts_title">Fonts</string>
+    <!-- Subtitle of the category cat_fonts_title -->
+    <string name="cat_fonts_subtitle">Installed system fonts</string>
+
+    <!-- Category title: text-to-speech engines and voices -->
+    <string name="cat_voices_title">Text-to-Speech</string>
+    <!-- Subtitle of the category cat_voices_title -->
+    <string name="cat_voices_subtitle">Speech engines and installed voices</string>
+
+    <!-- Category title: apps chosen as defaults (browser, keyboard, launcher) -->
+    <string name="cat_default_apps_title">Default Apps &amp; Services</string>
+    <!-- Subtitle of the category cat_default_apps_title -->
+    <string name="cat_default_apps_subtitle">Your browser, keyboard, launcher, and more</string>
+
+    <!-- Category title: details about this app and how it was installed -->
+    <string name="cat_app_info_title">App &amp; Install</string>
+    <!-- Subtitle of the category cat_app_info_title -->
+    <string name="cat_app_info_subtitle">This app\'s build and install details</string>
+
+    <!-- Category title: physical activity and step counting -->
+    <string name="cat_activity_title">Activity &amp; Steps</string>
+    <!-- Subtitle of the category cat_activity_title -->
+    <string name="cat_activity_subtitle">Step count since your last restart</string>
+
+    <!-- Category title: geographic location -->
+    <string name="cat_location_title">Location</string>
+    <!-- Subtitle of the category cat_location_title -->
+    <string name="cat_location_subtitle">Coordinates, Wi-Fi networks, and cell towers</string>
+
+    <!-- Category title: Bluetooth devices -->
+    <string name="cat_bluetooth_title" translatable="false">Bluetooth</string>
+    <!-- Subtitle of the category cat_bluetooth_title -->
+    <string name="cat_bluetooth_subtitle">Paired devices and nearby gear</string>
+
+    <!-- Category title: the Google account signed in on the device -->
+    <string name="cat_google_account_title">Google Account</string>
+    <!-- Subtitle of the category cat_google_account_title -->
+    <string name="cat_google_account_subtitle">Your Google email and other signed-in accounts</string>
+
+    <!-- Category title: the address book -->
+    <string name="cat_contacts_title">Contacts</string>
+    <!-- Subtitle of the category cat_contacts_title -->
+    <string name="cat_contacts_subtitle">Address book metadata</string>
+
+    <!-- Category title: the photo and video library -->
+    <string name="cat_photos_title">Photos &amp; Videos</string>
+    <!-- Subtitle of the category cat_photos_title -->
+    <string name="cat_photos_subtitle">Library counts, places, and cameras used</string>
+
+    <!-- Category title: calendar events -->
+    <string name="cat_calendar_title">Calendar</string>
+    <!-- Subtitle of the category cat_calendar_title -->
+    <string name="cat_calendar_subtitle">Calendars, accounts, and events</string>
+
+    <!-- Category title: phone number and SIM cards -->
+    <string name="cat_phone_title">Phone &amp; SIM</string>
+    <!-- Subtitle of the category cat_phone_title -->
+    <string name="cat_phone_subtitle">Phone number, SIM cards, and network</string>
+
+    <!-- Category title: the music library -->
+    <string name="cat_music_title">Music</string>
+    <!-- Subtitle of the category cat_music_title -->
+    <string name="cat_music_subtitle">Library counts and listening tastes</string>
+
+    <!-- Category title: detecting which apps are installed -->
+    <string name="cat_installed_apps_title">Installed Apps Probe</string>
+    <!-- Subtitle of the category cat_installed_apps_title -->
+    <string name="cat_installed_apps_subtitle">App detection via package visibility</string>
+    <!-- Category: which permissions the other installed apps hold -->
+    <string name="cat_app_permissions_title">App Permissions</string>
+    <string name="cat_app_permissions_subtitle">What your other apps are allowed to do</string>
+
+    <!-- Category title: fingerprinting through the built-in web browser component (WebView) -->
+    <string name="cat_webview_title">WebView Fingerprint</string>
+    <!-- Subtitle of the category cat_webview_title -->
+    <string name="cat_webview_subtitle">Browser-style fingerprinting</string>
+
+    <!-- Category title: identifiers that survive reinstalling an app -->
+    <string name="cat_reinstall_title">Reinstall Tracking</string>
+    <!-- Subtitle of the category cat_reinstall_title -->
+    <string name="cat_reinstall_subtitle">IDs that survive uninstalling an app</string>
+
+    <!-- Category title: devices on the local Wi-Fi network -->
+    <string name="cat_local_network_title">Local Network</string>
+    <!-- Subtitle of the category cat_local_network_title -->
+    <string name="cat_local_network_subtitle">Smart TVs, speakers, and your router on your Wi-Fi</string>
+
+    <!-- ========== Permission screen ==========
+         Titles name the Android permission an app asks for. They appear on the button "Enable %1$s"
+         (ui_gate_enable_button), so use the name Android itself shows for that permission. -->
+
+    <!-- Permission name: physical activity recognition (step counting) -->
+    <string name="cat_activity_perm_title">Physical Activity</string>
+    <!-- Permission name: location -->
+    <string name="cat_location_perm_title">Location</string>
+    <!-- Permission name: Android 12+ permission for finding and connecting to nearby Bluetooth devices -->
+    <string name="cat_bluetooth_perm_title">Nearby Devices</string>
+    <!-- Permission name on Android 11 and older, where Bluetooth scanning needs the location permission -->
+    <string name="cat_bluetooth_perm_title_legacy">Location (for Bluetooth)</string>
+    <!-- Permission name: read contacts (also used for the Google Account category) -->
+    <string name="cat_contacts_perm_title">Contacts</string>
+    <!-- Permission name: access to photos and videos -->
+    <string name="cat_photos_perm_title">Photos &amp; Videos</string>
+    <!-- Permission name: read calendar -->
+    <string name="cat_calendar_perm_title">Calendar</string>
+    <!-- Permission name: read phone state and phone numbers -->
+    <string name="cat_phone_perm_title">Phone</string>
+    <!-- Permission name: access to music and audio files -->
+    <string name="cat_music_perm_title">Music &amp; Audio</string>
+
+    <!-- Permission rationales: shown before asking for the permission, explaining what it reveals. -->
+    <!-- Rationale for the permission of category cat_activity_title. %1$s is the device noun (phone or tablet). -->
+    <string name="cat_activity_perm_why">Your step counter keeps a running total since your %1$s last restarted. Next to your uptime, it shows how active you are.</string>
+    <!-- Rationale for the permission of category cat_location_title -->
+    <string name="cat_location_perm_why">A single coordinate reading can pin you to within a few meters. Altitude narrows it further, often down to a specific floor of a building.</string>
+    <!-- Rationale for the permission of category cat_bluetooth_title -->
+    <string name="cat_bluetooth_perm_why">Your paired devices and a short scan for nearby ones reveal the speakers, headphones, watches, and cars around you, often including their owners\' names.</string>
+    <!-- Rationale for the permission of category cat_google_account_title -->
+    <string name="cat_google_account_perm_why">Android hides your accounts from apps, but not from apps that can read your contacts. Your contacts are stored under your Google account, so its email address comes along with them.</string>
+    <!-- Rationale for the permission of category cat_contacts_title -->
+    <string name="cat_contacts_perm_why">The number of contacts, the apps they sync from, and the labels you use (Mom, Spouse, Work) hint at your social circle and relationships.</string>
+    <!-- Rationale for the permission of category cat_photos_title -->
+    <string name="cat_photos_perm_why">Photo counts, album names, the places you took photos, and the cameras you used reveal your habits and the phones you\'ve owned, without an app showing you a single image.</string>
+    <!-- Rationale for the permission of category cat_calendar_title -->
+    <string name="cat_calendar_perm_why">The number of events, the calendars you sync, and the accounts behind them (Google, Exchange, Samsung) reflect your routine and the services you use.</string>
+    <!-- Rationale for the permission of category cat_phone_title. %1$s is the device noun (phone or tablet). -->
+    <string name="cat_phone_perm_why">Your phone number, your SIM cards, and your carrier details tie this %1$s to a real-world account.</string>
+    <!-- Rationale for the permission of category cat_music_title -->
+    <string name="cat_music_perm_why">Music library counts and your favorite artists and genres are taste signals that ad and recommendation networks pay for.</string>
+
+    <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
+    <!-- Category title: how long and when you use your phone, from Android's usage log -->
+    <string name="cat_screen_time_title">Screen time</string>
+    <!-- Subtitle of the category cat_screen_time_title -->
+    <string name="cat_screen_time_subtitle">App use, unlocks, and when you sleep</string>
+    <!-- Permission name: the special access Android calls Usage access. Use Android's own name for it. -->
+    <string name="cat_screen_time_perm_title">Usage access</string>
+    <!-- Rationale for the permission of category cat_screen_time_title. %1$s is the device noun (phone or tablet). -->
+    <string name="cat_screen_time_perm_why">With Usage access, an app sees how long you spend in each app, how often you unlock your %1$s, and when you put it down for the night. iPhone apps can\'t read this kind of data.</string>
+</resources>

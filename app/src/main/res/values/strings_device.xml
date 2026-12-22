@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device signals: identity, system info, system settings, battery, and storage. -->
+<resources>
+
+    <!-- ===== Device identity ===== -->
+
+    <!-- Signal name: the company that made the device -->
+    <string name="dev_identity_manufacturer_name">Manufacturer</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_identity_manufacturer_why">Who made your %1$s. It narrows the pool before anything else is read.</string>
+
+    <!-- Signal name: the device's model code -->
+    <string name="dev_identity_model_name">Model</string>
+    <string name="dev_identity_model_why">The model code. Together with the manufacturer it usually names the exact product.</string>
+
+    <!-- Signal name: internal code names of the device -->
+    <string name="dev_identity_codenames_name">Codenames</string>
+    <string name="dev_identity_codenames_why">Internal names for the device, its product variant, and its board. Variants often differ by region or carrier.</string>
+    <!-- Codename row label: the brand the device is sold under -->
+    <string name="dev_identity_codenames_brand_label">Brand</string>
+    <!-- Codename row label: the device's internal code name -->
+    <string name="dev_identity_codenames_device_label">Device</string>
+    <!-- Codename row label: the product variant's internal name -->
+    <string name="dev_identity_codenames_product_label">Product</string>
+    <!-- Codename row label: the hardware platform's internal name -->
+    <string name="dev_identity_codenames_hardware_label">Hardware</string>
+    <!-- Codename row label: the circuit board's internal name -->
+    <string name="dev_identity_codenames_board_label">Board</string>
+
+    <!-- Signal name: the system-on-chip (processor) -->
+    <string name="dev_identity_soc_name">Chip</string>
+    <string name="dev_identity_soc_why">The maker and model of the system-on-chip.</string>
+    <!-- Chip row label: the company that made the chip -->
+    <string name="dev_identity_soc_maker_label">Maker</string>
+    <!-- Chip row label: the chip's model name -->
+    <string name="dev_identity_soc_model_label">Model</string>
+
+    <!-- Signal name: the name the device shows to other devices -->
+    <string name="dev_identity_device_name_name">Device name</string>
+    <string name="dev_identity_device_name_why">The name other devices see over Bluetooth and Wi-Fi Direct. People often put their own name in it.</string>
+
+    <!-- Signal name: Android's per-app device ID (Settings.Secure.ANDROID_ID) -->
+    <string name="dev_identity_android_id_name">Android ID</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_identity_android_id_why">A 64-bit ID Android gives each app developer on each %1$s. Any app can read it without asking, and it only changes after a factory reset.</string>
+
+    <!-- Signal name: when the device was set up or factory reset -->
+    <string name="dev_identity_setup_name">Set up or last reset</string>
+    <string name="dev_identity_setup_why">Inferred from when Android first installed its own core apps, which happens on the first boot after setup or a factory reset.</string>
+
+    <!-- Signal name: the full firmware build identifier -->
+    <string name="dev_identity_fingerprint_name">Build fingerprint</string>
+    <string name="dev_identity_fingerprint_why">The exact firmware build. Only devices of the same model, region, and update level share it.</string>
+
+    <!-- Signal name: CPU ABIs such as arm64-v8a -->
+    <string name="dev_identity_abis_name">Supported CPU instruction sets</string>
+    <string name="dev_identity_abis_why">The instruction sets the processor can run, in order of preference.</string>
+
+    <string name="dev_identity_bootloader_name">Bootloader version</string>
+    <string name="dev_identity_bootloader_why">The firmware that starts Android. It changes with system updates.</string>
+
+    <!-- Signal name: the cellular modem's (baseband) firmware -->
+    <string name="dev_identity_radio_name">Modem firmware</string>
+    <string name="dev_identity_radio_why">The cellular modem\'s firmware version. It changes with carrier updates.</string>
+
+    <string name="dev_identity_build_time_name">Firmware build date</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_identity_build_time_why">When this version of Android was compiled for your %1$s.</string>
+
+    <!-- ===== System info ===== -->
+
+    <string name="dev_sysinfo_version_name">Android version</string>
+    <string name="dev_sysinfo_version_why">Your Android release and API level. Older versions narrow the pool fast.</string>
+
+    <string name="dev_sysinfo_patch_name">Security patch level</string>
+    <string name="dev_sysinfo_patch_why">The month of your last security update. It shows how recently you updated.</string>
+
+    <!-- Signal name: firmware build identifiers -->
+    <string name="dev_sysinfo_build_name">Build details</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_sysinfo_build_why">Identifiers for the exact firmware image on your %1$s.</string>
+    <!-- Build row label: the firmware build ID -->
+    <string name="dev_sysinfo_build_id_label">Build ID</string>
+    <!-- Build row label: the incremental build number -->
+    <string name="dev_sysinfo_build_incremental_label">Incremental</string>
+    <!-- Build row label: the build type, such as user or userdebug -->
+    <string name="dev_sysinfo_build_type_label">Type</string>
+    <!-- Build row label: build tags, such as release-keys -->
+    <string name="dev_sysinfo_build_tags_label">Tags</string>
+
+    <string name="dev_sysinfo_kernel_name">Kernel version</string>
+    <string name="dev_sysinfo_kernel_why">The Linux kernel release. It\'s specific to a chip vendor and firmware build.</string>
+
+    <!-- Signal name: time since the device last restarted -->
+    <string name="dev_sysinfo_uptime_name">Uptime</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_sysinfo_uptime_why">Time since your %1$s last restarted. Two apps that see the same boot time are probably on the same device.</string>
+
+    <!-- Signal name: when the device last started -->
+    <string name="dev_sysinfo_boot_time_name">Boot time</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_sysinfo_boot_time_why">The exact second your %1$s last started. It stays the same until the next restart, so it works like a temporary ID.</string>
+
+    <string name="dev_sysinfo_cores_name">CPU cores</string>
+    <string name="dev_sysinfo_cores_why">Logical processor cores.</string>
+
+    <!-- Signal name: the top speed of each CPU core -->
+    <string name="dev_sysinfo_freq_name">Core speeds</string>
+    <string name="dev_sysinfo_freq_why">Each core\'s top speed. The mix of fast and efficient cores is specific to the chip.</string>
+    <!-- Row label for one CPU core. %1$d is the core number, starting at 0. -->
+    <string name="dev_sysinfo_freq_core_label">Core %1$d</string>
+
+    <!-- Signal name: RAM -->
+    <string name="dev_sysinfo_memory_name">Memory</string>
+    <string name="dev_sysinfo_memory_why">Total and available RAM. Total RAM is close to the advertised size; available RAM moves with what\'s running.</string>
+    <!-- Memory row label: total RAM -->
+    <string name="dev_sysinfo_memory_total_label">Total</string>
+    <!-- Memory row label: RAM currently available -->
+    <string name="dev_sysinfo_memory_available_label">Available</string>
+
+    <!-- Signal name: whether Android treats this as a low-memory budget device -->
+    <string name="dev_sysinfo_low_ram_name">Low-RAM device</string>
+    <string name="dev_sysinfo_low_ram_why">Android flags budget devices so apps can scale down.</string>
+
+    <string name="dev_sysinfo_perf_class_name">Media performance class</string>
+    <string name="dev_sysinfo_perf_class_why">A tier Google assigns to capable phones. Zero means the device isn\'t certified for one.</string>
+
+    <!-- Signal name: signs that the device is rooted -->
+    <string name="dev_sysinfo_root_name">Root traces</string>
+    <string name="dev_sysinfo_root_why">Apps often check for root tools because they change what an app can trust. Rooted phones are uncommon, which makes them stand out.</string>
+    <!-- Value of "Root traces": no root files were found -->
+    <string name="dev_sysinfo_root_none_value">None found</string>
+
+    <!-- Signal name: the app runtime (virtual machine) -->
+    <string name="dev_sysinfo_runtime_name">Runtime</string>
+    <string name="dev_sysinfo_runtime_why">The app runtime\'s name and version.</string>
+
+    <string name="dev_sysinfo_features_name">Hardware and software features</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_sysinfo_features_why">Every feature flag your %1$s declares to apps. The full list is specific to a model and firmware.</string>
+
+    <!-- ===== System settings ===== -->
+
+    <!-- Signal name: how many times the device has started up -->
+    <string name="dev_settings_boot_count_name">Boot count</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_settings_boot_count_why">How many times this %1$s has started up since it was set up. Few other phones share the exact number.</string>
+
+    <!-- Signal name: whether Android developer options are turned on -->
+    <string name="dev_settings_developer_name">Developer options</string>
+    <string name="dev_settings_developer_why">Turned on by a small share of people, mostly developers and enthusiasts.</string>
+
+    <!-- Signal name: Android's USB debugging setting -->
+    <string name="dev_settings_adb_name">USB debugging</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_settings_adb_why">Lets a computer control the %1$s over USB. Rare outside developers.</string>
+
+    <!-- Signal name: whether a screen lock is set up -->
+    <string name="dev_settings_lock_name">Screen lock set</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_settings_lock_why">Whether a PIN, pattern, or password protects this %1$s.</string>
+    <!-- Signal name: Android's Advanced Protection mode. Use the name Android uses in your language. -->
+    <string name="dev_settings_advanced_protection_name">Advanced Protection</string>
+    <string name="dev_settings_advanced_protection_why">Android\'s strictest security mode, made for people who are likely targets, such as journalists. Any app can check whether it\'s on.</string>
+
+    <string name="dev_settings_timeout_name">Screen timeout</string>
+    <string name="dev_settings_timeout_why">How long your screen stays on. Most people never change it, so a custom value stands out.</string>
+
+    <!-- Signal name: screen brightness setting -->
+    <string name="dev_settings_brightness_name">Brightness</string>
+    <string name="dev_settings_brightness_why">Your brightness level and whether it adjusts on its own.</string>
+    <!-- Brightness row label: the brightness level -->
+    <string name="dev_settings_brightness_level_label">Level</string>
+    <!-- Brightness row label: adaptive (automatic) brightness -->
+    <string name="dev_settings_brightness_adaptive_label">Adaptive</string>
+
+    <!-- Signal name: auto-rotate screen setting -->
+    <string name="dev_settings_rotation_name">Auto-rotate</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_settings_rotation_why">Whether the screen turns with the %1$s.</string>
+
+    <string name="dev_settings_feedback_name">Sounds and vibration</string>
+    <string name="dev_settings_feedback_why">Small preferences that most people leave alone.</string>
+    <!-- Setting: vibrate on touch (haptic feedback) -->
+    <string name="dev_settings_feedback_haptic_label">Touch vibration</string>
+    <string name="dev_settings_feedback_touch_sounds_label">Touch sounds</string>
+    <string name="dev_settings_feedback_dtmf_label">Dial pad tones</string>
+
+    <string name="dev_settings_sounds_name">Ringtone and alert sounds</string>
+    <string name="dev_settings_sounds_why">The names of your ringtone, notification, and alarm sounds. A custom ringtone is a very personal choice.</string>
+    <!-- Value: no sound is set for this alert -->
+    <string name="dev_settings_sounds_silent_value">Silent</string>
+    <!-- Row label: the incoming call ringtone -->
+    <string name="dev_settings_sounds_ringtone_label">Ringtone</string>
+    <!-- Row label: the notification sound -->
+    <string name="dev_settings_sounds_notifications_label">Notifications</string>
+    <!-- Row label: the alarm clock sound -->
+    <string name="dev_settings_sounds_alarm_label">Alarm</string>
+
+    <!-- Signal name: automatic date, time, and time zone settings -->
+    <string name="dev_settings_time_name">Automatic time</string>
+    <string name="dev_settings_time_why">Whether the clock and time zone set themselves. Turning these off is unusual.</string>
+    <!-- Row label: whether the time is set automatically -->
+    <string name="dev_settings_time_time_label">Time</string>
+    <!-- Row label: whether the time zone is set automatically -->
+    <string name="dev_settings_time_zone_label">Time zone</string>
+
+    <!-- Signal name: wireless radios such as Wi-Fi and Bluetooth -->
+    <string name="dev_settings_radios_name">Radios</string>
+    <string name="dev_settings_radios_why">Which radios are switched on right now.</string>
+    <string name="dev_settings_radios_airplane_label">Airplane mode</string>
+    <!-- Row label: the location (GPS) setting -->
+    <string name="dev_settings_radios_location_label">Location</string>
+    <string name="dev_settings_radios_roaming_label">Data roaming</string>
+
+    <!-- Signal name: Android's Do Not Disturb mode -->
+    <string name="dev_settings_dnd_name">Do Not Disturb</string>
+    <string name="dev_settings_dnd_why">Whether Do Not Disturb is on right now, and how strict it is.</string>
+    <!-- Do Not Disturb mode: only priority interruptions -->
+    <string name="dev_settings_dnd_priority_value">Priority only</string>
+    <!-- Do Not Disturb mode: only alarms -->
+    <string name="dev_settings_dnd_alarms_value">Alarms only</string>
+    <!-- Do Not Disturb mode: nothing gets through -->
+    <string name="dev_settings_dnd_silence_value">Total silence</string>
+
+    <string name="dev_settings_dark_name">Dark theme</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_settings_dark_why">Whether your %1$s uses a dark theme.</string>
+
+    <string name="dev_settings_wallpaper_id_name">Wallpaper ID</string>
+    <string name="dev_settings_wallpaper_id_why">A counter that goes up each time the wallpaper changes. It hints at how often you change it.</string>
+
+    <string name="dev_settings_live_wallpaper_name">Live wallpaper</string>
+    <string name="dev_settings_live_wallpaper_why">The animated wallpaper app you use, if any.</string>
+    <!-- Value of "Live wallpaper": no live wallpaper is in use -->
+    <string name="dev_settings_live_wallpaper_none_value">None</string>
+
+    <!-- ===== Battery and power ===== -->
+
+    <!-- Signal name: battery percentage -->
+    <string name="dev_battery_level_name">Charge level</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_battery_level_why">Your exact charge changes slowly, so two apps that read the same value a moment apart are probably on the same %1$s.</string>
+
+    <!-- Signal name: whether and how the battery is charging -->
+    <string name="dev_battery_status_name">Charging</string>
+    <string name="dev_battery_status_why">Whether you\'re charging, and how.</string>
+    <!-- Battery status value: the battery is charging -->
+    <string name="dev_battery_status_charging_value">Charging</string>
+    <!-- Battery status value: running on battery, not plugged in -->
+    <string name="dev_battery_status_discharging_value">On battery</string>
+    <!-- Battery status value: fully charged -->
+    <string name="dev_battery_status_full_value">Full</string>
+    <!-- Battery status value: plugged in but not charging. Also shown for "Time to full" when not charging. -->
+    <string name="dev_battery_not_charging_value">Not charging</string>
+    <!-- Battery status with the power source. %1$s is the status, such as "Charging"; %2$s is the power source, such as "wall charger", "wireless", or USB. -->
+    <string name="dev_battery_status_with_plug_value">%1$s (%2$s)</string>
+    <!-- Power source: a wall (AC) charger -->
+    <string name="dev_battery_plug_ac_value">wall charger</string>
+    <!-- Power source: a wireless charging pad -->
+    <string name="dev_battery_plug_wireless_value">wireless</string>
+    <!-- Power source: a charging dock -->
+    <string name="dev_battery_plug_dock_value">dock</string>
+
+    <string name="dev_battery_health_name">Battery health</string>
+    <string name="dev_battery_health_why">The battery\'s condition as reported by its controller.</string>
+    <!-- Battery health value -->
+    <string name="dev_battery_health_good_value">Good</string>
+    <!-- Battery health value -->
+    <string name="dev_battery_health_overheat_value">Overheating</string>
+    <!-- Battery health value: the battery no longer works -->
+    <string name="dev_battery_health_dead_value">Dead</string>
+    <!-- Battery health value -->
+    <string name="dev_battery_health_over_voltage_value">Over voltage</string>
+    <!-- Battery health value: the battery is too cold -->
+    <string name="dev_battery_health_cold_value">Cold</string>
+    <!-- Battery health value: an unspecified failure -->
+    <string name="dev_battery_health_failure_value">Failure</string>
+
+    <string name="dev_battery_cycles_name">Charge cycles</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_battery_cycles_why">How many full charge cycles the battery has been through. It reflects the age of your %1$s and how you use it.</string>
+
+    <string name="dev_battery_capacity_name">Estimated full capacity</string>
+    <string name="dev_battery_capacity_why">Worked out from the charge counter and charge level. Batteries lose capacity as they age, so this differs between phones of the same model.</string>
+
+    <string name="dev_battery_electrical_name">Temperature and voltage</string>
+    <string name="dev_battery_electrical_why">Live readings from the battery. They drift with use and charging.</string>
+    <!-- Battery row label: battery temperature -->
+    <string name="dev_battery_electrical_temperature_label">Temperature</string>
+    <!-- Battery row label: battery voltage -->
+    <string name="dev_battery_electrical_voltage_label">Voltage</string>
+    <!-- Battery row label: electric current flowing in or out of the battery, in mA -->
+    <string name="dev_battery_electrical_current_label">Current</string>
+
+    <!-- Signal name: battery technology, such as Li-ion -->
+    <string name="dev_battery_technology_name">Battery chemistry</string>
+    <string name="dev_battery_technology_why">The battery type the manufacturer reports.</string>
+
+    <!-- Signal name: estimated time until fully charged -->
+    <string name="dev_battery_charge_time_name">Time to full</string>
+    <string name="dev_battery_charge_time_why">Android\'s estimate while charging.</string>
+
+    <string name="dev_battery_power_name">Power modes</string>
+    <!-- "Battery Saver" is the Android feature; use its name in your language. -->
+    <string name="dev_battery_power_why">Battery Saver and idle states. Some people leave Battery Saver on all the time.</string>
+    <!-- Row label: Android's Battery Saver mode; use its name in your language -->
+    <string name="dev_battery_power_saver_label">Battery Saver</string>
+    <!-- Row label: Android's idle mode, called Doze -->
+    <string name="dev_battery_power_doze_label">Deep sleep (Doze)</string>
+    <!-- Row label: whether the screen is on -->
+    <string name="dev_battery_power_screen_on_label">Screen on</string>
+    <!-- Row label: whether this app is exempt from battery optimization -->
+    <string name="dev_battery_power_unrestricted_label">This app unrestricted</string>
+
+    <!-- Signal name: how hot the device is running -->
+    <string name="dev_battery_thermal_name">Thermal state</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_battery_thermal_why">How hot the %1$s is running, as Android sees it.</string>
+    <!-- Thermal state value: normal temperature -->
+    <string name="dev_battery_thermal_normal_value">Normal</string>
+    <!-- Thermal state value: light throttling -->
+    <string name="dev_battery_thermal_light_value">Light</string>
+    <!-- Thermal state value: moderate throttling -->
+    <string name="dev_battery_thermal_moderate_value">Moderate</string>
+    <!-- Thermal state value: severe throttling -->
+    <string name="dev_battery_thermal_severe_value">Severe</string>
+    <!-- Thermal state value: critically hot -->
+    <string name="dev_battery_thermal_critical_value">Critical</string>
+    <!-- Thermal state value: about to shut down to cool off -->
+    <string name="dev_battery_thermal_emergency_value">Emergency</string>
+    <!-- Thermal state value: shutting down because of heat -->
+    <string name="dev_battery_thermal_shutdown_value">Shutting down</string>
+
+    <!-- ===== Storage ===== -->
+
+    <!-- Signal name: the storage size the device was sold with, such as 128 GB -->
+    <string name="dev_storage_tier_name">Advertised size</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="dev_storage_tier_why">The storage size your %1$s was sold with.</string>
+
+    <string name="dev_storage_exact_name">Exact capacity</string>
+    <string name="dev_storage_exact_why">Capacity down to the byte. Units of the same model can differ slightly.</string>
+    <!-- %1$d is the storage capacity in bytes (a large number). -->
+    <string name="dev_storage_exact_value">%1$d bytes</string>
+
+    <string name="dev_storage_free_name">Free space</string>
+    <string name="dev_storage_free_why">Free space down to the byte. It changes whenever a file is written, but barely moves within a minute, so it can link visits close together.</string>
+    <!-- %1$s is the free space in short form, such as "12.3 GB"; %2$d is the same amount in bytes. -->
+    <string name="dev_storage_free_value">%1$s (%2$d bytes)</string>
+
+    <string name="dev_storage_volumes_name">Storage volumes</string>
+    <string name="dev_storage_volumes_why">Every storage volume, including memory cards and USB drives. A memory card\'s ID travels with it.</string>
+    <!-- Storage volume trait: the main internal storage -->
+    <string name="dev_storage_volumes_primary_value">primary</string>
+    <!-- Storage volume trait: can be removed, like a memory card -->
+    <string name="dev_storage_volumes_removable_value">removable</string>
+    <!-- Storage volume trait: emulated on top of internal storage -->
+    <string name="dev_storage_volumes_emulated_value">emulated</string>
+    <!-- Storage volume trait. %1$s is the volume's technical ID, such as 1A2B-3C4D. -->
+    <string name="dev_storage_volumes_id_value">ID %1$s</string>
+
+    <!-- Signal name: shared (external) storage -->
+    <string name="dev_storage_external_name">Shared storage</string>
+    <string name="dev_storage_external_why">Whether shared storage is mounted and readable.</string>
+
+    <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
+    <!-- Signal name: the main colors Android extracts from the wallpaper -->
+    <string name="dev_settings_wallpaper_colors_name">Wallpaper colors</string>
+    <string name="dev_settings_wallpaper_colors_why">The main colors Android picked out of your wallpaper. Any app can read them without seeing the picture, and together they rarely match anyone else\'s.</string>
+    <!-- Row label: the wallpaper's most prominent color -->
+    <string name="dev_settings_wallpaper_colors_main_label">Main</string>
+    <!-- Row label: the wallpaper's second color -->
+    <string name="dev_settings_wallpaper_colors_second_label">Second</string>
+    <!-- Row label: the wallpaper's third color -->
+    <string name="dev_settings_wallpaper_colors_third_label">Third</string>
+    <!-- Row label: main color of a separate lock screen wallpaper -->
+    <string name="dev_settings_wallpaper_colors_lock_label">Lock screen</string>
+    <!-- Row label: whether the wallpaper is dark. The value is Yes or No. -->
+    <string name="dev_settings_wallpaper_colors_dark_label">Dark wallpaper</string>
+    <!-- Signal name: the colors of the Material You theme -->
+    <string name="dev_settings_theme_colors_name">Theme colors</string>
+    <string name="dev_settings_theme_colors_why">Android builds your color theme from your wallpaper or a color you picked. Every app can read the result.</string>
+    <!-- Row label -->
+    <string name="dev_settings_theme_colors_accent_label">Accent</string>
+    <!-- Row label -->
+    <string name="dev_settings_theme_colors_accent2_label">Second accent</string>
+    <!-- Row label -->
+    <string name="dev_settings_theme_colors_accent3_label">Third accent</string>
+    <!-- Row label: the neutral (gray) tone of the theme -->
+    <string name="dev_settings_theme_colors_neutral_label">Neutral</string>
+</resources>

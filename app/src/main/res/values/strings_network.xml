@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Network categories: network connection, mobile carrier, and devices on the local network. Each signal has a name (_name), the reason it matters (_why), entry labels (_label), and readable values (_value). -->
+<resources>
+
+    <!-- ===== Network ===== -->
+
+    <!-- Signal name: how the device is connected to the internet right now -->
+    <string name="net_network_transport_name">Connection</string>
+    <string name="net_network_transport_why">How you\'re connected right now.</string>
+    <!-- Connection type value: cellular (mobile) data -->
+    <string name="net_network_transport_cellular_value">Mobile data</string>
+    <!-- Connection value when there is no connection -->
+    <string name="net_network_transport_offline_value">Offline</string>
+    <!-- Signal name: whether a VPN is active -->
+    <string name="net_network_vpn_name">VPN in use</string>
+    <string name="net_network_vpn_why">Apps can see when a VPN is on, even though they can\'t see where it leads. VPN users are a minority.</string>
+    <!-- Signal name: the kernel name of the active network interface, such as wlan0 -->
+    <string name="net_network_interface_name">Interface name</string>
+    <string name="net_network_interface_why">The kernel\'s name for the active connection. Names like tun0 point to a VPN.</string>
+    <!-- Signal name: the device's IP addresses -->
+    <string name="net_network_addresses_name">IP addresses</string>
+    <string name="net_network_addresses_why">Your addresses on this network. Some IPv6 addresses stay the same for days.</string>
+    <!-- Signal name: the DNS servers in use -->
+    <string name="net_network_dns_name">DNS servers</string>
+    <string name="net_network_dns_why">The servers that look up website names for you. Custom DNS stands out.</string>
+    <!-- Signal name: the Android Private DNS setting -->
+    <string name="net_network_private_dns_name">Private DNS</string>
+    <string name="net_network_private_dns_why">A custom secure DNS provider, if you\'ve set one. Few people do.</string>
+    <!-- Private DNS value: on, with the provider chosen automatically -->
+    <string name="net_network_private_dns_auto_value">Automatic</string>
+    <!-- Signal name: DNS search domains set by the network -->
+    <string name="net_network_domains_name">Search domains</string>
+    <string name="net_network_domains_why">Domains your network adds to short names. Office and school networks often set one.</string>
+    <!-- Signal name: HTTP proxy configured for the network -->
+    <string name="net_network_proxy_name">HTTP proxy</string>
+    <string name="net_network_proxy_why">A proxy set for this network, if any.</string>
+    <!-- Proxy value when no proxy is set -->
+    <string name="net_network_proxy_none_value">None</string>
+    <!-- Signal name: maximum packet size (MTU) of the connection -->
+    <string name="net_network_mtu_name">Packet size (MTU)</string>
+    <string name="net_network_mtu_why">The largest packet the link carries. VPNs and some carriers use unusual values.</string>
+    <!-- Signal name: Android's estimate of the connection speed -->
+    <string name="net_network_bandwidth_name">Estimated speed</string>
+    <string name="net_network_bandwidth_why">Android\'s own estimate of your connection speed.</string>
+    <!-- Entry label: download speed -->
+    <string name="net_network_bandwidth_down_label">Down</string>
+    <!-- Entry label: upload speed -->
+    <string name="net_network_bandwidth_up_label">Up</string>
+    <!-- Signal name: whether data use is metered or limited -->
+    <string name="net_network_data_name">Data use</string>
+    <string name="net_network_data_why">Whether this connection is metered and whether Data Saver is on.</string>
+    <!-- Entry label: whether the connection is metered (charged by the amount of data) -->
+    <string name="net_network_data_metered_label">Metered</string>
+    <!-- Entry label: the Android Data Saver setting. Use the name Android uses in your language. -->
+    <string name="net_network_data_saver_label">Data Saver</string>
+    <!-- Data Saver value: Data Saver is on, but this app is allowed to use data in the background -->
+    <string name="net_network_data_saver_exempt_value">On, this app exempt</string>
+    <!-- Signal name: details of the current Wi-Fi connection -->
+    <string name="net_network_wifi_name">Wi-Fi link</string>
+    <string name="net_network_wifi_why">Details of your Wi-Fi link, readable without location access. Only the network name is hidden.</string>
+    <!-- Entry label: Wi-Fi frequency band, such as 5 GHz -->
+    <string name="net_network_wifi_band_label">Band</string>
+    <!-- Entry label: Wi-Fi channel frequency -->
+    <string name="net_network_wifi_frequency_label">Frequency</string>
+    <!-- Entry label: Wi-Fi signal strength -->
+    <string name="net_network_wifi_signal_label">Signal</string>
+    <!-- Entry label: Wi-Fi link speed -->
+    <string name="net_network_wifi_link_speed_label">Link speed</string>
+    <!-- Entry label: Wi-Fi standard, such as Wi-Fi 6 -->
+    <string name="net_network_wifi_standard_label">Standard</string>
+    <!-- Entry label: Wi-Fi network name (SSID) -->
+    <string name="net_network_wifi_network_name_label">Network name</string>
+    <!-- Signal name: which Wi-Fi features the chip supports -->
+    <string name="net_network_wifi_hardware_name">Wi-Fi hardware</string>
+    <string name="net_network_wifi_hardware_why">Which Wi-Fi bands and generations the chip supports.</string>
+    <!-- Signal name: list of active network interfaces -->
+    <string name="net_network_interfaces_name">Network interfaces</string>
+    <string name="net_network_interfaces_why">Every active interface the kernel reports. Names like tun0 or rmnet hint at VPNs and modem chips.</string>
+
+    <!-- ===== Carrier ===== -->
+
+    <!-- Signal name shown when the device has no mobile (cellular) radio -->
+    <string name="net_carrier_none_name">Cellular</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="net_carrier_none_why">This %1$s has no mobile radio.</string>
+    <!-- Signal name: the cellular radio standard, such as GSM -->
+    <string name="net_carrier_phone_type_name">Radio type</string>
+    <string name="net_carrier_phone_type_why">The cellular standard the radio uses.</string>
+    <!-- Radio type value when there is no cellular radio standard -->
+    <string name="net_carrier_phone_type_none_value">None</string>
+    <!-- Signal name: the mobile network operator currently in use -->
+    <string name="net_carrier_network_name">Network operator</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="net_carrier_network_why">The carrier your %1$s is connected to right now. No permission needed.</string>
+    <!-- Signal name: country of the mobile network in use -->
+    <string name="net_carrier_network_country_name">Network country</string>
+    <string name="net_carrier_network_country_why">The country of the network you\'re on.</string>
+    <!-- Signal name: the carrier that issued the SIM card -->
+    <string name="net_carrier_sim_name">SIM carrier</string>
+    <string name="net_carrier_sim_why">The carrier that issued your SIM. When it differs from the network, you\'re roaming or on a budget brand.</string>
+    <!-- Signal name: country the SIM card is from -->
+    <string name="net_carrier_sim_country_name">SIM country</string>
+    <string name="net_carrier_sim_country_why">The country your SIM is from. It often reveals your home country even when you travel.</string>
+    <!-- Signal name: Android's ID for the carrier -->
+    <string name="net_carrier_carrier_id_name">Carrier ID</string>
+    <string name="net_carrier_carrier_id_why">Android\'s own ID for your carrier, which also separates budget brands from their parent network.</string>
+    <!-- Signal name: state of the SIM card -->
+    <string name="net_carrier_sim_state_name">SIM state</string>
+    <string name="net_carrier_sim_state_why">Whether a SIM is inserted and ready.</string>
+    <!-- SIM state value: the SIM is ready to use -->
+    <string name="net_carrier_sim_state_ready_value">Ready</string>
+    <!-- SIM state value: no SIM inserted -->
+    <string name="net_carrier_sim_state_absent_value">No SIM</string>
+    <!-- SIM state value: the SIM waits for its PIN code -->
+    <string name="net_carrier_sim_state_pin_value">Locked (PIN)</string>
+    <!-- SIM state value: the SIM waits for its PUK unlock code -->
+    <string name="net_carrier_sim_state_puk_value">Locked (PUK)</string>
+    <!-- SIM state value: the device is locked to another carrier -->
+    <string name="net_carrier_sim_state_network_locked_value">Carrier locked</string>
+    <!-- Signal name: whether the device is roaming on a foreign network -->
+    <string name="net_carrier_roaming_name">Roaming</string>
+    <string name="net_carrier_roaming_why">Whether you\'re on a foreign network right now. It suggests you\'re traveling.</string>
+    <!-- Signal name: number of SIM slots -->
+    <string name="net_carrier_slots_name">SIM slots</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="net_carrier_slots_why">How many SIMs the %1$s can use at once.</string>
+    <!-- Signal name: whether the device supports eSIM -->
+    <string name="net_carrier_esim_name">eSIM support</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="net_carrier_esim_why">Whether this %1$s can hold a downloadable SIM.</string>
+    <!-- Signal name: what the cellular radio can do -->
+    <string name="net_carrier_capabilities_name">Capabilities</string>
+    <string name="net_carrier_capabilities_why">What the radio is set up to do.</string>
+    <!-- Entry label: whether the device can make voice calls -->
+    <string name="net_carrier_capabilities_voice_label">Voice calls</string>
+    <!-- Entry label: whether the carrier gave this app special privileges -->
+    <string name="net_carrier_capabilities_privileges_label">Carrier privileges for this app</string>
+
+    <!-- ===== Local network ===== -->
+
+    <!-- Signal name: number of devices and services that answered a local network scan -->
+    <string name="net_localnet_total_name">Devices and services found</string>
+    <string name="net_localnet_total_why">Found by asking the network who\'s out there for a few seconds, the same way your TV remote app does. On Android, apps can do this without a prompt.</string>
+    <!-- Signal name: result of the local network scan when nothing was found -->
+    <string name="net_localnet_none_name">Result</string>
+    <string name="net_localnet_none_why">Some networks block discovery, and mobile data has nothing to find.</string>
+    <string name="net_localnet_none_value">Nothing answered. Try again on your home Wi-Fi.</string>
+    <!-- Signal name for the user's router. %1$s is the name the router reports, such as FRITZ!Box 7590. -->
+    <string name="net_localnet_upnp_router_name">Your router: %1$s</string>
+    <string name="net_localnet_upnp_why">This device answered a UPnP search and described itself. Names, models, and serial numbers come straight from the device, and any app on your Wi-Fi can ask.</string>
+    <!-- Entry label: kind of device -->
+    <string name="net_localnet_upnp_type_label">Type</string>
+    <!-- Entry label: the device manufacturer -->
+    <string name="net_localnet_upnp_maker_label">Maker</string>
+    <!-- Entry label: the device model -->
+    <string name="net_localnet_upnp_model_label">Model</string>
+    <!-- Entry label: the device serial number -->
+    <string name="net_localnet_upnp_serial_label">Serial number</string>
+    <!-- Entry label: the software the device reports it runs -->
+    <string name="net_localnet_upnp_software_label">Software</string>
+    <!-- Entry label: the device's network address -->
+    <string name="net_localnet_upnp_address_label">Address</string>
+    <!-- Device type value: a router -->
+    <string name="net_localnet_upnp_type_router_value">Router</string>
+    <!-- Device type value: a device that plays media -->
+    <string name="net_localnet_upnp_type_renderer_value">Media player, like a TV or speaker</string>
+    <!-- Device type value: a device that shares media -->
+    <string name="net_localnet_upnp_type_server_value">Media server, like a NAS or computer</string>
+    <!-- Device type value: a device you can cast video to -->
+    <string name="net_localnet_upnp_type_dial_value">Cast receiver</string>
+    <!-- Device type value: a speaker made by Sonos -->
+    <string name="net_localnet_upnp_type_sonos_value">Sonos speaker</string>
+    <!-- Device type value: Wi-Fi access point or range extender -->
+    <string name="net_localnet_upnp_type_wfa_value">Wi-Fi router or extender</string>
+    <!-- Device type value: a generic device with no specific type -->
+    <string name="net_localnet_upnp_type_basic_value">Device</string>
+    <!-- %1$s is a network service type code, such as _googlecast._tcp. "Living Room TV" and "Sam's laptop" are example device names; adapt them to your language. -->
+    <string name="net_localnet_svc_why">Advertised as %1$s. Names often include a room or a person, like Living Room TV or Sam\'s laptop.</string>
+    <!-- Signal name: Chromecast and Google TV devices found on the network -->
+    <string name="net_localnet_svc_googlecast_name">Chromecast and Google TV</string>
+    <!-- Signal name: AirPlay speakers found on the network -->
+    <string name="net_localnet_svc_raop_name">AirPlay speakers</string>
+    <!-- Signal name: Apple devices found on the network -->
+    <string name="net_localnet_svc_companion_name">Apple devices</string>
+    <!-- Signal name: Apple HomeKit smart home accessories found on the network -->
+    <string name="net_localnet_svc_hap_name">HomeKit accessories</string>
+    <!-- Signal name: Matter smart home devices found on the network (Matter is a smart home standard) -->
+    <string name="net_localnet_svc_matter_name">Matter smart home</string>
+    <!-- Signal name: printers found on the network -->
+    <string name="net_localnet_svc_ipp_name">Printers</string>
+    <!-- Signal name: shared folders found on the network -->
+    <string name="net_localnet_svc_smb_name">File shares</string>
+    <!-- Signal name: computers found on the network -->
+    <string name="net_localnet_svc_workstation_name">Computers</string>
+    <!-- Signal name: SSH (remote login) servers found on the network -->
+    <string name="net_localnet_svc_ssh_name">SSH servers</string>
+    <!-- Signal name: devices with a web settings page found on the network -->
+    <string name="net_localnet_svc_http_name">Web interfaces</string>
+    <!-- Signal name: shown when Android blocked every local network scan -->
+    <string name="net_localnet_blocked_name">Discovery</string>
+    <string name="net_localnet_blocked_why">Android refused to start any scan.</string>
+    <string name="net_localnet_blocked_value">Blocked on this device</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="noun_phone">téléphone</string>
+    <string name="noun_tablet">appareil</string>
+
+    <string name="common_yes">Oui</string>
+    <string name="common_no">Non</string>
+    <string name="common_on">Activé</string>
+    <string name="common_off">Désactivé</string>
+    <string name="common_none">(aucun)</string>
+    <string name="common_empty">(vide)</string>
+    <string name="common_unknown">Inconnu</string>
+    <string name="common_not_present">Absent</string>
+    <string name="common_blocked">Bloqué par Android</string>
+    <string name="common_not_supported">Non pris en charge sur cet appareil</string>
+    <string name="common_unavailable">Indisponible (%1$s)</string>
+    <string name="common_just_now">à l\'instant</string>
+</resources>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals in the Fonts, Text-to-Speech, Default Apps & Services and App & Install categories (providers/SoftwareProviders.kt). -->
+<resources>
+
+    <!-- Fonts -->
+
+    <!-- Signal name: how many font files the system has -->
+    <string name="sw_fonts_count_name">Font files</string>
+    <string name="sw_fonts_count_why">How many font files the system has. Manufacturers, updates, and extra languages all add their own.</string>
+    <!-- Signal name: font family names, with weights and styles removed -->
+    <string name="sw_fonts_families_name">Font families</string>
+    <string name="sw_fonts_families_why">Font names with weights and styles removed. Manufacturer themes and language packs add families that other phones don\'t have.</string>
+    <!-- Signal name: the complete list of font files -->
+    <string name="sw_fonts_files_name">All font files</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="sw_fonts_files_why">The full list as stored on your %1$s.</string>
+
+    <!-- Text-to-Speech -->
+
+    <!-- Signal name: installed text-to-speech engines -->
+    <string name="sw_voices_engines_name">Speech engines</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="sw_voices_engines_why">Text-to-speech apps installed on your %1$s. Extra engines are uncommon.</string>
+    <!-- Signal name: the text-to-speech engine used by default -->
+    <string name="sw_voices_default_engine_name">Default engine</string>
+    <string name="sw_voices_default_engine_why">The engine apps use unless they pick another.</string>
+    <!-- Signal name: how many text-to-speech voices are offered -->
+    <string name="sw_voices_voice_count_name">Voices offered</string>
+    <string name="sw_voices_voice_count_why">How many voices the default engine offers.</string>
+    <!-- Signal name: languages that have text-to-speech voices downloaded to the device -->
+    <string name="sw_voices_downloaded_name">Downloaded voice languages</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="sw_voices_downloaded_why">Languages with voices stored on your %1$s. Downloading extra voices is a personal choice few people make.</string>
+    <!-- Signal name: the text-to-speech voice used by default -->
+    <string name="sw_voices_default_voice_name">Default voice</string>
+    <string name="sw_voices_default_voice_why">The voice used when an app doesn\'t choose one.</string>
+    <!-- Signal name: text-to-speech speaking speed and voice pitch -->
+    <string name="sw_voices_speech_name">Speech rate and pitch</string>
+    <string name="sw_voices_speech_why">Your preferred speaking speed and pitch. Most people never change them.</string>
+    <!-- Entry label: text-to-speech speaking speed -->
+    <string name="sw_voices_speech_rate_label">Rate</string>
+    <!-- Entry label: text-to-speech voice pitch (how high or low the voice sounds) -->
+    <string name="sw_voices_speech_pitch_label">Pitch</string>
+    <!-- Value: the speech rate or pitch was never changed from the system default -->
+    <string name="sw_voices_speech_default_value">default</string>
+
+    <!-- Default Apps & Services -->
+
+    <!-- Value: no default app was chosen, so Android asks which app to use each time -->
+    <string name="sw_default_apps_not_chosen_value">Not chosen (asks each time)</string>
+    <!-- Value: the app is not installed on the device -->
+    <string name="sw_default_apps_not_installed_value">Not installed</string>
+    <!-- Signal name: the default web browser -->
+    <string name="sw_default_apps_browser_name">Browser</string>
+    <string name="sw_default_apps_browser_why">Most people never change the browser their phone came with, so another choice stands out.</string>
+    <!-- Signal name: the default home screen (launcher) app -->
+    <string name="sw_default_apps_launcher_name">Home screen</string>
+    <string name="sw_default_apps_launcher_why">The launcher app that draws your home screen.</string>
+    <!-- Signal name: the on-screen keyboard app in use -->
+    <string name="sw_default_apps_keyboard_name">Keyboard</string>
+    <string name="sw_default_apps_keyboard_why">The keyboard you type with. Third-party keyboards are a minority choice.</string>
+    <!-- Signal name: the app that fills in saved passwords -->
+    <string name="sw_default_apps_autofill_name">Password autofill</string>
+    <string name="sw_default_apps_autofill_why">The app that fills in your passwords. It usually names your password manager.</string>
+    <!-- Value: no password autofill app is set, or Android hides which one is set -->
+    <string name="sw_default_apps_autofill_none_value">None or hidden</string>
+    <!-- Signal name: the default app for phone calls -->
+    <string name="sw_default_apps_dialer_name">Phone app</string>
+    <string name="sw_default_apps_dialer_why">Your calling app.</string>
+    <!-- Signal name: the default app for text messages (SMS) -->
+    <string name="sw_default_apps_sms_name">Messaging app</string>
+    <string name="sw_default_apps_sms_why">The app that handles your texts.</string>
+    <!-- Signal name: the default digital assistant app -->
+    <string name="sw_default_apps_assistant_name">Assistant</string>
+    <string name="sw_default_apps_assistant_why">The assistant that opens when you hold the home button or power key.</string>
+    <!-- Signal name: the default camera app -->
+    <string name="sw_default_apps_camera_name">Camera app</string>
+    <string name="sw_default_apps_camera_why">The app that opens when another app asks to take a photo.</string>
+    <!-- Signal name: the default email app -->
+    <string name="sw_default_apps_email_name">Email app</string>
+    <string name="sw_default_apps_email_why">The app that opens email links.</string>
+    <!-- Signal name: the default maps app -->
+    <string name="sw_default_apps_maps_name">Maps app</string>
+    <string name="sw_default_apps_maps_why">The app that opens map links.</string>
+    <string name="sw_default_apps_google_why">Whether Google\'s services are installed, and their exact versions. Phones without them stand out right away.</string>
+    <!-- Entry label: the Google Play services app. Use the name Google gives it in your language. -->
+    <string name="sw_default_apps_google_play_services_label">Play services</string>
+    <!-- Signal name: the WebView engine that shows web pages inside apps -->
+    <string name="sw_default_apps_webview_name">WebView engine</string>
+    <string name="sw_default_apps_webview_why">The engine that shows web pages inside apps, with its exact version.</string>
+
+    <!-- App & Install -->
+
+    <!-- Signal name: this app's Android package name (its ID) -->
+    <string name="sw_app_info_package_name">Package name</string>
+    <string name="sw_app_info_package_why">This app\'s ID on Android.</string>
+    <!-- Signal name: this app's installed version -->
+    <string name="sw_app_info_version_name">Version</string>
+    <string name="sw_app_info_version_why">The installed version and build number.</string>
+    <!-- Signal name: the date and time this app was installed -->
+    <string name="sw_app_info_installed_name">Installed</string>
+    <string name="sw_app_info_installed_why">When this copy was installed. The timestamp is unique to you.</string>
+    <!-- Signal name: the date and time this app was last updated -->
+    <string name="sw_app_info_updated_name">Last updated</string>
+    <string name="sw_app_info_updated_why">When this copy was last updated.</string>
+    <!-- Signal name: the store or app that installed this app -->
+    <string name="sw_app_info_installer_name">Installed from</string>
+    <string name="sw_app_info_installer_why">The store or app that installed this one. Apps installed from outside a store stand out.</string>
+    <!-- Value: Android does not know which store installed the app -->
+    <string name="sw_app_info_installer_unknown_value">Unknown (installed from a file or a computer)</string>
+    <!-- Signal name: the numeric user ID Android gave this app -->
+    <string name="sw_app_info_uid_name">App user ID</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="sw_app_info_uid_why">Android numbers apps as they\'re installed, so this hints at how many apps were installed on this %1$s before this one.</string>
+    <!-- Signal name: which Android user or work profile this app runs in -->
+    <string name="sw_app_info_profile_name">Android user</string>
+    <string name="sw_app_info_profile_why">Which user or work profile this app runs in. 0 is the main user.</string>
+    <!-- Signal name: the certificate this app was signed with -->
+    <string name="sw_app_info_signing_name">Signing certificate</string>
+    <string name="sw_app_info_signing_why">A SHA-256 hash of the certificate this app was signed with. It identifies the developer, and Android ties the Android ID to it.</string>
+    <!-- Signal name: how many times this app was opened -->
+    <string name="sw_app_info_launches_name">Times opened</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="sw_app_info_launches_why">How many times you\'ve opened this app, counted on this %1$s. Apps commonly keep counters like this.</string>
+    <!-- Signal name: the Android version this app was built for -->
+    <string name="sw_app_info_target_name">Target Android version</string>
+    <string name="sw_app_info_target_why">The Android version this app was built for, which decides the privacy rules it follows.</string>
+</resources>

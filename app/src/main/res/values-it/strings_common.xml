@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared words used across many screens and categories. -->
+<resources>
+    <!-- Both nouns are masculine: "il tuo telefono", "il tuo tablet". -->
+    <string name="noun_phone">telefono</string>
+    <string name="noun_tablet">tablet</string>
+
+    <string name="common_yes">Sì</string>
+    <string name="common_no">No</string>
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+    <string name="common_none">(nessuno)</string>
+    <string name="common_empty">(vuoto)</string>
+    <string name="common_unknown">Sconosciuto</string>
+    <string name="common_not_present">Non presente</string>
+    <string name="common_blocked">Bloccato da Android</string>
+    <string name="common_not_supported">Non supportato su questo dispositivo</string>
+    <string name="common_unavailable">Non disponibile (%1$s)</string>
+    <string name="common_just_now">poco fa</string>
+</resources>

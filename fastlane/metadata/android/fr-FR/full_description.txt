@@ -1,0 +1,15 @@
+Chaque application que vous installez peut en apprendre étonnamment beaucoup sur votre téléphone sans rien demander : son modèle et ses réglages, votre langue et votre fuseau horaire, le niveau de batterie, votre réseau, les appareils de votre Wi-Fi, et bien plus encore. Glimpse lit ces valeurs avec les mêmes API Android publiques que n'importe quelle application peut utiliser, vous montre ce qu'elles révèlent et explique comment elles peuvent former une empreinte qui permet de reconnaître votre téléphone.
+
+Glimpse classe ce qu'il trouve en trois groupes :
+
+* Passif : ce que n'importe quelle application peut voir sans demander, comme les détails de l'appareil, l'identifiant publicitaire, la batterie, le stockage, l'écran, les polices, les capteurs, le réseau et l'opérateur, les certificats installés, les profils professionnels et des événements en direct comme les appels, l'utilisation de la caméra et du micro, et les déverrouillages.
+* Nécessite une autorisation : ce qu'une application apprend dès que vous lui accordez une autorisation, comme la position, les appareils Bluetooth, les contacts, les photos, l'agenda, votre compte Google et le temps d'écran.
+* Avancé : des techniques qui vont au-delà de simples appels d'API, comme détecter les applications installées et leurs autorisations, le fingerprinting par WebView, reconnaître une réinstallation et trouver des appareils sur votre réseau local.
+
+L'écran Points clés du fingerprinting résume les valeurs en termes simples, et chaque valeur explique pourquoi elle compte. Chaque catégorie se termine par un conseil sur ce que vous pouvez faire.
+
+Glimpse n'envoie vos données nulle part. L'application ne contient ni publicité, ni traceurs, ni outils d'analyse, et n'utilise le réseau que pour communiquer avec les appareils de votre propre Wi-Fi. Si la sauvegarde Android est activée, elle contient les dates d'installation de Glimpse. L'application s'en sert pour montrer comment une réinstallation peut être reconnue.
+
+Disponible en français, anglais, allemand, espagnol et italien.
+
+Glimpse est un portage pour Android de Loupe, une application iOS de Mysk. Son code a été écrit par Claude, un modèle d'IA créé par Anthropic.

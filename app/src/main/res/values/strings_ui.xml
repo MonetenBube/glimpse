@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Text from the ui/ package: screens, shared components, the introduction, and the view model.
+    Glimpse is the app name and Loupe is the name of the iOS app Glimpse is based on: do not translate either.
+    "Device noun" below means the translated word for phone or tablet (noun_phone / noun_tablet).
+-->
+<resources>
+
+    <!-- ========== Shared actions ========== -->
+
+    <!-- Content description of the back arrow, and the Back button in the introduction -->
+    <string name="ui_action_back">Back</string>
+    <!-- Content description of the close (X) button that leaves the Highlights and About screens -->
+    <string name="ui_action_done">Done</string>
+    <!-- Content description of the button that reads a category again -->
+    <string name="ui_action_refresh">Refresh</string>
+    <!-- Content description of the share button on the home screen, and title of the share sheet for the exported report -->
+    <string name="ui_action_export_report">Export report</string>
+
+    <!-- ========== Home screen ========== -->
+
+    <!-- Title of the intro card at the top of the home screen -->
+    <string name="ui_home_intro_title">What your apps can see</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_home_intro_body">Each section below reads a public Android API that any app can quietly call. Tap a category to see what your %1$s gives away, and how those values add up to a fingerprint.</string>
+    <!-- Button that opens the Highlights screen -->
+    <string name="ui_home_intro_button">See the Highlights</string>
+
+    <!-- ========== Category list rows ========== -->
+
+    <!-- Content description of the lock icon on a category row that needs a permission before it can be read -->
+    <string name="ui_row_needs_permission">Needs permission</string>
+    <!-- Content description of the hourglass icon on a category row that has not been read yet -->
+    <string name="ui_row_not_collected">Not collected</string>
+    <!-- Content description of the icon on a category row whose permission was denied -->
+    <string name="ui_row_denied">Denied</string>
+
+    <!-- ========== Category detail screen ========== -->
+
+    <!-- Shown when a category has no values. %1$s is the device noun (phone or tablet) -->
+    <string name="ui_detail_empty">Nothing to show on this %1$s.</string>
+    <!-- Footer under the values of a category. %1$s is the description of the category's tier (one of the tier_*_blurb sentences) -->
+    <string name="ui_detail_footer">%1$s Long-press any value to copy it.</string>
+
+    <!-- ========== Signal cards ========== -->
+
+    <!-- Toast shown after a value was copied to the clipboard -->
+    <string name="ui_toast_copied">Copied</string>
+    <!-- Menu item and accessibility action: copy the value of a reading -->
+    <string name="ui_copy_value">Copy value</string>
+    <!-- Menu item: copy the name and the value of a reading together, as in "Battery level: 80%" -->
+    <string name="ui_copy_name_value">Copy as name: value</string>
+    <!-- Text placed on the clipboard by ui_copy_name_value. %1$s is the reading's name, %2$s is its value -->
+    <string name="ui_copy_name_value_format">%1$s: %2$s</string>
+    <!-- Small red badge in the top bar while values refresh live. Keep it short; written in capitals -->
+    <string name="ui_live_badge">LIVE</string>
+
+    <!-- ========== Permission screen ========== -->
+
+    <!-- Button shown after the user declined the permission -->
+    <string name="ui_gate_try_again">Try again</string>
+    <!-- Button that opens this app's page in system settings -->
+    <string name="ui_gate_open_settings">Open Settings</string>
+    <!-- Button that asks for a permission. %1$s is a permission name, such as Location or Nearby Devices (the cat_*_perm_title strings) -->
+    <string name="ui_gate_enable_button">Enable %1$s</string>
+    <!-- Shown after the user declined. "Settings > Apps > Glimpse > Permissions" is the path in the Android settings app; use the names Android shows in your language -->
+    <string name="ui_gate_denied_note">Android stops asking after you decline twice. You can still allow it in Settings &gt; Apps &gt; Glimpse &gt; Permissions.</string>
+    <!-- Shown before asking. "Enable" refers to the button ui_gate_enable_button -->
+    <string name="ui_gate_prompt_note">Tapping Enable shows the Android permission prompt. You can take access back later in Settings.</string>
+
+    <!-- ========== Highlights screen ========== -->
+
+    <!-- Title of the screen that summarizes the most revealing readings -->
+    <string name="ui_highlights_title">Fingerprinting Highlights</string>
+    <!-- %1$s is the device maker and model, such as "Google Pixel 8 Pro" -->
+    <string name="ui_highlights_heading">What your %1$s reveals</string>
+    <!-- %1$s is the device noun (phone or tablet); it appears twice -->
+    <string name="ui_highlights_intro">Any app on your %1$s can quietly read these values without asking. Each one seems harmless on its own, but together they can be enough to single your %1$s out.</string>
+    <!-- Heading of the card that explains device fingerprinting -->
+    <string name="ui_highlights_what_title">What is fingerprinting?</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_highlights_what_body">Fingerprinting recognizes a %1$s by combining ordinary settings instead of relying on a tracking ID. Region, languages, model, storage size, even uptime each narrow the pool of possible devices. Enough of them together can single yours out with reasonable confidence.</string>
+    <!-- Heading above the cards that guess interests from installed apps -->
+    <string name="ui_highlights_apps_title">What your apps say about you</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_highlights_apps_body">The mix of apps on your %1$s can hint at your interests and habits. Any app can quietly run these same checks.</string>
+    <!-- Heading of the closing card that combines all readings -->
+    <string name="ui_closing_title">Put it together</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_closing_body">None of these readings are a name or an account. But together, they can be distinctive enough to recognize your %1$s again. When a tracker sees the same combination show up twice, it can link those sessions across apps or days.</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_closing_privacy">Glimpse reads all of this on your %1$s and keeps it here. It doesn\'t upload, sync, or share anything unless you choose to export.</string>
+
+    <!-- ========== About screen ========== -->
+
+    <!-- Title of the About screen, and content description of the button that opens it -->
+    <string name="ui_about_title">About</string>
+    <!-- %1$s is the app version, such as 1.2.0 -->
+    <string name="ui_about_version">Version %1$s</string>
+    <!-- Heading of the card that explains what the app does -->
+    <string name="ui_about_what_title">What this is</string>
+    <!-- Two paragraphs separated by a blank line. %1$s is the device noun (phone or tablet) -->
+    <string name="ui_about_what_body">Glimpse gives you a hands-on tour of what your %1$s quietly exposes. It reads real values from public Android APIs, the same ones any app can call, and shows them to you raw.\n\nTrackers don\'t need your name, email, or location to recognize you online. Each reading isn\'t necessarily unique on its own, but together they form a fingerprint that follows you across apps and websites.</string>
+    <!-- Heading above the three tier cards (Passive, Needs Permission, Advanced) -->
+    <string name="ui_about_tiers_title">How signals are organized</string>
+    <!-- Heading of the privacy card -->
+    <string name="ui_about_privacy_title">Privacy</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_about_privacy_body">Nothing Glimpse reads leaves your %1$s unless you export it, with one exception. If backup is on, Android saves a short list of the dates Glimpse was installed. Reinstall Tracking uses it to show how an app can recognize you. Values are shown raw, without grouping or hashing. Glimpse itself doesn\'t upload, sync, or share anything.</string>
+    <!-- Heading of the credit card. Loupe is the name of an iOS app; do not translate it -->
+    <string name="ui_about_loupe_title">Based on Loupe</string>
+    <!-- Credit line. Loupe is an iOS app name and Mysk is the name of its developers; do not translate either. Keep "MIT License" as is -->
+    <string name="ui_about_loupe_body">Glimpse is an Android port of Loupe, an iOS app by Mysk. Loupe\'s source code is released under the MIT License. The Loupe name, logo, and icon belong to Mysk and aren\'t used here.</string>
+    <!-- Link button that opens Loupe's source code page on GitHub -->
+    <string name="ui_about_loupe_link">Loupe on GitHub</string>
+    <!-- Button that shows Loupe's license text below it -->
+    <string name="ui_about_show_license">Show license</string>
+    <!-- Button that hides Loupe's license text again -->
+    <string name="ui_about_hide_license">Hide license</string>
+    <!-- Button that opens the introduction pages again -->
+    <string name="ui_about_show_intro">Show the introduction again</string>
+
+    <!-- ========== Introduction (onboarding pages) ========== -->
+
+    <!-- Title of the first introduction page -->
+    <string name="ui_onboarding_welcome_title">Welcome to Glimpse</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_onboarding_welcome_body">See what your %1$s quietly tells every app you install. No accounts, no tricks, just the same public APIs any app can call.</string>
+    <!-- Title of the introduction page that explains device fingerprinting -->
+    <string name="ui_onboarding_fingerprinting_title">What is fingerprinting?</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_onboarding_fingerprinting_body1">Apps don\'t need your name or an advertising ID to recognize you. They can combine ordinary details, like your model, region, languages, storage size, and how long your %1$s has been running.</string>
+    <string name="ui_onboarding_fingerprinting_body2">Each detail is shared by many people. Put enough of them together and the group shrinks until it may contain only you.</string>
+    <!-- Title of the introduction page that shows a few readings. %1$s is the device noun (phone or tablet) -->
+    <string name="ui_onboarding_highlights_title">A few things your %1$s says</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_onboarding_highlights_body">Read on this %1$s just now, without asking for any permission.</string>
+    <!-- Title of the introduction page about interests guessed from installed apps -->
+    <string name="ui_onboarding_apps_title">Your apps say more</string>
+    <string name="ui_onboarding_apps_body">Android lets apps check for other apps. The mix you have installed can hint at your interests and habits.</string>
+    <!-- Title of the introduction page about the three tiers (Passive, Needs Permission, Advanced) -->
+    <string name="ui_onboarding_tiers_title">Three kinds of signals</string>
+    <string name="ui_onboarding_tiers_body">Glimpse groups what it reads by how much effort it takes an app to get it.</string>
+    <!-- Title of the introduction page about privacy: all data stays on the device -->
+    <string name="ui_onboarding_local_title">It all stays here</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="ui_onboarding_local_body1">Glimpse reads everything on your %1$s and shows it only to you. It doesn\'t upload, sync, or share anything. If you export a report, you choose where it goes.</string>
+    <string name="ui_onboarding_local_body2">Permissions are optional. Each category that needs one explains why before Android asks you.</string>
+    <!-- Button that moves to the next introduction page -->
+    <string name="ui_onboarding_next">Next</string>
+    <!-- Button on the last introduction page that closes it and opens the app -->
+    <string name="ui_onboarding_done">Let\'s Go</string>
+
+    <!-- ========== Messages from the view model ========== -->
+
+    <!-- Shown on the permission screen after the user denied the permission -->
+    <string name="ui_permission_denied">Permission denied</string>
+    <!-- Name of the placeholder reading shown when a whole category failed to load -->
+    <string name="ui_error_signal_name">Couldn\'t read this category</string>
+    <!-- Explanation under ui_error_signal_name -->
+    <string name="ui_error_signal_why">Something on this device stopped the reading.</string>
+    <!-- Subject line of the exported report when shared, for example by email -->
+    <string name="ui_export_subject">Glimpse report</string>
+
+    <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
+    <!-- Shown before opening Settings for a special permission. %1$s is the permission name (cat_screen_time_perm_title), %2$s is the app name. "Enable" refers to the button ui_gate_enable_button. -->
+    <string name="ui_gate_settings_note">Tapping Enable opens Settings. Turn on %1$s for %2$s there, then come back. You can turn it off again at any time.</string>
+    <!-- Shown on Android 13 and later under ui_gate_settings_note, when Glimpse was not installed by an app store. "Allow restricted settings" and "App info" are Android's own menu names (Settings strings app_restricted_settings_lockscreen_title and application_info_label). -->
+    <string name="ui_gate_restricted_note">Is the switch grayed out? Android blocks it for some apps that don\'t come from an app store. Tap the switch once and close the message. Then open App info, tap the three dots at the top, and choose \"Allow restricted settings\".</string>
+    <string name="ui_gate_app_info">Open App info</string>
+
+    <!-- ========== Tips: a short card at the end of each category. Its button is ui_gate_open_settings. ==========
+    Title of the card -->
+    <string name="ui_tip_title">What you can do</string>
+    <!-- Shown for every category that no Android setting controls -->
+    <string name="ui_tip_none">Android has no setting that hides this. What helps is having fewer apps: one you\'ve uninstalled can\'t read anything.</string>
+    <string name="ui_tip_device_identity">If your device name contains your own name, change it. You\'ll usually find it in the About section of Settings.</string>
+    <!-- "Ads", "Google" and "Privacy" refer to Android settings screens; use the names Android uses in your language -->
+    <string name="ui_tip_advertising">Reset or delete your advertising ID. A new one breaks the link to your history, and once it\'s deleted, apps get only zeros. If the button doesn\'t take you there, look for Ads under Google or Privacy.</string>
+    <string name="ui_tip_right_now">Apps notice these things only while they\'re running. In an app\'s battery settings, you can keep it from running in the background.</string>
+    <string name="ui_tip_system_info">Install system updates. An old security patch tells an app which known flaws are still open.</string>
+    <string name="ui_tip_system_settings">Use a screen lock, and turn off developer options and USB debugging when you don\'t need them. Apps can check all three.</string>
+    <string name="ui_tip_management">Look through the apps that read your notifications, and switch off any you don\'t recognize.</string>
+    <string name="ui_tip_certificates">Remove certificates you don\'t recognize, unless your work or school needs them. The wrong one lets someone read your encrypted traffic.</string>
+    <string name="ui_tip_accessibility">Keep the settings that help you. Do check which accessibility services are on, because they can read what\'s on your screen.</string>
+    <string name="ui_tip_clipboard">Since Android 10, only your keyboard and the app you\'re using can read the clipboard. After pasting a password, copy something harmless before you open another app.</string>
+    <!-- "Sensors Off" is a Quick Settings tile in Android's developer options; use the name Android uses in your language -->
+    <string name="ui_tip_sensors">With developer options on, you can add a Sensors Off tile to Quick Settings. It cuts off every app, and the camera and microphone too.</string>
+    <string name="ui_tip_network">A VPN hides your IP address from apps and websites, but they can still tell that you use one.</string>
+    <!-- Permission names in the tips below are the ones Android shows; use the same words as in the cat_*_perm_title strings -->
+    <string name="ui_tip_activity">Take the Physical activity permission away from apps that don\'t need to count your steps.</string>
+    <string name="ui_tip_screen_time">Check which apps have Usage access. Few besides battery and screen time tools need it.</string>
+    <string name="ui_tip_location">Give apps your approximate location, or access only while you\'re using them. A weather app doesn\'t need your exact spot.</string>
+    <string name="ui_tip_bluetooth">Give your headphones and watch names that don\'t contain your own. And few apps need the Nearby devices permission.</string>
+    <string name="ui_tip_google_account">The Contacts permission also shows apps your Google account. Give it only to apps that really need your contacts.</string>
+    <string name="ui_tip_contacts">Few apps really need your contacts. Take the permission away from the others, for the sake of the people in your list too.</string>
+    <string name="ui_tip_photos">When an app asks for photos, share only the ones you select (Android 14 and later). To keep places out of new photos, turn off the location setting in your camera app.</string>
+    <string name="ui_tip_calendar">Allow calendar access only for apps you plan your days with. Entries often hold names, addresses, and meeting links.</string>
+    <string name="ui_tip_phone">Few apps besides the ones you make calls with need the Phone permission. Take it away from the others.</string>
+    <string name="ui_tip_music">Hardly any app besides music and podcast players needs the Music and audio permission.</string>
+    <!-- "Private space" is a feature of Android 15 and later; use the name Android uses in your language -->
+    <string name="ui_tip_installed_apps">Many phones with Android 15 or later have a private space in their security settings. Your other apps can\'t see what you install there.</string>
+    <!-- "Permission manager" is a page in Android's privacy settings; use the name Android uses in your language -->
+    <string name="ui_tip_app_permissions">Open the permission manager in the privacy settings and take back what an app doesn\'t need. You can always allow it again.</string>
+    <string name="ui_tip_webview">Open links in your browser instead of inside an app. An app can watch what you do in its built-in browser.</string>
+    <string name="ui_tip_reinstall">If you don\'t trust an app, use its website instead. Browsers don\'t hand these IDs to websites.</string>
+    <string name="ui_tip_local_network">If your router has a guest network, put your smart home devices on it. Apps on your main Wi-Fi then usually can\'t see them.</string>
+</resources>

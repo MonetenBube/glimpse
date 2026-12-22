@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Both nouns are masculine: "tu teléfono", "este dispositivo". -->
+    <string name="noun_phone">teléfono</string>
+    <string name="noun_tablet">dispositivo</string>
+
+    <string name="common_yes">Sí</string>
+    <string name="common_no">No</string>
+    <string name="common_on">Activado</string>
+    <string name="common_off">Desactivado</string>
+    <string name="common_none">(ninguno)</string>
+    <string name="common_empty">(vacío)</string>
+    <string name="common_unknown">Desconocido</string>
+    <string name="common_not_present">No presente</string>
+    <string name="common_blocked">Bloqueado por Android</string>
+    <string name="common_not_supported">No compatible con este dispositivo</string>
+    <string name="common_unavailable">No disponible (%1$s)</string>
+    <string name="common_just_now">hace un momento</string>
+</resources>

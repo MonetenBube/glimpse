@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals in the categories that need a permission: Location, Bluetooth, Contacts, Google Account, Photos & Videos, Calendar, Phone & SIM and Music (providers/PermissionedProviders.kt). -->
+<resources>
+
+    <!-- Location -->
+
+    <!-- Label for satellites of other navigation systems ("Altri: 3 visti, 2 usati"). -->
+    <string name="perm_location_constellation_other_label">Altri</string>
+    <string name="perm_location_access_name">Livello di accesso</string>
+    <string name="perm_location_access_why">Android ti permette di condividere un\'area approssimativa invece di un punto esatto.</string>
+    <string name="perm_location_access_precise_value">Posizione precisa</string>
+    <string name="perm_location_access_approximate_value">Posizione approssimativa</string>
+    <string name="perm_location_none_name">Posizione</string>
+    <string name="perm_location_none_why">Nessuna lettura disponibile.</string>
+    <string name="perm_location_none_value">Posizione non rilevata. Attiva i servizi di localizzazione o riprova vicino a una finestra.</string>
+    <string name="perm_location_coordinates_name">Coordinate</string>
+    <string name="perm_location_coordinates_why">Latitudine e longitudine. Una lettura precisa può individuarti in un singolo edificio.</string>
+    <string name="perm_location_coordinates_latitude_label">Latitudine</string>
+    <string name="perm_location_coordinates_longitude_label">Longitudine</string>
+    <string name="perm_location_accuracy_name">Precisione</string>
+    <string name="perm_location_accuracy_why">Quanto è affidabile la lettura, espressa come raggio intorno al punto.</string>
+    <string name="perm_location_altitude_name">Altitudine</string>
+    <string name="perm_location_altitude_why">L\'altezza sul livello del mare. Insieme alle coordinate può collocarti su un piano specifico.</string>
+    <string name="perm_location_speed_name">Velocità</string>
+    <string name="perm_location_speed_why">La velocità a cui ti stavi muovendo in quel momento.</string>
+    <string name="perm_location_source_name">Origine</string>
+    <string name="perm_location_source_why">Il sistema di localizzazione che ha prodotto la lettura.</string>
+    <string name="perm_location_age_name">Lettura effettuata</string>
+    <string name="perm_location_age_why">Quanto tempo fa è stata effettuata la lettura.</string>
+    <string name="perm_location_mock_name">Da un\'app per posizioni fittizie</string>
+    <string name="perm_location_mock_why">Le app lo controllano per scoprire le posizioni falsificate.</string>
+    <string name="perm_location_wifi_name">Reti Wi-Fi intorno a te</string>
+    <string name="perm_location_wifi_why">Con l\'indirizzo hardware di ogni router, a partire dal segnale più forte. Grandi database sanno dove si trovano questi router, quindi basta questo elenco per mostrare dove sei.</string>
+    <string name="perm_location_wifi_count_label">Reti trovate</string>
+    <string name="perm_location_wifi_hidden_label">(nascosta)</string>
+    <string name="perm_location_cells_name">Celle telefoniche intorno a te</string>
+    <string name="perm_location_cells_why">Ogni numero indica un Paese e una rete, un\'area e una singola cella. Esistono database che lo trasformano in un punto sulla mappa.</string>
+    <string name="perm_location_cells_count_label">Celle a portata</string>
+    <string name="perm_location_cells_connected_label">%1$s, connessa</string>
+    <string name="perm_location_satellites_name">Satelliti visibili</string>
+    <string name="perm_location_satellites_why">Quali sistemi di navigazione capta il tuo ricevitore in questo momento. Il supporto di ciascun sistema dipende dal chip.</string>
+    <string name="perm_location_satellites_value">%1$d visti, %2$d usati</string>
+    <string name="perm_location_gnss_name">Ricevitore satellitare</string>
+    <string name="perm_location_gnss_why">Il modello e l\'anno dell\'hardware del chip GNSS del tuo %1$s.</string>
+    <string name="perm_location_gnss_model_label">Modello</string>
+    <string name="perm_location_gnss_year_label">Anno</string>
+    <string name="perm_location_providers_name">Provider di localizzazione</string>
+    <string name="perm_location_providers_why">I sistemi di localizzazione integrati in Android su questo %1$s.</string>
+
+    <!-- Bluetooth -->
+
+    <string name="perm_bluetooth_class_audio_value">Audio</string>
+    <string name="perm_bluetooth_class_computer_value">Computer</string>
+    <string name="perm_bluetooth_class_phone_value">Telefono</string>
+    <string name="perm_bluetooth_class_wearable_value">Dispositivo indossabile</string>
+    <string name="perm_bluetooth_class_peripheral_value">Tastiera, mouse o controller</string>
+    <string name="perm_bluetooth_class_health_value">Dispositivo per la salute</string>
+    <string name="perm_bluetooth_class_toy_value">Giocattolo</string>
+    <string name="perm_bluetooth_class_imaging_value">Stampante o fotocamera</string>
+    <string name="perm_bluetooth_class_networking_value">Dispositivo di rete</string>
+    <string name="perm_bluetooth_class_other_value">Altro</string>
+    <string name="perm_bluetooth_none_why">Questo %1$s non ha una radio Bluetooth.</string>
+    <string name="perm_bluetooth_on_name">Bluetooth attivo</string>
+    <string name="perm_bluetooth_on_why">Se la radio Bluetooth è accesa. Deve esserlo per eseguire una scansione.</string>
+    <string name="perm_bluetooth_name_name">Il tuo nome Bluetooth</string>
+    <string name="perm_bluetooth_name_why">Il nome che vedono i dispositivi nelle vicinanze quando cercano il tuo. Spesso include il tuo nome.</string>
+    <string name="perm_bluetooth_paired_name">Dispositivi accoppiati</string>
+    <string name="perm_bluetooth_paired_why">Tutto ciò che hai accoppiato: cuffie, auto, orologi, altoparlanti. L\'elenco è quasi unico, e i nomi spesso includono quelli dei proprietari.</string>
+    <string name="perm_bluetooth_nearby_name">Dispositivi nelle vicinanze</string>
+    <string name="perm_bluetooth_nearby_count_why">I dispositivi Bluetooth che trasmettono intorno a te durante una scansione di sei secondi. Un bar affollato e una casa tranquilla appaiono molto diversi.</string>
+    <string name="perm_bluetooth_nearby_names_name">Nomi dei dispositivi nelle vicinanze</string>
+    <string name="perm_bluetooth_nearby_names_why">I nomi che i dispositivi nelle vicinanze trasmettono a chiunque sia in ascolto.</string>
+    <string name="perm_bluetooth_makers_name">Marche nelle vicinanze</string>
+    <string name="perm_bluetooth_makers_why">Le marche dei dispositivi nelle vicinanze, lette dai dati che trasmettono.</string>
+    <string name="perm_bluetooth_makers_company_label">Azienda 0x%1$s</string>
+    <plurals name="perm_bluetooth_makers_devices_value">
+        <item quantity="one">%1$d dispositivo</item>
+        <item quantity="many">%1$d dispositivi</item>
+        <item quantity="other">%1$d dispositivi</item>
+    </plurals>
+    <string name="perm_bluetooth_off_why">Attiva il Bluetooth e aggiorna per eseguire la scansione.</string>
+    <string name="perm_bluetooth_off_value">Bluetooth disattivato</string>
+    <string name="perm_bluetooth_features_name">Funzionalità Bluetooth</string>
+    <string name="perm_bluetooth_features_why">Quali funzionalità Bluetooth più recenti supporta il chip.</string>
+    <string name="perm_bluetooth_features_long_range_label">Lungo raggio (Coded PHY)</string>
+    <string name="perm_bluetooth_features_extended_adv_label">Advertising esteso</string>
+
+    <!-- Account types (Contacts and Google Account) -->
+
+    <string name="perm_account_samsung_device_label">Samsung (sul dispositivo)</string>
+    <string name="perm_account_samsung_label">Account Samsung</string>
+    <string name="perm_account_microsoft_work_label">Account di lavoro Microsoft</string>
+
+    <!-- Contacts -->
+
+    <string name="perm_contacts_total_name">Contatti</string>
+    <string name="perm_contacts_total_why">Quante persone ci sono nella tua rubrica.</string>
+    <string name="perm_contacts_breakdown_name">Dettaglio</string>
+    <string name="perm_contacts_breakdown_why">Preferiti, numeri e foto. Mostrano con quanta cura gestisci i tuoi contatti.</string>
+    <string name="perm_contacts_breakdown_favorites_label">Preferiti</string>
+    <string name="perm_contacts_breakdown_number_label">Con numero</string>
+    <string name="perm_contacts_breakdown_photo_label">Con foto</string>
+    <string name="perm_contacts_accounts_name">Sincronizzati da</string>
+    <string name="perm_contacts_accounts_why">Quali account e app salvano qui i contatti. Le app di messaggistica come WhatsApp e Signal aggiungono i propri.</string>
+    <string name="perm_contacts_accounts_local_label">Solo questo dispositivo</string>
+    <plurals name="perm_contacts_accounts_entries_value">
+        <item quantity="one">%1$d voce</item>
+        <item quantity="many">%1$d voci</item>
+        <item quantity="other">%1$d voci</item>
+    </plurals>
+    <string name="perm_contacts_labels_name">Etichette personalizzate e relazioni</string>
+    <string name="perm_contacts_labels_why">Le etichette che hai dato a numeri e relazioni, come Mamma o Lavoro.</string>
+    <string name="perm_contacts_groups_name">Gruppi</string>
+    <string name="perm_contacts_groups_why">Gruppi ed etichette dei contatti che hai creato o sincronizzato.</string>
+    <string name="perm_contacts_last_edit_name">Ultima modifica ai contatti</string>
+    <string name="perm_contacts_last_edit_why">Quando un contatto è stato aggiunto o modificato l\'ultima volta. Fa intuire quanto di recente hai conosciuto qualcuno.</string>
+
+    <!-- Google Account -->
+
+    <string name="perm_google_account_google_name">Account Google</string>
+    <string name="perm_google_account_google_why">Gli indirizzi email con cui hai eseguito l\'accesso a Google su questo %1$s. Qualsiasi app a cui permetti di leggere i tuoi contatti può vederli. A differenza di un ID pubblicità, non puoi reimpostare un indirizzo email.</string>
+    <string name="perm_google_account_others_name">Altri account</string>
+    <string name="perm_google_account_others_why">Gli account che altre app hanno aggiunto al tuo %1$s. Le app di messaggistica usano spesso il tuo numero di telefono come nome dell\'account.</string>
+    <string name="perm_google_account_name_name">Il tuo nome</string>
+    <string name="perm_google_account_name_why">Il nome sulla tua scheda di contatto personale. Alcuni telefoni lo compilano durante la configurazione usando il tuo account.</string>
+    <!-- "li" refers to the accounts. -->
+    <string name="perm_google_account_sources_name">Dove li ha trovati %1$s</string>
+    <string name="perm_google_account_sources_why">Come ogni fonte ha esposto i tuoi account. Senza alcuna autorizzazione, l\'elenco degli account non ne mostra nessuno.</string>
+    <string name="perm_google_account_sources_list_label">Elenco degli account</string>
+    <string name="perm_google_account_sources_contacts_label">Contatti</string>
+    <string name="perm_google_account_sources_calendars_label">Calendari</string>
+    <string name="perm_google_account_services_name">App che gestiscono account</string>
+    <string name="perm_google_account_services_why">Le app che possono aggiungere account al tuo %1$s, come le app di messaggistica, di email e di lavoro. Qualsiasi app può leggere questo elenco senza chiedere.</string>
+
+    <!-- Photos & Videos -->
+
+    <string name="perm_photos_access_name">Livello di accesso</string>
+    <string name="perm_photos_access_why">Da Android 14 puoi condividere solo alcune foto. Le app possono comunque sapere quante ne hai scelte.</string>
+    <string name="perm_photos_access_partial_value">Solo le foto selezionate</string>
+    <string name="perm_photos_access_full_value">Tutta la libreria</string>
+    <string name="perm_photos_photos_name">Foto</string>
+    <string name="perm_photos_photos_why">Quante foto conservi.</string>
+    <string name="perm_photos_videos_name">Video</string>
+    <string name="perm_photos_videos_why">Quanti video conservi e la loro durata totale.</string>
+    <string name="perm_photos_videos_count_label">Numero</string>
+    <string name="perm_photos_videos_length_label">Durata totale</string>
+    <string name="perm_photos_range_name">Prima e ultima foto</string>
+    <string name="perm_photos_range_why">Quando inizia e quando finisce la tua libreria. La data più vecchia fa intuire da quanto tempo porti le tue foto da un telefono all\'altro.</string>
+    <string name="perm_photos_range_oldest_label">Meno recente</string>
+    <string name="perm_photos_range_newest_label">Più recente</string>
+    <string name="perm_photos_located_name">Foto con una posizione</string>
+    <string name="perm_photos_located_why">La tua app fotocamera può salvare il punto esatto in ogni foto. %1$s controlla fino a %2$d delle più recenti.</string>
+    <string name="perm_photos_located_checked_label">Controllate</string>
+    <string name="perm_photos_located_found_label">Con una posizione</string>
+    <string name="perm_photos_located_blocked_value">Nascoste da Android. %1$s non può leggere la posizione delle foto.</string>
+    <string name="perm_photos_places_name">Luoghi nelle tue foto</string>
+    <string name="perm_photos_places_why">Qui sono arrotondati a circa un chilometro. Le foto contengono il punto esatto, e il luogo più frequente è spesso casa tua.</string>
+    <plurals name="perm_photos_places_count_value">
+        <item quantity="one">%1$d foto, l\'ultima del %2$s</item>
+        <item quantity="many">%1$d foto, l\'ultima del %2$s</item>
+        <item quantity="other">%1$d foto, l\'ultima del %2$s</item>
+    </plurals>
+    <string name="perm_photos_albums_name">Album</string>
+    <string name="perm_photos_albums_why">Nomi di album e cartelle con il numero di foto. Nomi come Screenshot, WhatsApp Images o quello di un viaggio dicono molto.</string>
+    <string name="perm_photos_albums_none_label">(nessun album)</string>
+    <string name="perm_photos_cameras_name">Fotocamere delle tue foto recenti</string>
+    <string name="perm_photos_cameras_why">Ricavate dai dettagli della fotocamera salvati nelle tue 30 foto più recenti. I telefoni meno recenti nell\'elenco rivelano i dispositivi che hai avuto.</string>
+
+    <!-- Calendar -->
+
+    <string name="perm_calendar_account_local_value">Su questo dispositivo</string>
+    <string name="perm_calendar_calendars_name">Calendari</string>
+    <string name="perm_calendar_calendars_why">Ogni calendario sul tuo %1$s e il tipo di account da cui si sincronizza. I calendari delle festività e quelli sportivi fanno intuire da dove vieni e cosa segui.</string>
+    <string name="perm_calendar_calendars_unnamed_label">(senza nome)</string>
+    <string name="perm_calendar_accounts_name">Account</string>
+    <string name="perm_calendar_accounts_why">Gli account da cui si sincronizzano i tuoi calendari. Di solito sono indirizzi email.</string>
+    <string name="perm_calendar_events_name">Eventi salvati</string>
+    <string name="perm_calendar_events_why">Quanti eventi contengono i tuoi calendari.</string>
+    <string name="perm_calendar_busy_name">Intorno a oggi</string>
+    <string name="perm_calendar_busy_why">Quanto è pieno il tuo calendario. Un\'agenda fitta e una vuota appaiono molto diverse.</string>
+    <string name="perm_calendar_busy_past_label">Ultimi 30 giorni</string>
+    <string name="perm_calendar_busy_next_label">Prossimi 30 giorni</string>
+    <string name="perm_calendar_oldest_name">Evento meno recente</string>
+    <string name="perm_calendar_oldest_why">L\'evento più vecchio che hai ancora. Mostra da quanto tempo usi lo stesso calendario.</string>
+
+    <!-- Phone & SIM -->
+
+    <string name="perm_phone_network_wifi_calling_value">Chiamate Wi-Fi</string>
+    <string name="perm_phone_network_type_code_value">Tipo %1$d</string>
+    <string name="perm_phone_none_name">Rete mobile</string>
+    <string name="perm_phone_none_why">Questo %1$s non ha una radio per la rete mobile.</string>
+    <string name="perm_phone_number_name">Numero di telefono</string>
+    <string name="perm_phone_number_why">Il tuo numero, se l\'operatore lo ha salvato sulla SIM. Collega questo %1$s direttamente a te.</string>
+    <string name="perm_phone_number_not_stored_value">(non salvato sulla SIM)</string>
+    <string name="perm_phone_sims_name">SIM attive</string>
+    <string name="perm_phone_sims_why">Quante SIM sono in uso in questo momento.</string>
+    <string name="perm_phone_sim_name">SIM nello slot %1$d</string>
+    <string name="perm_phone_sim_why">Nome, operatore, paese e tipo di ogni SIM.</string>
+    <string name="perm_phone_sim_display_name_label">Nome</string>
+    <string name="perm_phone_sim_carrier_label">Operatore</string>
+    <string name="perm_phone_sim_country_label">Paese</string>
+    <string name="perm_phone_sim_network_code_label">Codice di rete</string>
+    <string name="perm_phone_sim_number_label">Numero</string>
+    <string name="perm_phone_network_type_name">Tipo di rete</string>
+    <string name="perm_phone_network_type_why">La tecnologia mobile che stai usando in questo momento.</string>
+    <string name="perm_phone_signal_name">Intensità del segnale</string>
+    <string name="perm_phone_signal_why">Il livello del segnale in questo momento. Cambia mentre ti sposti.</string>
+    <string name="perm_phone_signal_level_value">Livello %1$d su 4</string>
+    <string name="perm_phone_signal_level_dbm_value">Livello %1$d su 4, %2$d dBm</string>
+    <string name="perm_phone_data_name">Dati mobili</string>
+    <string name="perm_phone_data_why">Se i dati mobili e il roaming dati sono consentiti.</string>
+    <string name="perm_phone_data_roaming_label">Roaming consentito</string>
+    <string name="perm_phone_voicemail_name">Numero della segreteria</string>
+    <string name="perm_phone_voicemail_why">Il numero che il tuo operatore usa per la segreteria.</string>
+    <string name="perm_phone_imei_why">Il numero di serie hardware della radio. Da Android 10 le app normali non possono leggerlo, nemmeno con questa autorizzazione.</string>
+
+    <!-- Music -->
+
+    <string name="perm_music_tracks_name">Brani</string>
+    <string name="perm_music_tracks_why">Quanti brani conservi sul tuo %1$s. Le librerie musicali locali stanno diventando rare.</string>
+    <string name="perm_music_library_name">Libreria</string>
+    <string name="perm_music_library_why">Tempo di ascolto totale e numero di album.</string>
+    <string name="perm_music_library_length_label">Durata</string>
+    <string name="perm_music_library_albums_label">Album</string>
+    <string name="perm_music_library_artists_label">Artisti</string>
+    <string name="perm_music_artists_name">Artisti principali</string>
+    <string name="perm_music_artists_why">Gli artisti di cui hai più brani.</string>
+    <plurals name="perm_music_songs_value">
+        <item quantity="one">%1$d brano</item>
+        <item quantity="many">%1$d brani</item>
+        <item quantity="other">%1$d brani</item>
+    </plurals>
+    <string name="perm_music_genres_name">Generi principali</string>
+    <string name="perm_music_genres_why">I tuoi generi più frequenti. I gusti musicali sono un classico segnale per il targeting pubblicitario.</string>
+    <string name="perm_music_years_name">Anni di uscita</string>
+    <string name="perm_music_years_why">L\'arco di tempo della tua musica. Fa intuire la tua età e l\'epoca della tua giovinezza.</string>
+    <string name="perm_music_years_oldest_label">Meno recente</string>
+    <string name="perm_music_years_newest_label">Più recente</string>
+    <string name="perm_music_years_top_decade_label">Decennio principale</string>
+    <!-- A decade, such as "Anni 1990". -->
+    <string name="perm_music_years_decade_value">Anni %1$d</string>
+
+    <string name="perm_screen_today_label">Oggi</string>
+    <string name="perm_screen_today_name">Tempo di utilizzo oggi</string>
+    <string name="perm_screen_today_why">Il tempo passato nelle app dalla mezzanotte, calcolato dal registro di utilizzo di Android.</string>
+    <string name="perm_screen_daily_name">Ultima settimana</string>
+    <string name="perm_screen_daily_why">Il tempo di utilizzo di ogni giorno ancora presente nel registro di Android, di solito circa una settimana.</string>
+    <string name="perm_screen_top_apps_name">App più usate</string>
+    <string name="perm_screen_top_apps_why">Come hai usato il tuo tempo questa settimana. Un utilizzo come questo dice di più sui tuoi interessi e sulle tue abitudini dell\'elenco delle app installate.</string>
+    <string name="perm_screen_unlocks_name">Sblocchi</string>
+    <string name="perm_screen_unlocks_why">Quante volte sblocchi il tuo %1$s. Ogni sblocco viene registrato con l\'ora esatta.</string>
+    <string name="perm_screen_unlocks_average_label">Media giornaliera</string>
+    <string name="perm_screen_sleep_name">Quando dormi</string>
+    <string name="perm_screen_sleep_why">La pausa più lunga dallo schermo di ogni notte. È una buona stima di quando vai a letto e ti svegli.</string>
+    <string name="perm_screen_sleep_value">Dalle %1$s alle %2$s (%3$s)</string>
+    <string name="perm_screen_first_app_name">Prima app al risveglio</string>
+    <string name="perm_screen_first_app_why">La prima app che hai aperto dopo la pausa di ogni notte.</string>
+    <string name="perm_screen_first_app_value">%1$s alle %2$s</string>
+    <string name="perm_screen_history_name">Fin dove arriva</string>
+    <string name="perm_screen_history_why">Android conserva un registro meno dettagliato dell\'uso delle app per un massimo di due anni, e un\'app con accesso ai dati di utilizzo può leggerlo tutto.</string>
+    <string name="perm_screen_history_since_label">Inizio</string>
+    <string name="perm_screen_history_apps_label">App usate</string>
+</resources>

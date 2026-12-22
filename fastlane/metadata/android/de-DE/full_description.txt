@@ -1,0 +1,15 @@
+Jede App, die du installierst, kann ohne Nachfrage erstaunlich viel über dein Smartphone erfahren: Modell und Einstellungen, deine Sprache und Zeitzone, deinen Akkustand, dein Netzwerk, die Geräte in deinem WLAN und vieles mehr. Glimpse liest diese Werte über dieselben öffentlichen Android-Schnittstellen, die jede App nutzen kann, zeigt dir, was sie verraten, und erklärt, wie sie sich zu einem Fingerabdruck zusammenfügen, an dem dein Smartphone wiedererkannt werden kann.
+
+Glimpse ordnet alles in drei Gruppen ein:
+
+* Passiv: was jede App ohne Nachfrage sehen kann, etwa Gerätedetails, die Werbe-ID, Akku, Speicher, Display, Schriftarten, Sensoren, Netzwerk und Mobilfunkanbieter, installierte Zertifikate, Arbeitsprofile und Live-Ereignisse wie Anrufe, Kamera- und Mikrofonnutzung und Entsperrungen.
+* Erlaubnis erforderlich: was eine App erfährt, sobald du ihr eine Berechtigung erteilst, etwa Standort, Bluetooth-Geräte, Kontakte, Fotos, Kalender, dein Google-Konto und deine Bildschirmzeit.
+* Fortgeschritten: Techniken, die über einfache API-Aufrufe hinausgehen, etwa erkennen, welche Apps du installiert hast und was sie dürfen, WebView-Fingerprinting, eine Neuinstallation wiedererkennen und Geräte in deinem lokalen Netzwerk finden.
+
+Die Fingerprinting-Highlights fassen die Werte in verständlichen Worten zusammen, und bei jedem Wert erfährst du, warum er wichtig ist. Jede Kategorie endet mit einem Tipp, was du tun kannst.
+
+Glimpse schickt deine Daten nirgendwohin. Es hat keine Werbung, keine Tracker und keine Analysetools und nutzt das Netzwerk nur, um mit Geräten in deinem eigenen WLAN zu sprechen. Ist die Android-Sicherung eingeschaltet, enthält sie die Zeitpunkte, zu denen Glimpse installiert wurde. Damit zeigt die App, wie sich eine Neuinstallation wiedererkennen lässt.
+
+Verfügbar auf Deutsch, Englisch, Spanisch, Französisch und Italienisch.
+
+Glimpse ist eine Android-Portierung von Loupe, einer iOS-App von Mysk. Der Code wurde von Claude geschrieben, einem KI-Modell von Anthropic.

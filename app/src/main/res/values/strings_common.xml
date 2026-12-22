@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shared words used across many screens and categories. Reuse these instead of adding duplicates. -->
+<resources>
+    <!-- How the app refers to the device in sentences ("your phone"). Pick a word that keeps the grammar of every sentence that uses it correct. -->
+    <string name="noun_phone">phone</string>
+    <string name="noun_tablet">tablet</string>
+
+    <string name="common_yes">Yes</string>
+    <string name="common_no">No</string>
+    <string name="common_on">On</string>
+    <string name="common_off">Off</string>
+    <string name="common_none">(none)</string>
+    <string name="common_empty">(empty)</string>
+    <string name="common_unknown">Unknown</string>
+    <string name="common_not_present">Not present</string>
+    <string name="common_blocked">Blocked by Android</string>
+    <string name="common_not_supported">Not supported on this device</string>
+    <!-- %1$s is a technical error name, such as IllegalStateException. -->
+    <string name="common_unavailable">Unavailable (%1$s)</string>
+    <string name="common_just_now">just now</string>
+</resources>

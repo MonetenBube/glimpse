@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals in the Installed Apps Probe, WebView Fingerprint and Reinstall Tracking categories (providers/AdvancedProviders.kt). -->
+<resources>
+
+    <!-- Installed Apps Probe -->
+
+    <!-- Signal name: well-known apps found on the device -->
+    <string name="adv_apps_detected_name">Detected apps</string>
+    <string name="adv_apps_detected_why">Found by asking Android whether each app is installed. Since Android 11 an app has to name every app it wants to check, but it can name as many as it likes.</string>
+    <!-- Signal name: the install date of each detected app -->
+    <string name="adv_apps_dates_name">When you installed them</string>
+    <string name="adv_apps_dates_why">Each detected app also reveals when you installed it, which hints at when you started dating, traveling, or changing jobs.</string>
+    <!-- Signal name: well-known apps that are not installed -->
+    <string name="adv_apps_missing_name">Missing apps</string>
+    <string name="adv_apps_missing_why">Apps from the same list that aren\'t installed. Absences narrow the pool too.</string>
+    <!-- Signal name: how many apps have an icon on the home screen or in the app drawer -->
+    <string name="adv_apps_all_count_name">Apps with a home screen icon</string>
+    <string name="adv_apps_all_count_why">An app that asks to see every app with a launcher icon gets the full list with no prompt. This one asks, so it can show you.</string>
+    <!-- Signal name: how many apps the user installed (not preinstalled) -->
+    <string name="adv_apps_user_count_name">Apps you installed yourself</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="adv_apps_user_count_why">The ones that didn\'t come with your %1$s. The exact mix is close to unique.</string>
+    <!-- Signal name: the list of apps the user installed -->
+    <string name="adv_apps_user_apps_name">Your installed apps</string>
+    <string name="adv_apps_user_apps_why">Every app you installed that has a home screen icon.</string>
+
+    <!-- WebView Fingerprint. Signal names that are JavaScript names (navigator.userAgent, screen) stay in code. -->
+
+    <string name="adv_webview_failed_why">The hidden web page didn\'t respond in time.</string>
+    <!-- Value: the hidden web page sent no answer -->
+    <string name="adv_webview_failed_value">No response</string>
+    <string name="adv_webview_user_agent_why">The browser\'s ID string. It names your Android version, model, and WebView version.</string>
+    <string name="adv_webview_brands_why">Browser brands and versions, the newer replacement for the user agent.</string>
+    <string name="adv_webview_platform_why">The platform string the browser reports.</string>
+    <string name="adv_webview_languages_why">Preferred languages as web pages see them.</string>
+    <!-- Signal name: processor and memory as reported to web pages -->
+    <string name="adv_webview_hardware_name">CPU and memory</string>
+    <string name="adv_webview_hardware_why">Core count and rough memory size, as reported to web pages.</string>
+    <!-- Entry label: number of processor cores -->
+    <string name="adv_webview_hardware_cores_label">Cores</string>
+    <!-- Entry label: memory size in gigabytes -->
+    <string name="adv_webview_hardware_memory_label">Memory (GB)</string>
+    <!-- Entry label: how many fingers the touch screen can track at once -->
+    <string name="adv_webview_hardware_touch_label">Touch points</string>
+    <!-- Signal name: the time zone as JavaScript reports it -->
+    <string name="adv_webview_tz_name">Time zone</string>
+    <string name="adv_webview_tz_why">What JavaScript reports for your time zone.</string>
+    <!-- Entry label: time zone name, such as Europe/Berlin -->
+    <string name="adv_webview_tz_zone_label">Zone</string>
+    <!-- Entry label: offset from UTC in minutes -->
+    <string name="adv_webview_tz_offset_label">Offset (min)</string>
+    <string name="adv_webview_screen_why">Screen size, pixel ratio, and color depth as JavaScript sees them.</string>
+    <!-- Signal name: a fingerprint made from drawing on a hidden HTML canvas -->
+    <string name="adv_webview_canvas_name">Canvas fingerprint</string>
+    <string name="adv_webview_canvas_why">A hash of a drawing made in a hidden canvas. Tiny rendering differences between GPUs, drivers, and fonts change the result.</string>
+    <!-- Signal name: a fingerprint made from processing a sound in a hidden audio graph -->
+    <string name="adv_webview_audio_name">Audio fingerprint</string>
+    <string name="adv_webview_audio_why">A sum of samples from a tone processed in a hidden audio graph. Math and audio libraries differ slightly from device to device.</string>
+    <!-- Signal name: the graphics chip name WebGL reports -->
+    <string name="adv_webview_webgl_name">WebGL renderer</string>
+    <string name="adv_webview_webgl_why">The GPU name WebGL reports to web pages.</string>
+    <!-- Signal name: number of WebGL extensions -->
+    <string name="adv_webview_webgl_ext_name">WebGL extensions</string>
+    <string name="adv_webview_webgl_ext_why">How many WebGL extensions are available.</string>
+    <!-- Signal name: fonts found by the hidden web page -->
+    <string name="adv_webview_fonts_name">Fonts detected</string>
+    <string name="adv_webview_fonts_why">Found by measuring text in each font. Manufacturer fonts reveal the brand even when the user agent doesn\'t.</string>
+    <!-- Value: the web page could not report this value (not available) -->
+    <string name="adv_webview_na_value">n/a</string>
+    <!-- Value: WebGL is not available in the web page -->
+    <string name="adv_webview_unavailable_value">unavailable</string>
+    <!-- Value: the audio test did not finish in time -->
+    <string name="adv_webview_timed_out_value">timed out</string>
+    <!-- %1$s is a technical JavaScript error message, usually in English -->
+    <string name="adv_webview_error_value">error: %1$s</string>
+
+    <!-- Reinstall Tracking -->
+
+    <!-- Signal name: the Android ID, an identifier Android gives each app on a device -->
+    <string name="adv_reinstall_android_id_name">Android ID</string>
+    <string name="adv_reinstall_android_id_why">Tied to the developer\'s signing key, so it survives uninstalling and reinstalling. Only a factory reset changes it.</string>
+    <!-- Signal name: Google's own ID for this device (the Google Services Framework ID) -->
+    <string name="adv_reinstall_google_id_name">Google device ID</string>
+    <string name="adv_reinstall_google_id_why">Google gives your device this number when it first connects to Google. Every app that asks gets the same one, and deleting your advertising ID doesn\'t change it.</string>
+    <!-- Value: the ID could not be read -->
+    <string name="adv_reinstall_google_id_none_value">Not available. This device has no Google services, or they didn\'t answer.</string>
+    <!-- Signal name: the device ID from Widevine, the copy protection (DRM) used for streaming video -->
+    <string name="adv_reinstall_widevine_name">Widevine DRM ID</string>
+    <string name="adv_reinstall_widevine_why">The copy protection behind streaming video gives each app a device ID. It survives reinstalls, and on many phones even a factory reset.</string>
+    <!-- Entry label: the Widevine device ID -->
+    <string name="adv_reinstall_widevine_device_id_label">Device ID</string>
+    <!-- Entry label: Widevine security level, such as L1 or L3 -->
+    <string name="adv_reinstall_widevine_security_level_label">Security level</string>
+    <!-- Entry label: Widevine system ID -->
+    <string name="adv_reinstall_widevine_system_id_label">System ID</string>
+    <!-- Entry label: the company that makes the DRM module -->
+    <string name="adv_reinstall_widevine_vendor_label">Vendor</string>
+    <!-- Entry label: version of the DRM module -->
+    <string name="adv_reinstall_widevine_version_label">Version</string>
+    <!-- Entry label: highest HDCP (copy protection for video outputs) level supported -->
+    <string name="adv_reinstall_widevine_max_hdcp_label">Max HDCP</string>
+    <!-- Signal name: how many installs of this app were recorded -->
+    <string name="adv_reinstall_count_name">Installs recorded</string>
+    <string name="adv_reinstall_count_why">This app keeps a small install log and lets Android back it up. When you reinstall and Android restores your backup, the log comes back with it.</string>
+    <!-- Signal name: dates of each recorded install -->
+    <string name="adv_reinstall_history_name">Install history</string>
+    <string name="adv_reinstall_history_why">Timestamps of each recorded install.</string>
+    <!-- Signal name: when the device was set up or last factory reset -->
+    <string name="adv_reinstall_setup_name">Set up or last reset</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="adv_reinstall_setup_why">When this %1$s was set up. Combined with the IDs above, a tracker can tell a reinstall from a new device.</string>
+
+    <!-- ========== App permissions: which other apps hold each permission. Each value is a list of app names. ==========
+    Signal name: apps that hold three or more of the permissions below -->
+    <string name="adv_perms_most_name">Apps with the most access</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="adv_perms_most_why">Apps that hold three or more of the permissions below, preinstalled ones included. Your %1$s tells any app what the others were allowed to do.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_location_name">Can see your location</string>
+    <string name="adv_perms_location_why">Includes apps you allow only while you use them, and apps that get just an approximate area.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_background_name">Can see your location all the time</string>
+    <string name="adv_perms_background_why">These can check where you are even when you\'re not using them. Few apps need that.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_camera_name">Can use your camera</string>
+    <string name="adv_perms_camera_why">Since Android 12, a green dot appears in the corner of the screen while an app uses the camera.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_microphone_name">Can use your microphone</string>
+    <string name="adv_perms_microphone_why">The same green dot shows when an app is listening.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_photos_name">Can see all your photos or videos</string>
+    <string name="adv_perms_photos_why">The whole library, not just the ones you pick for an app.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_contacts_name">Can read your contacts</string>
+    <string name="adv_perms_contacts_why">That includes names and numbers of people who never agreed to it.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_calendar_name">Can read your calendar</string>
+    <string name="adv_perms_calendar_why">Appointments show where you\'ll be, when, and with whom.</string>
+    <!-- Signal name, followed by a list of apps. Texts means SMS messages. -->
+    <string name="adv_perms_sms_name">Can read your texts</string>
+    <string name="adv_perms_sms_why">Texts often carry the codes you sign in with. Usually only your messaging app needs this.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_calls_name">Can read your call log</string>
+    <string name="adv_perms_calls_why">Who you talk to, when, and for how long.</string>
+    <!-- Short permission names, listed next to an app in adv_perms_most_name, such as: Camera, Microphone, Texts -->
+    <string name="adv_perms_camera_label">Camera</string>
+    <string name="adv_perms_microphone_label">Microphone</string>
+    <string name="adv_perms_sms_label">Texts</string>
+    <string name="adv_perms_calls_label">Call log</string>
+</resources>

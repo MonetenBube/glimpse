@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device signals: identity, system info, system settings, battery, and storage. -->
+<resources>
+
+    <!-- ===== Device identity ===== -->
+
+    <string name="dev_identity_manufacturer_name">Produttore</string>
+    <string name="dev_identity_manufacturer_why">Chi ha prodotto il tuo %1$s. Restringe il campo prima ancora di leggere qualsiasi altra cosa.</string>
+
+    <string name="dev_identity_model_name">Modello</string>
+    <string name="dev_identity_model_why">Il codice del modello. Insieme al produttore di solito identifica il prodotto esatto.</string>
+
+    <string name="dev_identity_codenames_name">Nomi in codice</string>
+    <string name="dev_identity_codenames_why">Nomi interni del dispositivo, della variante di prodotto e della scheda. Le varianti spesso cambiano in base alla regione o all\'operatore.</string>
+    <string name="dev_identity_codenames_brand_label">Marca</string>
+    <string name="dev_identity_codenames_device_label">Dispositivo</string>
+    <string name="dev_identity_codenames_product_label">Prodotto</string>
+    <string name="dev_identity_codenames_hardware_label">Hardware</string>
+    <string name="dev_identity_codenames_board_label">Scheda</string>
+
+    <string name="dev_identity_soc_name">Chip</string>
+    <string name="dev_identity_soc_why">Produttore e modello del system-on-chip.</string>
+    <string name="dev_identity_soc_maker_label">Produttore</string>
+    <string name="dev_identity_soc_model_label">Modello</string>
+
+    <string name="dev_identity_device_name_name">Nome del dispositivo</string>
+    <string name="dev_identity_device_name_why">Il nome che gli altri dispositivi vedono tramite Bluetooth e Wi-Fi Direct. Spesso le persone ci mettono il proprio nome.</string>
+
+    <string name="dev_identity_android_id_name">Android ID</string>
+    <string name="dev_identity_android_id_why">Un ID a 64 bit che Android assegna a ogni sviluppatore di app su ogni %1$s. Qualsiasi app può leggerlo senza chiedere, e cambia solo dopo un ripristino dei dati di fabbrica.</string>
+
+    <string name="dev_identity_setup_name">Configurazione o ultimo ripristino</string>
+    <string name="dev_identity_setup_why">Dedotto dal momento in cui Android ha installato per la prima volta le sue app di base, cosa che avviene al primo avvio dopo la configurazione o un ripristino dei dati di fabbrica.</string>
+
+    <string name="dev_identity_fingerprint_name">Impronta della build</string>
+    <string name="dev_identity_fingerprint_why">La build esatta del firmware. La condividono solo i dispositivi dello stesso modello, della stessa regione e con lo stesso livello di aggiornamento.</string>
+
+    <string name="dev_identity_abis_name">Set di istruzioni della CPU supportati</string>
+    <string name="dev_identity_abis_why">I set di istruzioni che il processore può eseguire, in ordine di preferenza.</string>
+
+    <string name="dev_identity_bootloader_name">Versione del bootloader</string>
+    <string name="dev_identity_bootloader_why">Il firmware che avvia Android. Cambia con gli aggiornamenti di sistema.</string>
+
+    <string name="dev_identity_radio_name">Firmware del modem</string>
+    <string name="dev_identity_radio_why">La versione del firmware del modem cellulare. Cambia con gli aggiornamenti dell\'operatore.</string>
+
+    <string name="dev_identity_build_time_name">Data della build del firmware</string>
+    <string name="dev_identity_build_time_why">Quando questa versione di Android è stata compilata per il tuo %1$s.</string>
+
+    <!-- ===== System info ===== -->
+
+    <string name="dev_sysinfo_version_name">Versione di Android</string>
+    <string name="dev_sysinfo_version_why">La tua release di Android e il livello API. Le versioni meno recenti restringono il campo molto in fretta.</string>
+
+    <string name="dev_sysinfo_patch_name">Livello patch di sicurezza</string>
+    <string name="dev_sysinfo_patch_why">Il mese del tuo ultimo aggiornamento di sicurezza. Mostra quanto di recente hai aggiornato.</string>
+
+    <string name="dev_sysinfo_build_name">Dettagli della build</string>
+    <string name="dev_sysinfo_build_why">Identificatori dell\'immagine firmware esatta del tuo %1$s.</string>
+    <string name="dev_sysinfo_build_id_label">ID build</string>
+    <string name="dev_sysinfo_build_incremental_label">Incrementale</string>
+    <string name="dev_sysinfo_build_type_label">Tipo</string>
+    <string name="dev_sysinfo_build_tags_label">Tag</string>
+
+    <string name="dev_sysinfo_kernel_name">Versione del kernel</string>
+    <string name="dev_sysinfo_kernel_why">La release del kernel Linux. È specifica di un produttore di chip e di una build del firmware.</string>
+
+    <string name="dev_sysinfo_uptime_name">Tempo di attività</string>
+    <string name="dev_sysinfo_uptime_why">Il tempo trascorso dall\'ultimo riavvio del tuo %1$s. Due app che vedono lo stesso orario di avvio sono probabilmente sullo stesso dispositivo.</string>
+
+    <string name="dev_sysinfo_boot_time_name">Orario di avvio</string>
+    <string name="dev_sysinfo_boot_time_why">Il secondo esatto in cui il tuo %1$s si è avviato l\'ultima volta. Resta uguale fino al riavvio successivo, quindi funziona come un ID temporaneo.</string>
+
+    <string name="dev_sysinfo_cores_name">Core della CPU</string>
+    <string name="dev_sysinfo_cores_why">Core logici del processore.</string>
+
+    <string name="dev_sysinfo_freq_name">Velocità dei core</string>
+    <string name="dev_sysinfo_freq_why">La velocità massima di ogni core. La combinazione di core veloci ed efficienti è specifica del chip.</string>
+    <string name="dev_sysinfo_freq_core_label">Core %1$d</string>
+
+    <string name="dev_sysinfo_memory_name">Memoria</string>
+    <string name="dev_sysinfo_memory_why">RAM totale e disponibile. La RAM totale è vicina alla dimensione dichiarata. Quella disponibile varia in base a ciò che è in esecuzione.</string>
+    <string name="dev_sysinfo_memory_total_label">Totale</string>
+    <string name="dev_sysinfo_memory_available_label">Disponibile</string>
+
+    <string name="dev_sysinfo_low_ram_name">Dispositivo con poca RAM</string>
+    <string name="dev_sysinfo_low_ram_why">Android segnala i dispositivi economici, così le app possono ridurre le proprie esigenze.</string>
+
+    <string name="dev_sysinfo_perf_class_name">Classe di prestazioni multimediali</string>
+    <string name="dev_sysinfo_perf_class_why">Un livello che Google assegna ai telefoni più potenti. Zero significa che il dispositivo non è certificato per nessun livello.</string>
+
+    <string name="dev_sysinfo_root_name">Tracce di root</string>
+    <string name="dev_sysinfo_root_why">Le app controllano spesso la presenza di strumenti di root, perché cambiano ciò di cui un\'app si può fidare. I telefoni con root sono poco comuni, quindi si notano.</string>
+    <string name="dev_sysinfo_root_none_value">Nessuna trovata</string>
+
+    <string name="dev_sysinfo_runtime_name">Runtime</string>
+    <string name="dev_sysinfo_runtime_why">Nome e versione del runtime delle app.</string>
+
+    <string name="dev_sysinfo_features_name">Funzionalità hardware e software</string>
+    <string name="dev_sysinfo_features_why">Ogni flag di funzionalità che il tuo %1$s dichiara alle app. L\'elenco completo è specifico di un modello e di un firmware.</string>
+
+    <!-- ===== System settings ===== -->
+
+    <string name="dev_settings_boot_count_name">Numero di avvii</string>
+    <string name="dev_settings_boot_count_why">Quante volte questo %1$s si è avviato da quando è stato configurato. Pochi altri telefoni hanno esattamente lo stesso numero.</string>
+
+    <string name="dev_settings_developer_name">Opzioni sviluppatore</string>
+    <string name="dev_settings_developer_why">Le attiva una piccola parte delle persone, per lo più sviluppatori e appassionati.</string>
+
+    <string name="dev_settings_adb_name">Debug USB</string>
+    <string name="dev_settings_adb_why">Permette a un computer di controllare il %1$s tramite USB. È raro al di fuori degli sviluppatori.</string>
+
+    <string name="dev_settings_lock_name">Blocco schermo impostato</string>
+    <string name="dev_settings_lock_why">Se un PIN, una sequenza o una password protegge questo %1$s.</string>
+    <string name="dev_settings_advanced_protection_name">Protezione avanzata</string>
+    <string name="dev_settings_advanced_protection_why">La modalità di sicurezza più rigida di Android, pensata per chi è più esposto agli attacchi, come i giornalisti. Qualsiasi app può controllare se è attiva.</string>
+
+    <string name="dev_settings_timeout_name">Spegnimento schermo</string>
+    <string name="dev_settings_timeout_why">Per quanto tempo lo schermo resta acceso. La maggior parte delle persone non lo cambia mai, quindi un valore personalizzato si nota.</string>
+
+    <string name="dev_settings_brightness_name">Luminosità</string>
+    <string name="dev_settings_brightness_why">Il livello di luminosità e se si regola da solo.</string>
+    <string name="dev_settings_brightness_level_label">Livello</string>
+    <string name="dev_settings_brightness_adaptive_label">Adattiva</string>
+
+    <string name="dev_settings_rotation_name">Rotazione automatica</string>
+    <string name="dev_settings_rotation_why">Se lo schermo ruota insieme al %1$s.</string>
+
+    <string name="dev_settings_feedback_name">Suoni e vibrazione</string>
+    <string name="dev_settings_feedback_why">Piccole preferenze che la maggior parte delle persone non tocca.</string>
+    <string name="dev_settings_feedback_haptic_label">Vibrazione al tocco</string>
+    <string name="dev_settings_feedback_touch_sounds_label">Suoni alla pressione</string>
+    <string name="dev_settings_feedback_dtmf_label">Toni del tastierino</string>
+
+    <string name="dev_settings_sounds_name">Suoneria e suoni di avviso</string>
+    <string name="dev_settings_sounds_why">I nomi della suoneria, del suono di notifica e della sveglia. Una suoneria personalizzata è una scelta molto personale.</string>
+    <string name="dev_settings_sounds_silent_value">Silenzioso</string>
+    <string name="dev_settings_sounds_ringtone_label">Suoneria</string>
+    <string name="dev_settings_sounds_notifications_label">Notifiche</string>
+    <string name="dev_settings_sounds_alarm_label">Sveglia</string>
+
+    <string name="dev_settings_time_name">Ora automatica</string>
+    <string name="dev_settings_time_why">Se l\'orologio e il fuso orario si impostano da soli. Disattivarli è insolito.</string>
+    <string name="dev_settings_time_time_label">Ora</string>
+    <string name="dev_settings_time_zone_label">Fuso orario</string>
+
+    <string name="dev_settings_radios_name">Radio</string>
+    <string name="dev_settings_radios_why">Quali radio sono attive in questo momento.</string>
+    <string name="dev_settings_radios_airplane_label">Modalità aereo</string>
+    <string name="dev_settings_radios_location_label">Posizione</string>
+    <string name="dev_settings_radios_roaming_label">Roaming dati</string>
+
+    <string name="dev_settings_dnd_name">Non disturbare</string>
+    <string name="dev_settings_dnd_why">Se la modalità Non disturbare è attiva in questo momento e quanto è restrittiva.</string>
+    <string name="dev_settings_dnd_priority_value">Solo priorità</string>
+    <string name="dev_settings_dnd_alarms_value">Solo sveglie</string>
+    <string name="dev_settings_dnd_silence_value">Silenzio totale</string>
+
+    <string name="dev_settings_dark_name">Tema scuro</string>
+    <string name="dev_settings_dark_why">Se il tuo %1$s usa il tema scuro.</string>
+
+    <string name="dev_settings_wallpaper_id_name">ID sfondo</string>
+    <string name="dev_settings_wallpaper_id_why">Un contatore che aumenta ogni volta che cambia lo sfondo. Fa intuire quanto spesso lo cambi.</string>
+
+    <string name="dev_settings_live_wallpaper_name">Sfondo animato</string>
+    <string name="dev_settings_live_wallpaper_why">L\'app di sfondo animato che usi, se ce n\'è una.</string>
+    <string name="dev_settings_live_wallpaper_none_value">Nessuno</string>
+
+    <!-- ===== Battery and power ===== -->
+
+    <string name="dev_battery_level_name">Livello di carica</string>
+    <string name="dev_battery_level_why">La tua carica esatta cambia lentamente, quindi due app che leggono lo stesso valore a breve distanza sono probabilmente sullo stesso %1$s.</string>
+
+    <string name="dev_battery_status_name">Ricarica</string>
+    <string name="dev_battery_status_why">Se stai caricando la batteria, e in che modo.</string>
+    <string name="dev_battery_status_charging_value">In carica</string>
+    <string name="dev_battery_status_discharging_value">A batteria</string>
+    <string name="dev_battery_status_full_value">Carica completa</string>
+    <string name="dev_battery_not_charging_value">Non in carica</string>
+    <string name="dev_battery_status_with_plug_value">%1$s (%2$s)</string>
+    <string name="dev_battery_plug_ac_value">caricabatterie da parete</string>
+    <string name="dev_battery_plug_wireless_value">wireless</string>
+    <string name="dev_battery_plug_dock_value">dock</string>
+
+    <string name="dev_battery_health_name">Salute della batteria</string>
+    <string name="dev_battery_health_why">Le condizioni della batteria, come le riporta il suo controller.</string>
+    <string name="dev_battery_health_good_value">Buona</string>
+    <string name="dev_battery_health_overheat_value">Surriscaldata</string>
+    <string name="dev_battery_health_dead_value">Non funzionante</string>
+    <string name="dev_battery_health_over_voltage_value">Sovratensione</string>
+    <string name="dev_battery_health_cold_value">Troppo fredda</string>
+    <string name="dev_battery_health_failure_value">Guasto</string>
+
+    <string name="dev_battery_cycles_name">Cicli di ricarica</string>
+    <string name="dev_battery_cycles_why">Quanti cicli di ricarica completi ha fatto la batteria. Riflette l\'età del tuo %1$s e il modo in cui lo usi.</string>
+
+    <string name="dev_battery_capacity_name">Capacità piena stimata</string>
+    <string name="dev_battery_capacity_why">Calcolata dal contatore di carica e dal livello di carica. Le batterie perdono capacità con il tempo, quindi questo valore cambia tra telefoni dello stesso modello.</string>
+
+    <string name="dev_battery_electrical_name">Temperatura e tensione</string>
+    <string name="dev_battery_electrical_why">Letture in tempo reale dalla batteria. Variano con l\'uso e la ricarica.</string>
+    <string name="dev_battery_electrical_temperature_label">Temperatura</string>
+    <string name="dev_battery_electrical_voltage_label">Tensione</string>
+    <string name="dev_battery_electrical_current_label">Corrente</string>
+
+    <string name="dev_battery_technology_name">Chimica della batteria</string>
+    <string name="dev_battery_technology_why">Il tipo di batteria indicato dal produttore.</string>
+
+    <string name="dev_battery_charge_time_name">Tempo alla carica completa</string>
+    <string name="dev_battery_charge_time_why">La stima di Android durante la ricarica.</string>
+
+    <string name="dev_battery_power_name">Modalità di alimentazione</string>
+    <string name="dev_battery_power_why">Risparmio energetico e stati di inattività. Alcune persone tengono il Risparmio energetico sempre attivo.</string>
+    <string name="dev_battery_power_saver_label">Risparmio energetico</string>
+    <string name="dev_battery_power_doze_label">Sospensione profonda (Doze)</string>
+    <string name="dev_battery_power_screen_on_label">Schermo acceso</string>
+    <string name="dev_battery_power_unrestricted_label">Questa app senza restrizioni</string>
+
+    <string name="dev_battery_thermal_name">Stato termico</string>
+    <string name="dev_battery_thermal_why">Quanto si sta scaldando il %1$s, secondo Android.</string>
+    <string name="dev_battery_thermal_normal_value">Normale</string>
+    <string name="dev_battery_thermal_light_value">Lieve</string>
+    <string name="dev_battery_thermal_moderate_value">Moderato</string>
+    <string name="dev_battery_thermal_severe_value">Grave</string>
+    <string name="dev_battery_thermal_critical_value">Critico</string>
+    <string name="dev_battery_thermal_emergency_value">Emergenza</string>
+    <string name="dev_battery_thermal_shutdown_value">Spegnimento in corso</string>
+
+    <!-- ===== Storage ===== -->
+
+    <string name="dev_storage_tier_name">Capacità dichiarata</string>
+    <string name="dev_storage_tier_why">La capacità di archiviazione con cui è stato venduto il tuo %1$s.</string>
+
+    <string name="dev_storage_exact_name">Capacità esatta</string>
+    <string name="dev_storage_exact_why">La capacità al byte. Esemplari dello stesso modello possono differire leggermente.</string>
+    <string name="dev_storage_exact_value">%1$d byte</string>
+
+    <string name="dev_storage_free_name">Spazio libero</string>
+    <string name="dev_storage_free_why">Lo spazio libero al byte. Cambia ogni volta che viene scritto un file, ma in un minuto si sposta appena, quindi può collegare visite ravvicinate.</string>
+    <string name="dev_storage_free_value">%1$s (%2$d byte)</string>
+
+    <string name="dev_storage_volumes_name">Volumi di archiviazione</string>
+    <string name="dev_storage_volumes_why">Ogni volume di archiviazione, comprese schede di memoria e unità USB. L\'ID di una scheda di memoria la segue ovunque.</string>
+    <string name="dev_storage_volumes_primary_value">principale</string>
+    <string name="dev_storage_volumes_removable_value">rimovibile</string>
+    <string name="dev_storage_volumes_emulated_value">emulato</string>
+    <string name="dev_storage_volumes_id_value">ID %1$s</string>
+
+    <string name="dev_storage_external_name">Archiviazione condivisa</string>
+    <string name="dev_storage_external_why">Se l\'archiviazione condivisa è montata e leggibile.</string>
+
+    <string name="dev_settings_wallpaper_colors_name">Colori dello sfondo</string>
+    <string name="dev_settings_wallpaper_colors_why">I colori principali che Android ha ricavato dal tuo sfondo. Qualsiasi app può leggerli senza vedere l\'immagine, e insieme raramente coincidono con quelli di qualcun altro.</string>
+    <string name="dev_settings_wallpaper_colors_main_label">Principale</string>
+    <string name="dev_settings_wallpaper_colors_second_label">Secondo</string>
+    <string name="dev_settings_wallpaper_colors_third_label">Terzo</string>
+    <string name="dev_settings_wallpaper_colors_lock_label">Schermata di blocco</string>
+    <string name="dev_settings_wallpaper_colors_dark_label">Sfondo scuro</string>
+    <string name="dev_settings_theme_colors_name">Colori del tema</string>
+    <string name="dev_settings_theme_colors_why">Android crea il tuo tema di colori dallo sfondo o da un colore che hai scelto. Qualsiasi app può leggere il risultato.</string>
+    <string name="dev_settings_theme_colors_accent_label">Accento</string>
+    <string name="dev_settings_theme_colors_accent2_label">Secondo accento</string>
+    <string name="dev_settings_theme_colors_accent3_label">Terzo accento</string>
+    <string name="dev_settings_theme_colors_neutral_label">Neutro</string>
+</resources>

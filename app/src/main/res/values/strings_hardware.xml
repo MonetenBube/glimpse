@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hardware categories: sensors, activity, cameras, and graphics. Each signal has a name (_name), the reason it matters (_why), entry labels (_label), and readable values (_value). -->
+<resources>
+
+    <!-- ===== Sensors ===== -->
+
+    <!-- Signal name: live accelerometer reading, with its unit -->
+    <string name="hw_sensors_accel_name">Accelerometer (m/s²)</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="hw_sensors_accel_why">At rest it shows how your %1$s is tilted. Tiny factory offsets differ from unit to unit.</string>
+    <!-- Signal name: live gyroscope reading, with its unit -->
+    <string name="hw_sensors_gyro_name">Gyroscope (rad/s)</string>
+    <string name="hw_sensors_gyro_why">Rotation speed. At rest, the leftover drift is a calibration error that research has used to single out individual phones.</string>
+    <!-- Signal name: live magnetometer (compass sensor) reading, with its unit -->
+    <string name="hw_sensors_mag_name">Magnetometer (µT)</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="hw_sensors_mag_why">The magnetic field around your %1$s. It reacts to nearby metal, magnets, and cases.</string>
+    <!-- Signal name: barometer reading -->
+    <string name="hw_sensors_pressure_name">Air pressure</string>
+    <string name="hw_sensors_pressure_why">Air pressure tracks altitude closely enough to tell floors of a building apart. Android lets any app read it without asking.</string>
+    <!-- %1$s is the air pressure in hectopascals, %2$s is the estimated altitude in meters. Both are already formatted numbers. -->
+    <string name="hw_sensors_pressure_value">%1$s hPa (about %2$s m above sea level)</string>
+    <!-- Signal name: ambient light sensor reading -->
+    <string name="hw_sensors_light_name">Ambient light</string>
+    <string name="hw_sensors_light_why">How bright it is around you. It hints at whether you\'re indoors, outdoors, or in the dark.</string>
+    <!-- Signal name: proximity sensor reading (distance to the screen) -->
+    <string name="hw_sensors_proximity_name">Proximity</string>
+    <string name="hw_sensors_proximity_why">Whether something is close to the screen, like your face during a call or the inside of a pocket.</string>
+    <!-- Signal name: number of sensors -->
+    <string name="hw_sensors_count_name">Sensor count</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="hw_sensors_count_why">How many sensors your %1$s reports.</string>
+    <!-- Signal name: list of all sensors with their vendors -->
+    <string name="hw_sensors_inventory_name">Sensor inventory</string>
+    <string name="hw_sensors_inventory_why">Every sensor with its chip vendor. Devices of the same model can still use parts from different suppliers.</string>
+    <!-- Signal name: range and resolution of the motion sensors -->
+    <string name="hw_sensors_specs_name">Motion sensor specs</string>
+    <string name="hw_sensors_specs_why">Range and resolution of the main motion sensors. They identify the exact parts.</string>
+    <!-- Entry label in motion sensor specs -->
+    <string name="hw_sensors_specs_accel_label">Accelerometer</string>
+    <!-- %1$s is the maximum range, %2$s is the smallest step the sensor can measure. Both are already formatted numbers. -->
+    <string name="hw_sensors_specs_accel_value">±%1$s m/s², step %2$s</string>
+    <!-- Entry label in motion sensor specs -->
+    <string name="hw_sensors_specs_gyro_label">Gyroscope</string>
+    <!-- %1$s is the maximum range, %2$s is the smallest step the sensor can measure. Both are already formatted numbers. -->
+    <string name="hw_sensors_specs_gyro_value">±%1$s rad/s, step %2$s</string>
+    <!-- Entry label in motion sensor specs -->
+    <string name="hw_sensors_specs_mag_label">Magnetometer</string>
+    <!-- %1$s is the maximum range, %2$s is the smallest step the sensor can measure. Both are already formatted numbers. -->
+    <string name="hw_sensors_specs_mag_value">±%1$s µT, step %2$s</string>
+
+    <!-- ===== Activity ===== -->
+
+    <!-- Signal name shown when the device has no step counter sensor -->
+    <string name="hw_activity_steps_absent_name">Step counter</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="hw_activity_steps_absent_why">This %1$s has no step counter.</string>
+    <!-- Signal name: total steps counted since the device last restarted -->
+    <string name="hw_activity_steps_name">Steps since restart</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="hw_activity_steps_why">Your step counter\'s running total since your %1$s last restarted.</string>
+    <!-- Value shown when the step counter has not reported a number yet -->
+    <string name="hw_activity_steps_no_reading_value">No reading yet</string>
+    <!-- Signal name: how long the step counter has been counting -->
+    <string name="hw_activity_window_name">Counting for</string>
+    <string name="hw_activity_window_why">Time since the last restart, which is when the counter started.</string>
+    <!-- Signal name: average number of steps per day -->
+    <string name="hw_activity_per_day_name">Average per day</string>
+    <string name="hw_activity_per_day_why">Steps divided by uptime. It\'s a rough measure of how active you are.</string>
+    <!-- %1$s is the average number of steps per day, already formatted with digit grouping (e.g. 8,412) -->
+    <plurals name="hw_activity_per_day_value">
+        <item quantity="one">%1$s step</item>
+        <item quantity="other">%1$s steps</item>
+    </plurals>
+    <!-- Signal name: which activity sensors the device has -->
+    <string name="hw_activity_sensors_name">Activity sensors</string>
+    <string name="hw_activity_sensors_why">Which activity sensors are built in.</string>
+    <!-- Entry label: step counter sensor -->
+    <string name="hw_activity_sensors_step_counter_label">Step counter</string>
+    <!-- Entry label: step detector sensor -->
+    <string name="hw_activity_sensors_step_detector_label">Step detector</string>
+    <!-- Entry label: significant motion sensor (detects when you start walking or riding) -->
+    <string name="hw_activity_sensors_sig_motion_label">Significant motion</string>
+    <!-- Entry label: heart rate sensor -->
+    <string name="hw_activity_sensors_heart_rate_label">Heart rate</string>
+
+    <!-- ===== Cameras ===== -->
+
+    <!-- Signal name: number of cameras -->
+    <string name="hw_cameras_count_name">Cameras</string>
+    <string name="hw_cameras_count_why">How many cameras apps can see. On Android, listing them and their specs needs no permission. You only see a prompt when an app wants to look through them.</string>
+    <!-- Signal name for one camera. %1$s is the camera ID reported by Android, such as 0 or 1. -->
+    <string name="hw_cameras_camera_front_name">Camera %1$s, front</string>
+    <!-- Signal name for one camera. %1$s is the camera ID reported by Android, such as 0 or 1. -->
+    <string name="hw_cameras_camera_back_name">Camera %1$s, back</string>
+    <!-- Signal name for one camera. %1$s is the camera ID reported by Android, such as 0 or 1. -->
+    <string name="hw_cameras_camera_external_name">Camera %1$s, external</string>
+    <!-- Signal name for one camera whose direction is not reported. %1$s is the camera ID reported by Android, such as 0 or 1. -->
+    <string name="hw_cameras_camera_unknown_name">Camera %1$s, unknown</string>
+    <string name="hw_cameras_camera_why">Resolution, sensor size, focal lengths, and apertures. The full lineup often pinpoints the exact model.</string>
+    <!-- Entry label: camera resolution -->
+    <string name="hw_cameras_camera_resolution_label">Resolution</string>
+    <!-- Entry label: physical size of the image sensor -->
+    <string name="hw_cameras_camera_sensor_size_label">Sensor size</string>
+    <!-- Entry label: lens focal lengths -->
+    <string name="hw_cameras_camera_focal_lengths_label">Focal lengths</string>
+    <!-- Entry label: lens apertures (f-numbers) -->
+    <string name="hw_cameras_camera_apertures_label">Apertures</string>
+    <!-- Entry label: closest distance the camera can focus at -->
+    <string name="hw_cameras_camera_closest_focus_label">Closest focus</string>
+    <!-- Entry label: whether the camera has a flash -->
+    <string name="hw_cameras_camera_flash_label">Flash</string>
+    <!-- Entry label: the angle the camera sensor is mounted at -->
+    <string name="hw_cameras_camera_mounted_at_label">Mounted at</string>
+    <!-- Entry label: Android camera support level of the hardware -->
+    <string name="hw_cameras_camera_support_level_label">Support level</string>
+    <!-- Entry label: the other cameras this logical camera combines -->
+    <string name="hw_cameras_camera_combines_label">Combines cameras</string>
+    <!-- Camera support level value: legacy -->
+    <string name="hw_cameras_camera_level_legacy_value">Legacy</string>
+    <!-- Camera support level value: limited -->
+    <string name="hw_cameras_camera_level_limited_value">Limited</string>
+    <!-- Camera support level value: full -->
+    <string name="hw_cameras_camera_level_full_value">Full</string>
+    <!-- Camera support level value: level 3, the highest -->
+    <string name="hw_cameras_camera_level_3_value">Level 3</string>
+    <!-- Camera support level value: external camera, such as a USB webcam -->
+    <string name="hw_cameras_camera_level_external_value">External</string>
+
+    <!-- ===== Graphics ===== -->
+
+    <!-- Signal name: the graphics chip (graphics processing unit) -->
+    <string name="hw_graphics_renderer_name">GPU</string>
+    <string name="hw_graphics_renderer_why">The graphics chip, as its driver names it.</string>
+    <!-- Signal name: the company that makes the graphics chip -->
+    <string name="hw_graphics_vendor_name">GPU vendor</string>
+    <string name="hw_graphics_vendor_why">The company behind the graphics chip or driver.</string>
+    <!-- Signal name: version string of the OpenGL ES graphics driver -->
+    <string name="hw_graphics_driver_name">OpenGL ES driver</string>
+    <string name="hw_graphics_driver_why">The driver\'s version string. It changes with firmware updates.</string>
+    <!-- Signal name: version of the shader programming language -->
+    <string name="hw_graphics_glsl_name">Shading language</string>
+    <string name="hw_graphics_glsl_why">The shader language version the driver accepts.</string>
+    <!-- Rationale for the EGL signal (EGL is a graphics interface name) -->
+    <string name="hw_graphics_egl_why">The layer that connects apps to the GPU.</string>
+    <!-- Entry label: the company that wrote the EGL driver -->
+    <string name="hw_graphics_egl_vendor_label">Vendor</string>
+    <!-- Entry label: EGL version -->
+    <string name="hw_graphics_egl_version_label">Version</string>
+    <!-- Signal name: highest OpenGL ES version the device advertises -->
+    <string name="hw_graphics_gles_feature_name">OpenGL ES version</string>
+    <string name="hw_graphics_gles_feature_why">The highest version the device advertises.</string>
+    <!-- Rationale for the Vulkan signal (Vulkan is a graphics interface name) -->
+    <string name="hw_graphics_vulkan_why">The Vulkan version and feature level the hardware supports.</string>
+    <!-- Value when the hardware does not support Vulkan -->
+    <string name="hw_graphics_vulkan_unsupported_value">Not supported</string>
+    <!-- %1$s is the Vulkan version, such as 1.3.0, %2$d is the Vulkan hardware feature level -->
+    <string name="hw_graphics_vulkan_level_value">%1$s, level %2$d</string>
+    <!-- Signal name: size limits reported by the graphics driver -->
+    <string name="hw_graphics_limits_name">GPU limits</string>
+    <string name="hw_graphics_limits_why">Size limits the driver reports. They vary by chip and driver.</string>
+    <!-- Entry label: largest texture (image) size the GPU accepts -->
+    <string name="hw_graphics_limits_texture_size_label">Max texture size</string>
+    <!-- Entry label: largest render buffer size the GPU accepts -->
+    <string name="hw_graphics_limits_renderbuffer_label">Max renderbuffer</string>
+    <!-- Entry label: number of texture units -->
+    <string name="hw_graphics_limits_texture_units_label">Texture units</string>
+    <!-- Entry label: number of vertex attributes (graphics programming term) -->
+    <string name="hw_graphics_limits_vertex_attribs_label">Vertex attributes</string>
+    <!-- Entry label: number of vertex uniforms (graphics programming term) -->
+    <string name="hw_graphics_limits_vertex_uniforms_label">Vertex uniforms</string>
+    <!-- Entry label: number of fragment uniforms (graphics programming term) -->
+    <string name="hw_graphics_limits_fragment_uniforms_label">Fragment uniforms</string>
+    <!-- Entry label: number of varying vectors (graphics programming term) -->
+    <string name="hw_graphics_limits_varyings_label">Varyings</string>
+    <!-- Signal name: list of optional OpenGL ES features -->
+    <string name="hw_graphics_extensions_name">OpenGL ES extensions</string>
+    <string name="hw_graphics_extensions_why">Optional features the driver supports. The full list is specific to a GPU and driver version.</string>
+</resources>

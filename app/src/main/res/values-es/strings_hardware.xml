@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Sensors ===== -->
+
+    <string name="hw_sensors_accel_name">Acelerómetro (m/s²)</string>
+    <string name="hw_sensors_accel_why">En reposo, muestra cómo está inclinado tu %1$s. Las pequeñas desviaciones de fábrica varían de una unidad a otra.</string>
+    <string name="hw_sensors_gyro_name">Giroscopio (rad/s)</string>
+    <string name="hw_sensors_gyro_why">Velocidad de rotación. En reposo, la deriva que queda es un error de calibración que algunas investigaciones han usado para distinguir teléfonos concretos.</string>
+    <string name="hw_sensors_mag_name">Magnetómetro (µT)</string>
+    <string name="hw_sensors_mag_why">El campo magnético alrededor de tu %1$s. Reacciona a los metales, los imanes y las fundas que tiene cerca.</string>
+    <string name="hw_sensors_pressure_name">Presión atmosférica</string>
+    <string name="hw_sensors_pressure_why">La presión atmosférica sigue la altitud con tanta precisión que permite distinguir los pisos de un edificio. Android deja que cualquier app la lea sin pedir permiso.</string>
+    <string name="hw_sensors_pressure_value">%1$s hPa (unos %2$s m sobre el nivel del mar)</string>
+    <string name="hw_sensors_light_name">Luz ambiental</string>
+    <string name="hw_sensors_light_why">Cuánta luz hay a tu alrededor. Da pistas sobre si estás en un interior, al aire libre o a oscuras.</string>
+    <string name="hw_sensors_proximity_name">Proximidad</string>
+    <string name="hw_sensors_proximity_why">Si hay algo cerca de la pantalla, como tu cara durante una llamada o el interior de un bolsillo.</string>
+    <string name="hw_sensors_count_name">Número de sensores</string>
+    <string name="hw_sensors_count_why">Cuántos sensores indica tu %1$s.</string>
+    <string name="hw_sensors_inventory_name">Lista de sensores</string>
+    <string name="hw_sensors_inventory_why">Cada sensor con el fabricante de su chip. Incluso los dispositivos del mismo modelo pueden usar piezas de distintos proveedores.</string>
+    <string name="hw_sensors_specs_name">Especificaciones de los sensores de movimiento</string>
+    <string name="hw_sensors_specs_why">Rango y resolución de los principales sensores de movimiento. Identifican las piezas exactas.</string>
+    <string name="hw_sensors_specs_accel_label">Acelerómetro</string>
+    <string name="hw_sensors_specs_accel_value">±%1$s m/s², resolución %2$s</string>
+    <string name="hw_sensors_specs_gyro_label">Giroscopio</string>
+    <string name="hw_sensors_specs_gyro_value">±%1$s rad/s, resolución %2$s</string>
+    <string name="hw_sensors_specs_mag_label">Magnetómetro</string>
+    <string name="hw_sensors_specs_mag_value">±%1$s µT, resolución %2$s</string>
+
+    <!-- ===== Activity ===== -->
+
+    <string name="hw_activity_steps_absent_name">Contador de pasos</string>
+    <string name="hw_activity_steps_absent_why">Este %1$s no tiene contador de pasos.</string>
+    <string name="hw_activity_steps_name">Pasos desde el último reinicio</string>
+    <string name="hw_activity_steps_why">El total acumulado de tu contador de pasos desde que tu %1$s se reinició por última vez.</string>
+    <string name="hw_activity_steps_no_reading_value">Aún no hay lecturas</string>
+    <string name="hw_activity_window_name">Contando desde hace</string>
+    <string name="hw_activity_window_why">Tiempo transcurrido desde el último reinicio, que es cuando se puso en marcha el contador.</string>
+    <string name="hw_activity_per_day_name">Promedio diario</string>
+    <string name="hw_activity_per_day_why">Pasos divididos entre el tiempo de actividad. Es una medida aproximada de tu nivel de actividad.</string>
+    <plurals name="hw_activity_per_day_value">
+        <item quantity="one">%1$s paso</item>
+        <item quantity="many">%1$s pasos</item>
+        <item quantity="other">%1$s pasos</item>
+    </plurals>
+    <string name="hw_activity_sensors_name">Sensores de actividad</string>
+    <string name="hw_activity_sensors_why">Qué sensores de actividad están integrados.</string>
+    <string name="hw_activity_sensors_step_counter_label">Contador de pasos</string>
+    <string name="hw_activity_sensors_step_detector_label">Detector de pasos</string>
+    <string name="hw_activity_sensors_sig_motion_label">Movimiento significativo</string>
+    <string name="hw_activity_sensors_heart_rate_label">Frecuencia cardíaca</string>
+
+    <!-- ===== Cameras ===== -->
+
+    <string name="hw_cameras_count_name">Cámaras</string>
+    <string name="hw_cameras_count_why">Cuántas cámaras pueden ver las apps. En Android, ver la lista y sus especificaciones no requiere ningún permiso. Solo ves un aviso cuando una app quiere ver lo que captan.</string>
+    <string name="hw_cameras_camera_front_name">Cámara %1$s, frontal</string>
+    <string name="hw_cameras_camera_back_name">Cámara %1$s, trasera</string>
+    <string name="hw_cameras_camera_external_name">Cámara %1$s, externa</string>
+    <string name="hw_cameras_camera_unknown_name">Cámara %1$s, posición desconocida</string>
+    <string name="hw_cameras_camera_why">Resolución, tamaño del sensor, distancias focales y aperturas. El conjunto completo suele identificar el modelo exacto.</string>
+    <string name="hw_cameras_camera_resolution_label">Resolución</string>
+    <string name="hw_cameras_camera_sensor_size_label">Tamaño del sensor</string>
+    <string name="hw_cameras_camera_focal_lengths_label">Distancias focales</string>
+    <string name="hw_cameras_camera_apertures_label">Aperturas</string>
+    <string name="hw_cameras_camera_closest_focus_label">Distancia mínima de enfoque</string>
+    <string name="hw_cameras_camera_flash_label">Flash</string>
+    <string name="hw_cameras_camera_mounted_at_label">Ángulo de montaje</string>
+    <string name="hw_cameras_camera_support_level_label">Nivel de compatibilidad</string>
+    <string name="hw_cameras_camera_combines_label">Combina las cámaras</string>
+    <!-- Values for "Nivel de compatibilidad" (masculine). -->
+    <string name="hw_cameras_camera_level_legacy_value">Heredado</string>
+    <string name="hw_cameras_camera_level_limited_value">Limitado</string>
+    <string name="hw_cameras_camera_level_full_value">Completo</string>
+    <string name="hw_cameras_camera_level_3_value">Nivel 3</string>
+    <string name="hw_cameras_camera_level_external_value">Externo</string>
+
+    <!-- ===== Graphics ===== -->
+
+    <string name="hw_graphics_renderer_name">GPU</string>
+    <string name="hw_graphics_renderer_why">El chip gráfico, con el nombre que le da su controlador.</string>
+    <string name="hw_graphics_vendor_name">Fabricante de la GPU</string>
+    <string name="hw_graphics_vendor_why">La empresa responsable del chip gráfico o del controlador.</string>
+    <string name="hw_graphics_driver_name">Controlador de OpenGL ES</string>
+    <string name="hw_graphics_driver_why">La cadena de versión del controlador. Cambia con las actualizaciones del firmware.</string>
+    <string name="hw_graphics_glsl_name">Lenguaje de sombreado</string>
+    <string name="hw_graphics_glsl_why">La versión del lenguaje de shaders que acepta el controlador.</string>
+    <string name="hw_graphics_egl_why">La capa que conecta las apps con la GPU.</string>
+    <string name="hw_graphics_egl_vendor_label">Proveedor</string>
+    <string name="hw_graphics_egl_version_label">Versión</string>
+    <string name="hw_graphics_gles_feature_name">Versión de OpenGL ES</string>
+    <string name="hw_graphics_gles_feature_why">La versión más alta que anuncia el dispositivo.</string>
+    <string name="hw_graphics_vulkan_why">La versión de Vulkan y el nivel de funciones que admite el hardware.</string>
+    <string name="hw_graphics_vulkan_unsupported_value">No compatible</string>
+    <string name="hw_graphics_vulkan_level_value">%1$s, nivel %2$d</string>
+    <string name="hw_graphics_limits_name">Límites de la GPU</string>
+    <string name="hw_graphics_limits_why">Límites de tamaño que indica el controlador. Varían según el chip y el controlador.</string>
+    <string name="hw_graphics_limits_texture_size_label">Tamaño máximo de textura</string>
+    <string name="hw_graphics_limits_renderbuffer_label">Renderbuffer máximo</string>
+    <string name="hw_graphics_limits_texture_units_label">Unidades de textura</string>
+    <string name="hw_graphics_limits_vertex_attribs_label">Atributos de vértice</string>
+    <string name="hw_graphics_limits_vertex_uniforms_label">Uniforms de vértice</string>
+    <string name="hw_graphics_limits_fragment_uniforms_label">Uniforms de fragmento</string>
+    <string name="hw_graphics_limits_varyings_label">Varyings</string>
+    <string name="hw_graphics_extensions_name">Extensiones de OpenGL ES</string>
+    <string name="hw_graphics_extensions_why">Funciones opcionales que admite el controlador. La lista completa es específica de una GPU y una versión del controlador.</string>
+</resources>

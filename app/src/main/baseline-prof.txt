@@ -1,0 +1,6 @@
+# Ahead-of-time compile the app's own UI and model code on install, alongside the
+# profiles that ship with Compose and other libraries. Keeps the first scrolls smooth.
+HSPLapp/glimpse/ui/**->**(**)**
+Lapp/glimpse/ui/**;
+HSPLapp/glimpse/model/**->**(**)**
+Lapp/glimpse/model/**;

@@ -1,0 +1,15 @@
+Every app you install can learn a surprising amount about your phone without asking: its model and settings, your language and time zone, your battery level, your network, the devices on your Wi-Fi, and much more. Glimpse reads these values through the same public Android APIs that any app can use, shows you what they reveal, and explains how they can add up to a fingerprint that recognizes your phone.
+
+Glimpse sorts what it finds into three groups:
+
+* Passive: what any app can see without asking, such as device details, the advertising ID, battery, storage, display, fonts, sensors, network and carrier, installed certificates, work profiles, and live events like calls, camera and microphone use, and unlocks.
+* Needs Permission: what an app learns once you grant a permission, such as location, Bluetooth devices, contacts, photos, calendar, your Google account, and screen time.
+* Advanced: techniques that go beyond simple API calls, such as detecting which apps you have installed and what those apps are allowed to do, WebView fingerprinting, recognizing a reinstall, and finding devices on your local network.
+
+The Fingerprinting Highlights screen sums up the readings in plain words, and every reading explains why it matters. Each category ends with a tip on what you can do about it.
+
+Glimpse doesn't send your data anywhere. It has no ads, no trackers and no analytics, and it uses the network only to talk to devices on your own Wi-Fi. If Android backup is on, your backup includes the dates Glimpse was installed. The app uses them to show how a reinstall can be recognized.
+
+Available in English, German, Spanish, French and Italian.
+
+Glimpse is an Android port of Loupe, an iOS app by Mysk. Its code was written by Claude, an AI model made by Anthropic.

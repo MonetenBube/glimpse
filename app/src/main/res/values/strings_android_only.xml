@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Signals only Android exposes: advertising ID, live activity, certificates, work management, and device origin. -->
+<resources>
+
+    <!-- ===== Advertising ID ===== -->
+
+    <!-- Shown instead of the advertising ID when it can't be read. %1$s is the device noun (phone or tablet). -->
+    <string name="ao_adid_problem_no_gms">Not available. This %1$s has no Google Play services.</string>
+    <!-- Shown instead of the advertising ID when Google Play services doesn't respond in time. -->
+    <string name="ao_adid_problem_no_answer">Google Play services didn\'t answer.</string>
+
+    <!-- Signal name: Google's advertising ID -->
+    <string name="ao_adid_id_name">Advertising ID</string>
+    <string name="ao_adid_id_why">Google\'s ID for ad tracking. Every app that asks gets the same value, so ad networks use it to connect what you do across apps. Any app can read it without a prompt. On iPhone, the same kind of ID sits behind a permission prompt.</string>
+    <!-- Value shown when the user deleted their advertising ID. -->
+    <string name="ao_adid_id_deleted_value">Deleted. Apps get a row of zeros instead.</string>
+
+    <!-- Signal name: whether the user opted out of personalized ads -->
+    <string name="ao_adid_limited_name">Personalized ads</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_adid_limited_why">Whether you asked apps not to use the ID for personalized ads. Apps are asked to respect this, but nothing on the %1$s enforces it.</string>
+    <!-- Value of "Personalized ads": the user opted out -->
+    <string name="ao_adid_limited_opted_out_value">You opted out</string>
+    <!-- Value of "Personalized ads": personalized ads are allowed -->
+    <string name="ao_adid_limited_allowed_value">Allowed</string>
+
+    <!-- Signal name: the separate advertising ID on Amazon Fire tablets -->
+    <string name="ao_adid_fire_name">Amazon advertising ID</string>
+    <string name="ao_adid_fire_why">Fire tablets keep their own advertising ID in a system setting that apps can read.</string>
+
+    <!-- ===== Right now: camera names and event log ===== -->
+
+    <!-- Name of a camera whose direction is not known. %1$s is Android's technical camera ID, such as 0 or 1. -->
+    <string name="ao_now_camera_fallback_label">Camera %1$s</string>
+    <!-- %1$s is Android's technical camera ID, such as 0 or 1. -->
+    <string name="ao_now_camera_back_label">Back camera (%1$s)</string>
+    <!-- %1$s is Android's technical camera ID, such as 0 or 1. -->
+    <string name="ao_now_camera_front_label">Front camera (%1$s)</string>
+    <!-- A camera plugged in over USB. %1$s is Android's technical camera ID, such as 0 or 1. -->
+    <string name="ao_now_camera_external_label">External camera (%1$s)</string>
+    <!-- A camera whose direction Android doesn't report. %1$s is Android's technical camera ID, such as 0 or 1. -->
+    <string name="ao_now_camera_other_label">Camera (%1$s)</string>
+
+    <!-- Event log entry. %1$s is a camera name, such as "Back camera (0)". -->
+    <string name="ao_now_event_camera_opened">%1$s opened by an app</string>
+    <!-- Event log entry. %1$s is a camera name, such as "Back camera (0)". -->
+    <string name="ao_now_event_camera_closed">%1$s closed</string>
+    <!-- Event log entry -->
+    <string name="ao_now_event_torch_on">Flashlight turned on</string>
+    <!-- Event log entry -->
+    <string name="ao_now_event_torch_off">Flashlight turned off</string>
+    <!-- Event log entry. %1$s is the kind of recording, such as "Voice assistant or dictation". -->
+    <string name="ao_now_event_mic_in_use">Microphone in use: %1$s</string>
+    <!-- Event log entry -->
+    <string name="ao_now_event_mic_stopped">Microphone no longer in use</string>
+    <!-- Event log entry. %1$s is the kind of audio, such as "Media" or "Navigation directions". -->
+    <string name="ao_now_event_audio_opened">Audio opened: %1$s</string>
+    <!-- Event log entry. %1$s is the kind of audio, such as "Media" or "Navigation directions". -->
+    <string name="ao_now_event_audio_closed">Audio closed: %1$s</string>
+    <!-- Event log entry: a phone or app call ended -->
+    <string name="ao_now_event_call_ended">Call ended</string>
+    <!-- Event log entry: the phone stopped ringing without a call -->
+    <string name="ao_now_event_ringing_stopped">Stopped ringing</string>
+
+    <!-- Call state values (Android audio mode). Also used as event log entries. -->
+    <string name="ao_now_mode_normal_value">Not in a call</string>
+    <!-- Call state: the phone is ringing -->
+    <string name="ao_now_mode_ringtone_value">Ringing</string>
+    <string name="ao_now_mode_in_call_value">On a phone call</string>
+    <string name="ao_now_mode_in_communication_value">On a voice or video call in an app</string>
+    <!-- Call state: call screening is answering a call -->
+    <string name="ao_now_mode_screening_value">Screening a call</string>
+    <string name="ao_now_mode_handed_over_value">On a call that was handed to another device</string>
+    <!-- Call state Android didn't name. %1$d is Android's technical audio mode number. -->
+    <string name="ao_now_mode_other_value">Audio mode %1$d</string>
+
+    <!-- Kinds of recording (audio source). Shown in lists and in the event log. -->
+    <string name="ao_now_source_mic_value">Microphone</string>
+    <string name="ao_now_source_call_value">Phone call audio</string>
+    <string name="ao_now_source_video_value">Video recording</string>
+    <string name="ao_now_source_assistant_value">Voice assistant or dictation</string>
+    <string name="ao_now_source_voip_value">Voice or video call in an app</string>
+    <!-- Recording kind: unprocessed microphone input -->
+    <string name="ao_now_source_raw_value">Raw microphone</string>
+    <!-- Recording kind: low-latency recording for live music -->
+    <string name="ao_now_source_performance_value">Live performance</string>
+    <!-- Recording kind: always-on listening for "Hey Google" or similar -->
+    <string name="ao_now_source_hotword_value">Wake word listening</string>
+    <!-- Recording kind Android didn't name. %1$d is Android's technical audio source number. -->
+    <string name="ao_now_source_other_value">Audio source %1$d</string>
+
+    <!-- Kinds of audio playing (audio usage). Shown as chips and in the event log. -->
+    <!-- Audio kind: music, video, podcasts -->
+    <string name="ao_now_usage_media_value">Media</string>
+    <string name="ao_now_usage_call_value">Call audio</string>
+    <!-- Audio kind: dial tones, busy tones -->
+    <string name="ao_now_usage_call_tones_value">Call tones</string>
+    <!-- Audio kind: an alarm clock sound -->
+    <string name="ao_now_usage_alarm_value">Alarm</string>
+    <!-- Audio kind: a notification sound -->
+    <string name="ao_now_usage_notification_value">Notification</string>
+    <!-- Audio kind: an incoming call ringtone -->
+    <string name="ao_now_usage_ringtone_value">Ringtone</string>
+    <!-- Audio kind: spoken feedback from a screen reader -->
+    <string name="ao_now_usage_accessibility_value">Accessibility</string>
+    <string name="ao_now_usage_navigation_value">Navigation directions</string>
+    <string name="ao_now_usage_system_value">System sounds</string>
+    <!-- Audio kind: a game's sound -->
+    <string name="ao_now_usage_game_value">Game</string>
+    <!-- Audio kind: a voice assistant speaking -->
+    <string name="ao_now_usage_assistant_value">Assistant</string>
+    <string name="ao_now_usage_other_value">Other audio</string>
+
+    <!-- ===== Right now: signals ===== -->
+
+    <!-- Signal name: current phone or app call state -->
+    <string name="ao_now_call_name">Calls</string>
+    <string name="ao_now_call_why">Android tells every app whether you\'re on a phone call, on a call in an app like WhatsApp or Zoom, or hearing a ringtone.</string>
+
+    <!-- Signal name -->
+    <string name="ao_now_cameras_name">Cameras in use</string>
+    <string name="ao_now_cameras_why">Android tells any app that asks when a camera opens or closes. It doesn\'t say which app, but the timing alone says a lot.</string>
+    <!-- Value of "Cameras in use": no camera is in use -->
+    <string name="ao_now_cameras_none_value">None</string>
+
+    <!-- Signal name: whether the microphone is recording -->
+    <string name="ao_now_mic_name">Microphone</string>
+    <string name="ao_now_mic_why">Apps can see when something is recording and what kind of recording it is, such as a call or a voice assistant listening.</string>
+    <!-- Value of "Microphone": nothing is recording -->
+    <string name="ao_now_mic_not_in_use_value">Not in use</string>
+    <!-- Value of "Microphone". %1$s is a list of recording kinds, already joined, such as "Microphone and Video recording". -->
+    <string name="ao_now_mic_in_use_value">In use: %1$s</string>
+
+    <!-- Signal name: kinds of audio currently open -->
+    <string name="ao_now_audio_name">Audio open right now</string>
+    <string name="ao_now_audio_why">Apps that have audio open, and what kind: music, a call, navigation directions, a game. Android shares the kind with every app.</string>
+
+    <!-- Signal name: whether music or video is playing -->
+    <string name="ao_now_playing_name">Something is playing</string>
+    <string name="ao_now_playing_why">Whether any app is playing music or video at this moment.</string>
+
+    <!-- Signal name: the camera flashlight (torch) -->
+    <string name="ao_now_torch_name">Flashlight</string>
+    <string name="ao_now_torch_why">Apps are told when the flashlight turns on or off.</string>
+
+    <!-- Signal name: screen casting or mirroring to another display -->
+    <string name="ao_now_screens_name">Casting or mirroring</string>
+    <string name="ao_now_screens_why">When you cast or mirror your screen, Android lists the extra display for every app to see.</string>
+    <!-- Signal name: keyboards, mice, and game controllers connected by cable or Bluetooth -->
+    <string name="ao_now_inputs_name">Keyboards, mice, and controllers</string>
+    <!-- The value lists each device's name and the start of its ID -->
+    <string name="ao_now_inputs_why">Devices you\'ve connected, with the start of an ID that stays the same each time the same device comes back. Headphones with buttons can show up here too.</string>
+
+    <!-- Signal name for the event log. %1$s is the app name (Glimpse). -->
+    <string name="ao_now_log_name">Seen since %1$s started</string>
+    <!-- %1$s is the app name (Glimpse), used twice. %2$s is a time of day such as 14:05:31. -->
+    <string name="ao_now_log_why">%1$s has been listening since %2$s, the way any app can while it runs. Try it: lock your screen, plug in a charger, or open your camera, then come back. While %1$s waits in the background, Android holds some events back and delivers them when you return, so those show a time range. This list stays in memory and is gone when Android closes %1$s.</string>
+    <!-- Added after ao_now_log_why on Android 14 and later. %1$s is the app name. -->
+    <string name="ao_now_log_why_screenshots">Screenshots appear here only if you take them while %1$s is on screen.</string>
+    <!-- Event log placeholder row label: no events recorded yet -->
+    <string name="ao_now_log_empty_label">Nothing yet</string>
+    <string name="ao_now_log_empty_value">Lock your screen or open your camera, then come back.</string>
+
+    <!-- ===== Certificates ===== -->
+
+    <!-- Signal name: certificate authorities that ship with Android -->
+    <string name="ao_certs_system_name">Built-in certificates</string>
+    <string name="ao_certs_system_why">Android ships with a list of certificate authorities it trusts. The list changes with updates and phone makers, and you can turn entries off, so the exact set hints at your version, brand, and settings.</string>
+    <!-- Value of "Built-in certificates". %1$d is the number of certificates trusted by default. -->
+    <plurals name="ao_certs_system_count_value">
+        <item quantity="one">%1$d trusted by default</item>
+        <item quantity="other">%1$d trusted by default</item>
+    </plurals>
+
+    <!-- Signal name: user-installed certificates -->
+    <string name="ao_certs_added_name">Certificates someone added</string>
+    <string name="ao_certs_added_why">Certificates you or an organization installed. They usually come from a work or school network, a VPN or parental control app, or a tool that inspects traffic. Any app can list them without asking.</string>
+    <!-- Row label shown when no certificates were added -->
+    <string name="ao_certs_added_none_label">None</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_certs_added_none_value">Nobody has added a certificate to this %1$s.</string>
+    <!-- Details of an added certificate. %1$s is the organization that issued it, %2$s is its expiry date (yyyy-MM-dd). -->
+    <string name="ao_certs_added_issuer_value">issued by %1$s, expires %2$s</string>
+    <!-- Details of an added certificate with no known issuer. %1$s is its expiry date (yyyy-MM-dd). -->
+    <string name="ao_certs_added_expires_value">expires %1$s</string>
+
+    <!-- Signal name: a hash of the trusted certificate list -->
+    <string name="ao_certs_hash_name">Certificate list fingerprint</string>
+    <string name="ao_certs_hash_why">A short hash of the whole list. It stays the same until a certificate is added, removed, or turned off, or an update changes the list.</string>
+
+    <!-- ===== Work and management: restrictions ===== -->
+
+    <!-- Restriction set by an admin or parental controls -->
+    <string name="ao_mgmt_restr_unknown_sources_value">Can\'t install apps from outside the store</string>
+    <string name="ao_mgmt_restr_install_apps_value">Can\'t install apps</string>
+    <string name="ao_mgmt_restr_uninstall_apps_value">Can\'t uninstall apps</string>
+    <string name="ao_mgmt_restr_factory_reset_value">Can\'t factory reset</string>
+    <string name="ao_mgmt_restr_debugging_value">Developer options blocked</string>
+    <!-- Restriction: can't add more users to the device -->
+    <string name="ao_mgmt_restr_add_user_value">Can\'t add users</string>
+    <string name="ao_mgmt_restr_modify_accounts_value">Can\'t add or remove accounts</string>
+    <string name="ao_mgmt_restr_config_vpn_value">Can\'t change VPN settings</string>
+    <string name="ao_mgmt_restr_config_wifi_value">Can\'t change Wi-Fi settings</string>
+    <string name="ao_mgmt_restr_config_bluetooth_value">Can\'t change Bluetooth settings</string>
+    <string name="ao_mgmt_restr_share_location_value">Location sharing blocked</string>
+    <string name="ao_mgmt_restr_usb_transfer_value">USB file transfer blocked</string>
+    <string name="ao_mgmt_restr_date_time_value">Can\'t change date and time</string>
+    <!-- Restriction: can't start Android in safe mode -->
+    <string name="ao_mgmt_restr_safe_boot_value">Safe mode blocked</string>
+    <string name="ao_mgmt_restr_outgoing_calls_value">Outgoing calls blocked</string>
+    <!-- Restriction: SMS blocked -->
+    <string name="ao_mgmt_restr_sms_value">Text messages blocked</string>
+    <!-- Restriction: Private DNS is an Android network setting -->
+    <string name="ao_mgmt_restr_private_dns_value">Can\'t change private DNS</string>
+    <!-- A restriction Glimpse has no label for. %1$s is a name made from Android's internal English key, such as "Config cell broadcasts". -->
+    <string name="ao_mgmt_restr_other_value">%1$s blocked</string>
+
+    <!-- ===== Work and management: signals ===== -->
+
+    <!-- Signal name. %1$s is the device noun (phone or tablet). -->
+    <string name="ao_mgmt_profiles_name">Profiles on this %1$s</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_mgmt_profiles_why">Any app can count the profiles it shares the %1$s with. A second one usually means a work profile, or cloned apps like a second WhatsApp.</string>
+    <!-- Value of "Profiles": only one profile exists -->
+    <string name="ao_mgmt_profiles_single_value">1, just your personal profile</string>
+    <!-- Value of "Profiles" when there are two or more. %1$d is the number of profiles. -->
+    <string name="ao_mgmt_profiles_more_value">%1$d. There\'s at least one more profile next to yours.</string>
+
+    <!-- Signal name; the value says which profile. %1$s is the app name (Glimpse). -->
+    <string name="ao_mgmt_this_name">%1$s is running in</string>
+    <string name="ao_mgmt_this_why">Apps can tell whether they were installed in a work profile.</string>
+    <!-- Value: completes "Glimpse is running in" -->
+    <string name="ao_mgmt_this_work_value">A work profile</string>
+    <!-- Value: completes "Glimpse is running in" -->
+    <string name="ao_mgmt_this_personal_value">Your personal profile</string>
+
+    <!-- Signal name -->
+    <string name="ao_mgmt_admins_name">Device admin apps</string>
+    <!-- %1$s is the device noun (phone or tablet). "Find My Device" is Google's app; use its name in your language. -->
+    <string name="ao_mgmt_admins_why">Apps you allowed to lock or erase this %1$s, such as Find My Device, security apps, and work apps. Any app can list them.</string>
+    <!-- Role of an admin app (device owner). %1$s is the device noun (phone or tablet). -->
+    <string name="ao_mgmt_admins_owner_value">Manages this whole %1$s</string>
+    <!-- Role of an admin app (profile owner) -->
+    <string name="ao_mgmt_admins_profile_owner_value">Manages this profile</string>
+    <!-- Role of an admin app with ordinary device admin rights -->
+    <string name="ao_mgmt_admins_admin_value">Device admin</string>
+
+    <!-- Signal name: restrictions set by an employer, school, or parent -->
+    <string name="ao_mgmt_restrictions_name">Restrictions</string>
+    <string name="ao_mgmt_restrictions_why">Rules set by an employer, a school, or parental controls like Family Link. Android shares them with every app.</string>
+
+    <string name="ao_mgmt_camera_name">Camera blocked by an admin</string>
+    <string name="ao_mgmt_camera_why">Work and school policies can turn the camera off.</string>
+
+    <string name="ao_mgmt_screenshots_name">Screenshots blocked by an admin</string>
+    <string name="ao_mgmt_screenshots_why">Work and school policies can block screenshots.</string>
+
+    <!-- Signal name -->
+    <string name="ao_mgmt_encryption_name">Storage encryption</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_mgmt_encryption_why">How the %1$s\'s storage is protected. Older and unusual setups stand out.</string>
+    <!-- Encryption state: the device can't encrypt storage -->
+    <string name="ao_mgmt_encryption_unsupported_value">Not supported</string>
+    <!-- Encryption state: encryption is being turned on -->
+    <string name="ao_mgmt_encryption_activating_value">Turning on</string>
+    <string name="ao_mgmt_encryption_default_key_value">On, without a lock screen key</string>
+    <!-- Encryption state: each user has their own key -->
+    <string name="ao_mgmt_encryption_per_user_value">On, per user</string>
+
+    <!-- ===== Origin and age: Samsung sales codes ===== -->
+    <!-- Market a Samsung sales code stands for. Shown after the code, as in "XAA (unlocked, United States)", and in the sentence "Its sales code points to ..." Keep the carrier names as they are. "unlocked" means not tied to a carrier. -->
+    <string name="ao_origin_sales_xaa_value">unlocked, United States</string>
+    <string name="ao_origin_sales_vzw_value">Verizon, United States</string>
+    <string name="ao_origin_sales_att_value">AT&amp;T, United States</string>
+    <string name="ao_origin_sales_tmb_value">T-Mobile, United States</string>
+    <string name="ao_origin_sales_spr_value">Sprint, United States</string>
+    <string name="ao_origin_sales_usc_value">UScellular, United States</string>
+    <string name="ao_origin_sales_xac_value">unlocked, Canada</string>
+    <string name="ao_origin_sales_btu_value">unlocked, United Kingdom</string>
+    <string name="ao_origin_sales_eux_value">unlocked, Europe</string>
+    <string name="ao_origin_sales_dbt_value">unlocked, Germany</string>
+    <string name="ao_origin_sales_xef_value">unlocked, France</string>
+    <string name="ao_origin_sales_itv_value">unlocked, Italy</string>
+    <string name="ao_origin_sales_phe_value">unlocked, Spain</string>
+    <string name="ao_origin_sales_xeo_value">unlocked, Poland</string>
+    <string name="ao_origin_sales_ins_value">India</string>
+    <string name="ao_origin_sales_xsa_value">unlocked, Australia</string>
+    <string name="ao_origin_sales_koo_value">South Korea</string>
+    <string name="ao_origin_sales_tgy_value">Hong Kong</string>
+    <string name="ao_origin_sales_chc_value">China</string>
+    <string name="ao_origin_sales_zto_value">Brazil</string>
+    <string name="ao_origin_sales_xme_value">Malaysia</string>
+    <string name="ao_origin_sales_thl_value">Thailand</string>
+    <string name="ao_origin_sales_xtc_value">Philippines</string>
+
+    <!-- ===== Origin and age: factory region labels ===== -->
+    <!-- Row labels for factory settings that hint at the market a device was made for -->
+    <string name="ao_origin_region_hwc_label">Hardware region</string>
+    <string name="ao_origin_region_csc_country_label">Samsung sales country</string>
+    <string name="ao_origin_region_miui_label">Xiaomi region</string>
+    <!-- The language the device was set to at the factory -->
+    <string name="ao_origin_region_locale_label">Factory language</string>
+    <!-- A firmware build made for a specific carrier -->
+    <string name="ao_origin_region_carrier_label">Carrier build</string>
+    <!-- An ID that ties the device to a Google partnership deal -->
+    <string name="ao_origin_region_clientid_label">Google partner ID</string>
+    <!-- SKU: stock keeping unit, the exact product variant code -->
+    <string name="ao_origin_region_sku_label">Hardware SKU</string>
+    <!-- The hardware SKU as reported by Android's own API, rather than a factory setting -->
+    <string name="ao_origin_region_sku_android_label">Hardware SKU (Android)</string>
+
+    <!-- ===== Origin and age: signals ===== -->
+
+    <!-- Signal name: the Android version the model launched with -->
+    <string name="ao_origin_shipped_name">First shipped with</string>
+    <string name="ao_origin_shipped_why">The Android version this model came with. It\'s set at the factory and never changes, so it dates your model even after updates.</string>
+    <!-- %1$s is the launch Android version such as 12L, %2$d is the year that version came out, %3$s is the current Android version. -->
+    <string name="ao_origin_shipped_year_value">Android %1$s (%2$d). Now on Android %3$s.</string>
+    <!-- Used when the launch year isn't known. %1$s is the launch Android version such as 12L or "API 38", %2$s is the current Android version. -->
+    <string name="ao_origin_shipped_value">Android %1$s. Now on Android %2$s.</string>
+
+    <!-- Signal name: when the device was first set up -->
+    <string name="ao_origin_setup_name">First set up</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_origin_setup_why">When this %1$s was set up, from the install date of core system apps.</string>
+
+    <!-- Signal name -->
+    <string name="ao_origin_sales_name">Samsung sales code</string>
+    <string name="ao_origin_sales_why">Samsung phones carry a code for the country and carrier they were sold for. It survives updates and factory resets.</string>
+
+    <!-- Signal name -->
+    <string name="ao_origin_region_name">Factory region details</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_origin_region_why">Settings baked into the software at the factory. They often reveal the market a %1$s was made for, and deals with carriers or Google.</string>
+
+    <!-- Signal name -->
+    <string name="ao_origin_other_name">Other region hints</string>
+    <string name="ao_origin_other_why">More factory settings whose names mention a region, country, or sales channel. Each phone maker uses its own.</string>
+
+    <!-- Signal name -->
+    <string name="ao_origin_carrier_apps_name">Carrier apps that came preinstalled</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_origin_carrier_apps_why">Apps a carrier put on the %1$s before it was sold. They point to where you bought it, even after you switch carriers.</string>
+
+    <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
+    <!-- Signal name: home screen apps in a second profile whose type Android doesn't name -->
+    <string name="ao_mgmt_other_apps_name">Apps in another profile</string>
+    <!-- Signal name: home screen apps in the work profile -->
+    <string name="ao_mgmt_work_apps_name">Apps in your work profile</string>
+    <!-- Signal name: apps cloned into a second profile, such as a second WhatsApp -->
+    <string name="ao_mgmt_clone_apps_name">Cloned apps</string>
+    <!-- Signal name: apps in Android 15's private space -->
+    <string name="ao_mgmt_private_apps_name">Apps in your private space</string>
+    <string name="ao_mgmt_other_apps_why">Android shows any app the home screen apps in your other profiles, without asking. A work profile reveals the tools your employer uses, and cloned apps show which apps you use with two accounts. A private space stays hidden.</string>
+    <!-- %1$s is the device noun (phone or tablet). -->
+    <string name="ao_mgmt_other_apps_none_value">There\'s no work profile or other profile on this %1$s.</string>
+    <!-- Signal name: whether the user has paused (turned off) their work apps -->
+    <string name="ao_mgmt_paused_work_name">Work apps paused</string>
+    <!-- Signal name: whether a second profile is paused (turned off) -->
+    <string name="ao_mgmt_paused_other_name">Profile paused</string>
+    <string name="ao_mgmt_paused_why">Whether this profile is switched off right now. Many people pause work apps outside working hours, so it hints at your schedule.</string>
+    <!-- Signal name: apps the user allowed to read all notifications (Android's Notification access) -->
+    <string name="ao_mgmt_notif_name">Apps that read your notifications</string>
+    <string name="ao_mgmt_notif_why">Apps you\'ve allowed to read every notification. The list often gives away your smartwatch or fitness tracker, and any automation tools you use. Any app can see it without asking.</string>
+    <!-- Log entry -->
+    <string name="ao_now_event_screen_off">Screen turned off</string>
+    <!-- Log entry -->
+    <string name="ao_now_event_screen_on">Screen turned on</string>
+    <!-- Log entry: the user unlocked the phone -->
+    <string name="ao_now_event_unlocked">Unlocked</string>
+    <!-- Event in the list of things seen: the user took a screenshot -->
+    <string name="ao_now_event_screenshot">Screenshot taken</string>
+    <!-- Log entry -->
+    <string name="ao_now_event_power_connected">Charger connected</string>
+    <!-- Log entry -->
+    <string name="ao_now_event_power_disconnected">Charger disconnected</string>
+    <!-- Log entry. %1$s is the device's name, such as a Bluetooth headphone name. -->
+    <string name="ao_now_event_accessory_connected">Audio device connected: %1$s</string>
+    <!-- Log entry. %1$s is the device's name. -->
+    <string name="ao_now_event_accessory_disconnected">Audio device disconnected: %1$s</string>
+</resources>

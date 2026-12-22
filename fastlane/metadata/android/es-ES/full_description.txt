@@ -1,0 +1,15 @@
+Cada app que instalas puede saber muchísimo de tu teléfono sin pedirte nada: su modelo y sus ajustes, tu idioma y tu zona horaria, el nivel de batería, tu red, los dispositivos de tu Wi-Fi y mucho más. Glimpse lee estos datos con las mismas API públicas de Android que puede usar cualquier app, te muestra lo que revelan y te explica cómo pueden sumarse hasta formar una huella que permite reconocer tu teléfono.
+
+Glimpse ordena lo que encuentra en tres grupos:
+
+* Pasivo: lo que cualquier app puede ver sin preguntar, como los detalles del dispositivo, el ID de publicidad, la batería, el almacenamiento, la pantalla, las fuentes, los sensores, la red y el operador, los certificados instalados, los perfiles de trabajo y eventos en directo como llamadas, el uso de la cámara y del micrófono, y los desbloqueos.
+* Requiere permiso: lo que una app sabe en cuanto le das un permiso, como la ubicación, los dispositivos Bluetooth, los contactos, las fotos, el calendario, tu cuenta de Google y el tiempo de pantalla.
+* Avanzado: técnicas que van más allá de simples llamadas a la API, como detectar qué apps tienes instaladas y qué permisos tienen, el fingerprinting de WebView, reconocer una reinstalación y encontrar dispositivos en tu red local.
+
+La pantalla de aspectos destacados resume los datos con palabras sencillas, y cada dato explica por qué importa. Cada categoría termina con un consejo sobre lo que puedes hacer.
+
+Glimpse no envía tus datos a ningún sitio. No tiene anuncios, rastreadores ni herramientas de análisis, y solo usa la red para comunicarse con los dispositivos de tu propia Wi-Fi. Si tienes activada la copia de seguridad de Android, esta incluye las fechas en que se instaló Glimpse. La app las usa para mostrar cómo se puede reconocer una reinstalación.
+
+Disponible en español, inglés, alemán, francés e italiano.
+
+Glimpse es una adaptación para Android de Loupe, una app para iOS de Mysk. Su código lo escribió Claude, un modelo de IA creado por Anthropic.

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Network ===== -->
+
+    <string name="net_network_transport_name">Verbindung</string>
+    <string name="net_network_transport_why">Wie du gerade verbunden bist.</string>
+    <string name="net_network_transport_cellular_value">Mobile Daten</string>
+    <string name="net_network_transport_offline_value">Offline</string>
+    <string name="net_network_vpn_name">VPN aktiv</string>
+    <string name="net_network_vpn_why">Apps können sehen, wann ein VPN aktiv ist, auch wenn sie nicht sehen, wohin es führt. Nur eine Minderheit nutzt ein VPN.</string>
+    <string name="net_network_interface_name">Name der Schnittstelle</string>
+    <string name="net_network_interface_why">Der Name, den der Kernel der aktiven Verbindung gibt. Namen wie tun0 deuten auf ein VPN hin.</string>
+    <string name="net_network_addresses_name">IP-Adressen</string>
+    <string name="net_network_addresses_why">Deine Adressen in diesem Netzwerk. Manche IPv6-Adressen bleiben tagelang gleich.</string>
+    <string name="net_network_dns_name">DNS-Server</string>
+    <string name="net_network_dns_why">Die Server, die Websitenamen für dich nachschlagen. Ein eigener DNS-Server fällt auf.</string>
+    <string name="net_network_private_dns_name">Privates DNS</string>
+    <string name="net_network_private_dns_why">Ein eigener sicherer DNS-Anbieter, falls du einen festgelegt hast. Das machen nur wenige.</string>
+    <string name="net_network_private_dns_auto_value">Automatisch</string>
+    <string name="net_network_domains_name">Suchdomains</string>
+    <string name="net_network_domains_why">Domains, die dein Netzwerk an kurze Namen anhängt. Büro- und Schulnetzwerke legen oft eine fest.</string>
+    <string name="net_network_proxy_name">HTTP-Proxy</string>
+    <string name="net_network_proxy_why">Ein für dieses Netzwerk festgelegter Proxy, falls vorhanden.</string>
+    <string name="net_network_proxy_none_value">Keiner</string>
+    <string name="net_network_mtu_name">Paketgröße (MTU)</string>
+    <string name="net_network_mtu_why">Das größte Paket, das die Verbindung überträgt. VPNs und manche Mobilfunkanbieter verwenden ungewöhnliche Werte.</string>
+    <string name="net_network_bandwidth_name">Geschätzte Geschwindigkeit</string>
+    <string name="net_network_bandwidth_why">Die eigene Schätzung von Android für deine Verbindungsgeschwindigkeit.</string>
+    <string name="net_network_bandwidth_down_label">Download</string>
+    <string name="net_network_bandwidth_up_label">Upload</string>
+    <string name="net_network_data_name">Datennutzung</string>
+    <string name="net_network_data_why">Ob diese Verbindung kostenpflichtig ist und ob der Datensparmodus aktiviert ist.</string>
+    <string name="net_network_data_metered_label">Kostenpflichtig</string>
+    <string name="net_network_data_saver_label">Datensparmodus</string>
+    <string name="net_network_data_saver_exempt_value">An, diese App ausgenommen</string>
+    <string name="net_network_wifi_name">WLAN-Verbindung</string>
+    <string name="net_network_wifi_why">Details deiner WLAN-Verbindung, lesbar ohne Standortzugriff. Nur der Netzwerkname ist verborgen.</string>
+    <string name="net_network_wifi_band_label">Band</string>
+    <string name="net_network_wifi_frequency_label">Frequenz</string>
+    <string name="net_network_wifi_signal_label">Signal</string>
+    <string name="net_network_wifi_link_speed_label">Verbindungsgeschwindigkeit</string>
+    <string name="net_network_wifi_standard_label">Standard</string>
+    <string name="net_network_wifi_network_name_label">Netzwerkname</string>
+    <string name="net_network_wifi_hardware_name">WLAN-Hardware</string>
+    <string name="net_network_wifi_hardware_why">Welche WLAN-Bänder und -Generationen der Chip unterstützt.</string>
+    <string name="net_network_interfaces_name">Netzwerkschnittstellen</string>
+    <string name="net_network_interfaces_why">Jede aktive Schnittstelle, die der Kernel meldet. Namen wie tun0 oder rmnet deuten auf VPNs und Modemchips hin.</string>
+
+    <!-- ===== Carrier ===== -->
+
+    <string name="net_carrier_none_name">Mobilfunk</string>
+    <string name="net_carrier_none_why">Dieses %1$s hat kein Mobilfunkmodul.</string>
+    <string name="net_carrier_phone_type_name">Funktyp</string>
+    <string name="net_carrier_phone_type_why">Der Mobilfunkstandard, den das Funkmodul verwendet.</string>
+    <string name="net_carrier_phone_type_none_value">Keiner</string>
+    <string name="net_carrier_network_name">Netzbetreiber</string>
+    <string name="net_carrier_network_why">Der Mobilfunkanbieter, mit dem dein %1$s gerade verbunden ist. Keine Berechtigung nötig.</string>
+    <string name="net_carrier_network_country_name">Land des Netzes</string>
+    <string name="net_carrier_network_country_why">Das Land des Netzes, in dem du gerade bist.</string>
+    <string name="net_carrier_sim_name">SIM-Anbieter</string>
+    <string name="net_carrier_sim_why">Der Anbieter, der deine SIM ausgegeben hat. Weicht er vom Netz ab, bist du im Roaming oder bei einer Discount-Marke.</string>
+    <string name="net_carrier_sim_country_name">SIM-Land</string>
+    <string name="net_carrier_sim_country_why">Das Land, aus dem deine SIM stammt. Es verrät oft dein Heimatland, auch wenn du verreist bist.</string>
+    <string name="net_carrier_carrier_id_name">Anbieter-ID</string>
+    <string name="net_carrier_carrier_id_why">Die eigene ID von Android für deinen Mobilfunkanbieter. Sie unterscheidet auch Discount-Marken von ihrem Mutternetz.</string>
+    <string name="net_carrier_sim_state_name">SIM-Status</string>
+    <string name="net_carrier_sim_state_why">Ob eine SIM eingelegt und bereit ist.</string>
+    <string name="net_carrier_sim_state_ready_value">Bereit</string>
+    <string name="net_carrier_sim_state_absent_value">Keine SIM</string>
+    <string name="net_carrier_sim_state_pin_value">Gesperrt (PIN)</string>
+    <string name="net_carrier_sim_state_puk_value">Gesperrt (PUK)</string>
+    <string name="net_carrier_sim_state_network_locked_value">Simlock aktiv</string>
+    <string name="net_carrier_roaming_name">Roaming</string>
+    <string name="net_carrier_roaming_why">Ob du gerade in einem fremden Netz bist. Das deutet darauf hin, dass du verreist bist.</string>
+    <string name="net_carrier_slots_name">SIM-Steckplätze</string>
+    <string name="net_carrier_slots_why">Wie viele SIMs das %1$s gleichzeitig nutzen kann.</string>
+    <string name="net_carrier_esim_name">eSIM-Unterstützung</string>
+    <string name="net_carrier_esim_why">Ob dieses %1$s eine herunterladbare SIM aufnehmen kann.</string>
+    <string name="net_carrier_capabilities_name">Funktionen</string>
+    <string name="net_carrier_capabilities_why">Wofür das Funkmodul eingerichtet ist.</string>
+    <string name="net_carrier_capabilities_voice_label">Sprachanrufe</string>
+    <string name="net_carrier_capabilities_privileges_label">Anbieterberechtigungen für diese App</string>
+
+    <!-- ===== Local network ===== -->
+
+    <string name="net_localnet_total_name">Gefundene Geräte und Dienste</string>
+    <string name="net_localnet_total_why">Gefunden, indem ein paar Sekunden lang im Netzwerk gefragt wird, wer da ist, genau wie es die Fernbedienungs-App für deinen Fernseher macht. Unter Android können Apps das ohne Anfrage tun.</string>
+    <string name="net_localnet_none_name">Ergebnis</string>
+    <string name="net_localnet_none_why">Manche Netzwerke blockieren die Suche, und über mobile Daten gibt es nichts zu finden.</string>
+    <string name="net_localnet_none_value">Nichts hat geantwortet. Versuch es noch einmal in deinem WLAN zu Hause.</string>
+    <string name="net_localnet_upnp_router_name">Dein Router: %1$s</string>
+    <string name="net_localnet_upnp_why">Dieses Gerät hat auf eine UPnP-Suche geantwortet und sich selbst beschrieben. Namen, Modelle und Seriennummern kommen direkt vom Gerät, und jede App in deinem WLAN kann danach fragen.</string>
+    <string name="net_localnet_upnp_type_label">Typ</string>
+    <string name="net_localnet_upnp_maker_label">Hersteller</string>
+    <string name="net_localnet_upnp_model_label">Modell</string>
+    <string name="net_localnet_upnp_serial_label">Seriennummer</string>
+    <string name="net_localnet_upnp_software_label">Software</string>
+    <string name="net_localnet_upnp_address_label">Adresse</string>
+    <string name="net_localnet_upnp_type_router_value">Router</string>
+    <string name="net_localnet_upnp_type_renderer_value">Mediaplayer, etwa ein Fernseher oder Lautsprecher</string>
+    <string name="net_localnet_upnp_type_server_value">Medienserver, etwa ein NAS oder Computer</string>
+    <string name="net_localnet_upnp_type_dial_value">Cast-Empfänger</string>
+    <string name="net_localnet_upnp_type_sonos_value">Sonos-Lautsprecher</string>
+    <string name="net_localnet_upnp_type_wfa_value">WLAN-Router oder -Repeater</string>
+    <string name="net_localnet_upnp_type_basic_value">Gerät</string>
+    <string name="net_localnet_svc_why">Angekündigt als %1$s. Namen enthalten oft einen Raum oder eine Person, etwa „Wohnzimmer-TV“ oder „Annas Laptop“.</string>
+    <string name="net_localnet_svc_googlecast_name">Chromecast und Google TV</string>
+    <string name="net_localnet_svc_raop_name">AirPlay-Lautsprecher</string>
+    <string name="net_localnet_svc_companion_name">Apple-Geräte</string>
+    <string name="net_localnet_svc_hap_name">HomeKit-Zubehör</string>
+    <string name="net_localnet_svc_matter_name">Matter-Smart-Home</string>
+    <string name="net_localnet_svc_ipp_name">Drucker</string>
+    <string name="net_localnet_svc_smb_name">Dateifreigaben</string>
+    <string name="net_localnet_svc_workstation_name">Computer</string>
+    <string name="net_localnet_svc_ssh_name">SSH-Server</string>
+    <string name="net_localnet_svc_http_name">Weboberflächen</string>
+    <string name="net_localnet_blocked_name">Suche</string>
+    <string name="net_localnet_blocked_why">Android hat jede Suche verweigert.</string>
+    <string name="net_localnet_blocked_value">Auf diesem Gerät blockiert</string>
+</resources>

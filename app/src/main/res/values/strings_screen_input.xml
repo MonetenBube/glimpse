@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen and input categories: display, audio, accessibility, language and region, and clipboard. Each signal has a name (_name), the reason it matters (_why), entry labels (_label), and readable values (_value). -->
+<resources>
+
+    <!-- ===== Display ===== -->
+
+    <!-- Signal name: the screen's physical resolution in pixels -->
+    <string name="scr_display_resolution_name">Native resolution</string>
+    <string name="scr_display_resolution_why">The panel\'s physical pixel grid.</string>
+    <!-- Signal name: screen pixel density -->
+    <string name="scr_display_density_name">Pixel density</string>
+    <string name="scr_display_density_why">The density bucket and the exact dots per inch, which are measured for each panel model.</string>
+    <!-- Entry label: Android's density bucket in dpi -->
+    <string name="scr_display_density_density_label">Density</string>
+    <!-- Entry label: Android's display scale factor -->
+    <string name="scr_display_density_scale_label">Scale</string>
+    <!-- Entry label: exact horizontal dots per inch -->
+    <string name="scr_display_density_exact_x_label">Exact horizontal</string>
+    <!-- Entry label: exact vertical dots per inch -->
+    <string name="scr_display_density_exact_y_label">Exact vertical</string>
+    <!-- Signal name: screen diagonal size -->
+    <string name="scr_display_size_name">Screen size</string>
+    <string name="scr_display_size_why">The diagonal, worked out from pixels and exact density.</string>
+    <!-- Signal name: screen refresh rate -->
+    <string name="scr_display_refresh_name">Refresh rate</string>
+    <string name="scr_display_refresh_why">How many times a second the screen redraws right now.</string>
+    <!-- Signal name: resolutions and refresh rates the screen supports -->
+    <string name="scr_display_modes_name">Display modes</string>
+    <string name="scr_display_modes_why">Every resolution and refresh rate the panel supports.</string>
+    <!-- Signal name: supported HDR (high dynamic range) video formats -->
+    <string name="scr_display_hdr_name">HDR formats</string>
+    <string name="scr_display_hdr_why">The high-dynamic-range video formats the screen can show.</string>
+    <!-- An HDR format without a known name. %1$d is Android's numeric code for the format. -->
+    <string name="scr_display_hdr_other_value">Type %1$d</string>
+    <!-- Signal name: color capabilities of the screen -->
+    <string name="scr_display_color_name">Color</string>
+    <string name="scr_display_color_why">Whether the screen shows a wide range of colors and bright highlights.</string>
+    <!-- Entry label: whether the screen supports a wide color gamut -->
+    <string name="scr_display_color_wide_label">Wide color</string>
+    <!-- Entry label: the screen's preferred color space, such as Display P3 -->
+    <string name="scr_display_color_space_label">Preferred color space</string>
+    <!-- Signal name: the camera hole or notch in the screen -->
+    <string name="scr_display_cutout_name">Camera cutout</string>
+    <string name="scr_display_cutout_why">The size and position of the camera hole or notch, in pixels.</string>
+    <!-- Entry label: the camera cutout -->
+    <string name="scr_display_cutout_cutout_label">Cutout</string>
+    <!-- Cutout value when the screen has no camera cutout -->
+    <string name="scr_display_cutout_none_value">None</string>
+    <!-- Entry label: space kept free at the top of the screen for the cutout -->
+    <string name="scr_display_cutout_top_label">Top inset</string>
+    <!-- Entry label: space kept free at the bottom of the screen for the cutout -->
+    <string name="scr_display_cutout_bottom_label">Bottom inset</string>
+    <!-- Entry label: space kept free at the left of the screen for the cutout -->
+    <string name="scr_display_cutout_left_label">Left inset</string>
+    <!-- Entry label: space kept free at the right of the screen for the cutout -->
+    <string name="scr_display_cutout_right_label">Right inset</string>
+    <!-- Entry label: outline of the cutout as a rectangle -->
+    <string name="scr_display_cutout_shape_label">Shape</string>
+    <!-- Signal name: radius of the rounded screen corners -->
+    <string name="scr_display_corners_name">Rounded corners</string>
+    <string name="scr_display_corners_why">The radius of each screen corner, in pixels.</string>
+    <!-- Entry label: the top screen corners -->
+    <string name="scr_display_corners_top_label">Top</string>
+    <!-- Entry label: the bottom screen corners -->
+    <string name="scr_display_corners_bottom_label">Bottom</string>
+    <!-- Signal name: the screen area apps can draw in -->
+    <string name="scr_display_window_name">App area</string>
+    <string name="scr_display_window_why">The space apps get to draw in, in density-independent pixels.</string>
+    <!-- Entry label: width of the app area -->
+    <string name="scr_display_window_width_label">Width</string>
+    <!-- Entry label: height of the app area -->
+    <string name="scr_display_window_height_label">Height</string>
+    <!-- Entry label: the smaller of width and height of the app area -->
+    <string name="scr_display_window_smallest_label">Smallest</string>
+    <!-- Signal name: Android's name for the built-in screen -->
+    <string name="scr_display_name_name">Display name</string>
+    <string name="scr_display_name_why">What Android calls the built-in screen.</string>
+
+    <!-- ===== Audio ===== -->
+
+    <!-- Audio device type: the speaker you hold to your ear during calls -->
+    <string name="scr_audio_type_earpiece_label">Earpiece</string>
+    <!-- Audio device type: the built-in loudspeaker -->
+    <string name="scr_audio_type_speaker_label">Speaker</string>
+    <!-- Audio device type: wired headset with a microphone -->
+    <string name="scr_audio_type_wired_headset_label">Wired headset</string>
+    <!-- Audio device type: wired headphones without a microphone -->
+    <string name="scr_audio_type_wired_headphones_label">Wired headphones</string>
+    <!-- Audio device type: Bluetooth device used for phone calls -->
+    <string name="scr_audio_type_bt_calls_label">Bluetooth (calls)</string>
+    <!-- Audio device type: USB audio device -->
+    <string name="scr_audio_type_usb_device_label">USB device</string>
+    <!-- Audio device type: USB audio accessory -->
+    <string name="scr_audio_type_usb_accessory_label">USB accessory</string>
+    <!-- Audio device type: a dock the device sits in -->
+    <string name="scr_audio_type_dock_label">Dock</string>
+    <!-- Audio device type: built-in microphone -->
+    <string name="scr_audio_type_mic_label">Microphone</string>
+    <!-- Audio device type: FM radio tuner -->
+    <string name="scr_audio_type_fm_label">FM radio</string>
+    <!-- Audio device type: the phone network (call audio) -->
+    <string name="scr_audio_type_telephony_label">Telephony</string>
+    <!-- Audio device type: USB headset -->
+    <string name="scr_audio_type_usb_headset_label">USB headset</string>
+    <!-- Audio device type: hearing aid -->
+    <string name="scr_audio_type_hearing_aid_label">Hearing aid</string>
+    <!-- Audio device type: the loudspeaker in a mode that limits volume to protect hearing -->
+    <string name="scr_audio_type_speaker_safe_label">Speaker (safe)</string>
+    <!-- Audio device type: Android's internal audio capture route (technical term) -->
+    <string name="scr_audio_type_remote_submix_label">Remote submix</string>
+    <!-- Audio device type: Bluetooth Low Energy headset -->
+    <string name="scr_audio_type_ble_headset_label">Bluetooth LE headset</string>
+    <!-- Audio device type: Bluetooth Low Energy speaker -->
+    <string name="scr_audio_type_ble_speaker_label">Bluetooth LE speaker</string>
+    <!-- Audio device type: Bluetooth Low Energy broadcast -->
+    <string name="scr_audio_type_ble_broadcast_label">Bluetooth LE broadcast</string>
+    <!-- An audio device type without a known name. %1$d is Android's numeric code for the type. -->
+    <string name="scr_audio_type_other_label">Type %1$d</string>
+    <!-- Signal name: connected audio outputs -->
+    <string name="scr_audio_outputs_name">Audio outputs</string>
+    <string name="scr_audio_outputs_why">Every connected output, with its name. Bluetooth headphones are often named after their owner.</string>
+    <!-- Signal name: connected audio inputs -->
+    <string name="scr_audio_inputs_name">Audio inputs</string>
+    <string name="scr_audio_inputs_why">Every connected input, with its name.</string>
+    <!-- Signal name: volume level for each kind of sound -->
+    <string name="scr_audio_volumes_name">Volume levels</string>
+    <string name="scr_audio_volumes_why">Your volume for each kind of sound. The exact combination drifts slowly and differs from person to person.</string>
+    <!-- Entry label: media volume -->
+    <string name="scr_audio_volumes_media_label">Media</string>
+    <!-- Entry label: ringtone volume -->
+    <string name="scr_audio_volumes_ring_label">Ring</string>
+    <!-- Entry label: notification volume -->
+    <string name="scr_audio_volumes_notifications_label">Notifications</string>
+    <!-- Entry label: alarm volume -->
+    <string name="scr_audio_volumes_alarm_label">Alarm</string>
+    <!-- Entry label: call volume -->
+    <string name="scr_audio_volumes_calls_label">Calls</string>
+    <!-- Entry label: system sounds volume -->
+    <string name="scr_audio_volumes_system_label">System</string>
+    <!-- Signal name: ringer mode (sound, vibrate, or silent) -->
+    <string name="scr_audio_ringer_name">Ringer mode</string>
+    <string name="scr_audio_ringer_why">Sound, vibrate, or silent.</string>
+    <!-- Ringer mode value: rings with sound -->
+    <string name="scr_audio_ringer_sound_value">Sound</string>
+    <!-- Ringer mode value: vibrates only -->
+    <string name="scr_audio_ringer_vibrate_value">Vibrate</string>
+    <!-- Ringer mode value: silent -->
+    <string name="scr_audio_ringer_silent_value">Silent</string>
+    <!-- Signal name: whether audio is playing -->
+    <string name="scr_audio_playing_name">Audio playing</string>
+    <string name="scr_audio_playing_why">Whether another app is playing sound right now.</string>
+    <!-- Signal name: technical audio settings of the device -->
+    <string name="scr_audio_engine_name">Audio engine</string>
+    <string name="scr_audio_engine_why">The native sample rate and buffer size. They vary by chip and audio driver.</string>
+    <!-- Entry label: audio sample rate -->
+    <string name="scr_audio_engine_sample_rate_label">Sample rate</string>
+    <!-- Entry label: audio buffer size -->
+    <string name="scr_audio_engine_buffer_label">Buffer</string>
+    <!-- Audio buffer size. %1$d is the number of audio frames (samples) per buffer. -->
+    <plurals name="scr_audio_engine_buffer_value">
+        <item quantity="one">%1$d frame</item>
+        <item quantity="other">%1$d frames</item>
+    </plurals>
+    <!-- Signal name: the device's microphones -->
+    <string name="scr_audio_mics_name">Microphones</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="scr_audio_mics_why">How many microphones your %1$s has and where they sit on the body.</string>
+    <!-- Microphone position. %1$s is the microphone's technical address. -->
+    <string name="scr_audio_mics_main_body_value">main body, %1$s</string>
+    <!-- Microphone position on a part that moves, like a slider or hinge. %1$s is the microphone's technical address. -->
+    <string name="scr_audio_mics_movable_value">movable part, %1$s</string>
+    <!-- Microphone position on an accessory. %1$s is the microphone's technical address. -->
+    <string name="scr_audio_mics_accessory_value">accessory, %1$s</string>
+    <!-- Microphone position not reported. %1$s is the microphone's technical address. -->
+    <string name="scr_audio_mics_unknown_value">unknown spot, %1$s</string>
+    <!-- Signal name: spatial (surround) audio support -->
+    <string name="scr_audio_spatial_name">Spatial audio</string>
+    <string name="scr_audio_spatial_why">Whether surround-style audio is available and switched on.</string>
+    <!-- Entry label: whether spatial audio is available -->
+    <string name="scr_audio_spatial_available_label">Available</string>
+    <!-- Entry label: whether head tracking is available -->
+    <string name="scr_audio_spatial_head_tracking_label">Head tracking</string>
+    <!-- Signal name: audio features declared by the manufacturer -->
+    <string name="scr_audio_pro_name">Audio features</string>
+    <string name="scr_audio_pro_why">Low-latency and pro audio support, declared by the manufacturer.</string>
+    <!-- Entry label: low-latency audio support -->
+    <string name="scr_audio_pro_low_latency_label">Low latency</string>
+    <!-- Entry label: professional audio support -->
+    <string name="scr_audio_pro_pro_label">Pro audio</string>
+    <!-- Signal name: the vibration motor -->
+    <string name="scr_audio_vibrator_name">Vibration motor</string>
+    <string name="scr_audio_vibrator_why">Whether there\'s a vibration motor and whether it can vary its strength.</string>
+    <!-- Vibration motor value: there is none -->
+    <string name="scr_audio_vibrator_none_value">None</string>
+    <!-- Vibration motor value: present and can vary its strength -->
+    <string name="scr_audio_vibrator_amplitude_value">Present, with strength control</string>
+    <!-- Vibration motor value: present -->
+    <string name="scr_audio_vibrator_present_value">Present</string>
+
+    <!-- ===== Accessibility ===== -->
+
+    <!-- Value shown when Android does not let the app read an accessibility setting -->
+    <string name="scr_a11y_hidden_value">Hidden by Android</string>
+    <!-- Signal name: system font size setting -->
+    <string name="scr_a11y_font_scale_name">Font size</string>
+    <string name="scr_a11y_font_scale_why">Your text size setting. Anything other than the default narrows the pool of people with your setup.</string>
+    <!-- Signal name: system display size (zoom) setting -->
+    <string name="scr_a11y_display_size_name">Display size</string>
+    <string name="scr_a11y_display_size_why">Your display zoom, read by comparing the current density to the factory default.</string>
+    <!-- %1$d is the display zoom in percent, %2$d is the current screen density in dpi, %3$d is the factory default density in dpi. %% is a literal percent sign. -->
+    <string name="scr_a11y_display_size_value">%1$d%% (%2$d dpi, default %3$d dpi)</string>
+    <!-- Signal name: system bold text setting -->
+    <string name="scr_a11y_bold_name">Bold text</string>
+    <string name="scr_a11y_bold_why">Whether you\'ve asked for heavier text everywhere.</string>
+    <!-- Signal name: whether any accessibility service is running -->
+    <string name="scr_a11y_enabled_name">Accessibility services running</string>
+    <string name="scr_a11y_enabled_why">Whether any accessibility service is active.</string>
+    <!-- Signal name: touch exploration mode used by screen readers -->
+    <string name="scr_a11y_touch_name">Screen reader touch mode</string>
+    <string name="scr_a11y_touch_why">Turned on by screen readers like TalkBack.</string>
+    <!-- Signal name: list of enabled accessibility services -->
+    <string name="scr_a11y_services_name">Enabled accessibility services</string>
+    <string name="scr_a11y_services_why">Each one is an app with deep access to your screen. The list often names password managers, automation tools, and screen readers.</string>
+    <!-- Signal name: accessibility settings for vision -->
+    <string name="scr_a11y_vision_name">Vision settings</string>
+    <string name="scr_a11y_vision_why">Settings that change how the screen looks. Each one is used by a small share of people.</string>
+    <!-- Entry label: Android high contrast text setting -->
+    <string name="scr_a11y_vision_high_contrast_label">High contrast text</string>
+    <!-- Entry label: Android color inversion setting -->
+    <string name="scr_a11y_vision_inversion_label">Color inversion</string>
+    <!-- Entry label: Android color correction setting -->
+    <string name="scr_a11y_vision_correction_label">Color correction</string>
+    <!-- Entry label: Android magnification setting -->
+    <string name="scr_a11y_vision_magnification_label">Magnification</string>
+    <!-- Entry label: Android Extra dim setting -->
+    <string name="scr_a11y_vision_extra_dim_label">Extra dim</string>
+    <!-- Signal name: animation speed settings -->
+    <string name="scr_a11y_animations_name">Animation speed</string>
+    <string name="scr_a11y_animations_why">Turning animations off is an accessibility choice. Custom speeds are a developer habit.</string>
+    <!-- Entry label: Android animator duration scale (developer option) -->
+    <string name="scr_a11y_animations_animator_label">Animator</string>
+    <!-- Entry label: Android transition animation scale (developer option) -->
+    <string name="scr_a11y_animations_transitions_label">Transitions</string>
+    <!-- Entry label: Android window animation scale (developer option) -->
+    <string name="scr_a11y_animations_windows_label">Windows</string>
+    <!-- Signal name: caption (subtitle) settings -->
+    <string name="scr_a11y_captions_name">Captions</string>
+    <string name="scr_a11y_captions_why">Whether you\'ve turned on captions, with their size and language.</string>
+    <!-- Entry label: caption text size -->
+    <string name="scr_a11y_captions_size_label">Size</string>
+    <!-- Entry label: caption language -->
+    <string name="scr_a11y_captions_language_label">Language</string>
+    <!-- Signal name: the Android accessibility setting for how long temporary messages stay on screen -->
+    <string name="scr_a11y_timeout_name">Time to take action</string>
+    <string name="scr_a11y_timeout_why">How long you\'ve asked Android to keep temporary messages on screen.</string>
+    <!-- Time to take action value: the default setting -->
+    <string name="scr_a11y_timeout_default_value">Default</string>
+    <!-- Signal name: audio description setting for videos -->
+    <string name="scr_a11y_audio_description_name">Audio description</string>
+    <string name="scr_a11y_audio_description_why">Whether you\'ve asked for spoken descriptions in videos.</string>
+
+    <!-- ===== Language and region ===== -->
+
+    <!-- Signal name: the device locale (language and region code) -->
+    <string name="scr_locale_locale_name">Locale</string>
+    <string name="scr_locale_locale_why">Your language and region combined, including any regional preferences you\'ve changed.</string>
+    <!-- Signal name: the user's preferred languages -->
+    <string name="scr_locale_languages_name">Preferred languages</string>
+    <string name="scr_locale_languages_why">Your ordered list of languages. Multilingual lists are uncommon and very telling.</string>
+    <!-- Signal name: the region setting -->
+    <string name="scr_locale_region_name">Region</string>
+    <string name="scr_locale_region_why">Your region setting. A VPN does not change this.</string>
+    <!-- Signal name: time zone -->
+    <string name="scr_locale_timezone_name">Time zone</string>
+    <string name="scr_locale_timezone_why">Your time zone and its offset. A VPN does not change this either.</string>
+    <!-- Entry label: time zone identifier, such as Europe/Berlin -->
+    <string name="scr_locale_timezone_id_label">ID</string>
+    <!-- Entry label: time zone name -->
+    <string name="scr_locale_timezone_name_label">Name</string>
+    <!-- Entry label: time zone offset from UTC -->
+    <string name="scr_locale_timezone_offset_label">Offset</string>
+    <!-- Entry label: whether the time zone uses daylight saving time -->
+    <string name="scr_locale_timezone_dst_label">Daylight saving</string>
+    <!-- Signal name: 12-hour or 24-hour clock -->
+    <string name="scr_locale_clock_name">Clock format</string>
+    <string name="scr_locale_clock_why">Your preferred time format.</string>
+    <!-- Clock format value: 24-hour clock -->
+    <string name="scr_locale_clock_24h_value">24-hour</string>
+    <!-- Clock format value: 12-hour clock -->
+    <string name="scr_locale_clock_12h_value">12-hour</string>
+    <!-- Signal name: first day of the week -->
+    <string name="scr_locale_first_day_name">First day of week</string>
+    <string name="scr_locale_first_day_why">Your first day of the week. It may differ from your region\'s default.</string>
+    <!-- Signal name: regional preference settings (units, calendar) -->
+    <string name="scr_locale_regional_name">Regional preferences</string>
+    <string name="scr_locale_regional_why">Units and calendar settings. Since Android 14 you can change them away from your region\'s defaults.</string>
+    <!-- Entry label: temperature unit -->
+    <string name="scr_locale_regional_temperature_label">Temperature</string>
+    <!-- Entry label: hour cycle (12 or 24 hours) -->
+    <string name="scr_locale_regional_hour_cycle_label">Hour cycle</string>
+    <!-- Entry label: first day of the week -->
+    <string name="scr_locale_regional_first_day_label">First day</string>
+    <!-- Entry label: calendar type, such as Gregorian -->
+    <string name="scr_locale_regional_calendar_label">Calendar</string>
+    <!-- Entry label: measurement system -->
+    <string name="scr_locale_regional_measurement_label">Measurement</string>
+    <!-- Measurement system value: US customary units (miles, pounds) -->
+    <string name="scr_locale_regional_measurement_us_value">US</string>
+    <!-- Measurement system value: metric units -->
+    <string name="scr_locale_regional_measurement_metric_value">Metric</string>
+    <!-- Measurement system value: UK mix of metric and imperial units -->
+    <string name="scr_locale_regional_measurement_uk_value">UK</string>
+    <!-- Signal name: currency -->
+    <string name="scr_locale_currency_name">Currency</string>
+    <string name="scr_locale_currency_why">The currency your region uses.</string>
+    <!-- Signal name: date, time, and number formats -->
+    <string name="scr_locale_formats_name">Formats</string>
+    <string name="scr_locale_formats_why">How your dates, times, and numbers are written.</string>
+    <!-- Entry label: short date format -->
+    <string name="scr_locale_formats_date_label">Date</string>
+    <!-- Entry label: long date format -->
+    <string name="scr_locale_formats_long_date_label">Long date</string>
+    <!-- Entry label: time format -->
+    <string name="scr_locale_formats_time_label">Time</string>
+    <!-- Entry label: number format -->
+    <string name="scr_locale_formats_number_label">Number</string>
+    <!-- Signal name: languages enabled on the keyboards -->
+    <string name="scr_locale_keyboard_languages_name">Keyboard languages</string>
+    <string name="scr_locale_keyboard_languages_why">Languages enabled across your keyboards, in order.</string>
+    <!-- Signal name: enabled keyboard apps -->
+    <string name="scr_locale_keyboards_name">Keyboards</string>
+    <string name="scr_locale_keyboards_why">The keyboard apps you have turned on.</string>
+
+    <!-- ===== Clipboard ===== -->
+
+    <!-- Signal name: whether something is on the clipboard -->
+    <string name="scr_clipboard_has_name">Something is copied</string>
+    <string name="scr_clipboard_has_why">Whether there\'s anything on your clipboard right now.</string>
+    <!-- Signal name: details about what is on the clipboard -->
+    <string name="scr_clipboard_access_name">Clipboard details</string>
+    <string name="scr_clipboard_access_why">Android only shares clipboard details with the app you\'re using. Open this screen again to read them.</string>
+    <string name="scr_clipboard_access_value">Not available right now</string>
+    <!-- Signal name: when something was last copied -->
+    <string name="scr_clipboard_copied_at_name">Last copied</string>
+    <string name="scr_clipboard_copied_at_why">When you last copied or cut something. The app in front can read this time without seeing the content.</string>
+    <!-- Signal name: kinds of data on the clipboard -->
+    <string name="scr_clipboard_types_name">Content types</string>
+    <string name="scr_clipboard_types_why">The kind of data on the clipboard, such as plain text, a link, or an image.</string>
+    <!-- Signal name: the label attached to the copied content -->
+    <string name="scr_clipboard_label_name">Clip label</string>
+    <string name="scr_clipboard_label_why">A label the copying app attached. It sometimes names the app or the kind of content.</string>
+    <!-- Signal name: whether the copied content is marked as sensitive, such as a password -->
+    <string name="scr_clipboard_sensitive_name">Marked as sensitive</string>
+    <string name="scr_clipboard_sensitive_why">Password managers mark copied passwords as sensitive. The flag alone tells an app what kind of thing you just copied.</string>
+    <!-- Signal name: whether the copied text has formatting -->
+    <string name="scr_clipboard_styled_name">Formatted text</string>
+    <string name="scr_clipboard_styled_why">Whether the copied text carries formatting, which hints at where it came from.</string>
+    <!-- Signal name: what kind of text Android recognized on the clipboard -->
+    <string name="scr_clipboard_classified_name">What the text looks like</string>
+    <string name="scr_clipboard_classified_why">Android checks copied text and labels it as a link, a phone number, an address, and so on. Apps can read those labels without reading the text.</string>
+    <!-- Entry label: status of Android's check of the copied text -->
+    <string name="scr_clipboard_classified_status_label">Status</string>
+    <!-- Status value: Android has not checked the copied text yet -->
+    <string name="scr_clipboard_classified_none_value">Not classified</string>
+    <!-- Entry label: the copied text looks like a web link -->
+    <string name="scr_clipboard_classified_link_label">Link</string>
+    <!-- Entry label: the copied text looks like an email address -->
+    <string name="scr_clipboard_classified_email_label">Email address</string>
+    <!-- Entry label: the copied text looks like a phone number -->
+    <string name="scr_clipboard_classified_phone_label">Phone number</string>
+    <!-- Entry label: the copied text looks like a postal address -->
+    <string name="scr_clipboard_classified_address_label">Postal address</string>
+    <!-- Entry label: the copied text looks like a date or time -->
+    <string name="scr_clipboard_classified_datetime_label">Date or time</string>
+    <!-- Entry label: the copied text looks like a flight number -->
+    <string name="scr_clipboard_classified_flight_label">Flight number</string>
+    <!-- Entry label: result of Android's check of the copied text -->
+    <string name="scr_clipboard_classified_result_label">Result</string>
+    <!-- Result value: Android recognized nothing in the copied text -->
+    <string name="scr_clipboard_classified_nothing_value">Nothing recognized</string>
+</resources>

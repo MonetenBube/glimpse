@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========== Shared actions ========== -->
+
+    <string name="ui_action_back">Zurück</string>
+    <string name="ui_action_done">Fertig</string>
+    <string name="ui_action_refresh">Aktualisieren</string>
+    <string name="ui_action_export_report">Bericht exportieren</string>
+
+    <!-- ========== Home screen ========== -->
+
+    <string name="ui_home_intro_title">Was deine Apps sehen können</string>
+    <string name="ui_home_intro_body">Jeder Abschnitt unten liest eine öffentliche Android-API aus, die jede App unbemerkt aufrufen kann. Tippe auf eine Kategorie, um zu sehen, was dein %1$s preisgibt und wie sich diese Werte zu einem Fingerabdruck zusammenfügen.</string>
+    <string name="ui_home_intro_button">Highlights ansehen</string>
+
+    <!-- ========== Category list rows ========== -->
+
+    <string name="ui_row_needs_permission">Erlaubnis erforderlich</string>
+    <string name="ui_row_not_collected">Nicht erfasst</string>
+    <string name="ui_row_denied">Abgelehnt</string>
+
+    <!-- ========== Category detail screen ========== -->
+
+    <string name="ui_detail_empty">Auf diesem %1$s gibt es hier nichts anzuzeigen.</string>
+    <string name="ui_detail_footer">%1$s Halte einen Wert gedrückt, um ihn zu kopieren.</string>
+
+    <!-- ========== Signal cards ========== -->
+
+    <string name="ui_toast_copied">Kopiert</string>
+    <string name="ui_copy_value">Wert kopieren</string>
+    <string name="ui_copy_name_value">Als „Name: Wert“ kopieren</string>
+    <string name="ui_copy_name_value_format">%1$s: %2$s</string>
+    <string name="ui_live_badge">LIVE</string>
+
+    <!-- ========== Permission screen ========== -->
+
+    <string name="ui_gate_try_again">Erneut versuchen</string>
+    <string name="ui_gate_open_settings">Einstellungen öffnen</string>
+    <string name="ui_gate_enable_button">%1$s aktivieren</string>
+    <string name="ui_gate_denied_note">Nachdem du zweimal abgelehnt hast, fragt Android nicht mehr nach. Du kannst die Berechtigung aber weiterhin unter „Einstellungen &gt; Apps &gt; Glimpse &gt; Berechtigungen“ erteilen.</string>
+    <string name="ui_gate_prompt_note">Wenn du auf „Aktivieren“ tippst, zeigt Android die Berechtigungsanfrage an. Du kannst den Zugriff später in den Einstellungen wieder entziehen.</string>
+
+    <!-- ========== Highlights screen ========== -->
+
+    <string name="ui_highlights_title">Fingerprinting-Highlights</string>
+    <string name="ui_highlights_heading">Was dein %1$s preisgibt</string>
+    <string name="ui_highlights_intro">Jede App auf deinem %1$s kann diese Werte unbemerkt lesen, ohne zu fragen. Einzeln wirkt jeder harmlos, aber zusammen können sie ausreichen, um dein %1$s von allen anderen zu unterscheiden.</string>
+    <string name="ui_highlights_what_title">Was ist Fingerprinting?</string>
+    <string name="ui_highlights_what_body">Fingerprinting erkennt ein %1$s, indem es alltägliche Einstellungen kombiniert, statt sich auf eine Tracking-ID zu verlassen. Region, Sprachen, Modell, Speichergröße, sogar die Betriebszeit grenzen jeweils den Kreis möglicher Geräte ein. Kommen genug davon zusammen, lässt sich deins mit ziemlicher Sicherheit herausfiltern.</string>
+    <string name="ui_highlights_apps_title">Was deine Apps über dich verraten</string>
+    <string name="ui_highlights_apps_body">Welche Apps du auf deinem %1$s hast, kann Hinweise auf deine Interessen und Gewohnheiten geben. Jede App kann unbemerkt dieselben Prüfungen durchführen.</string>
+    <string name="ui_closing_title">Alles zusammengenommen</string>
+    <string name="ui_closing_body">Keiner dieser Werte ist ein Name oder ein Konto. Aber zusammen können sie unverwechselbar genug sein, um dein %1$s wiederzuerkennen. Sieht ein Tracker dieselbe Kombination zweimal, kann er diese Sitzungen über Apps oder Tage hinweg verknüpfen.</string>
+    <string name="ui_closing_privacy">Glimpse liest das alles auf deinem %1$s und behält es hier. Es lädt nichts hoch, synchronisiert nichts und teilt nichts, außer du entscheidest dich für einen Export.</string>
+
+    <!-- ========== About screen ========== -->
+
+    <string name="ui_about_title">Info</string>
+    <string name="ui_about_version">Version %1$s</string>
+    <string name="ui_about_what_title">Worum es geht</string>
+    <string name="ui_about_what_body">Glimpse zeigt dir ganz praktisch, was dein %1$s unbemerkt preisgibt. Die App liest echte Werte aus öffentlichen Android-APIs, also aus denselben, die jede App aufrufen kann, und zeigt sie dir als Rohdaten.\n\nTracker brauchen weder deinen Namen noch deine E-Mail-Adresse oder deinen Standort, um dich online wiederzuerkennen. Einzeln ist nicht jeder Wert zwingend einzigartig, aber zusammen ergeben sie einen Fingerabdruck, der dir über Apps und Websites hinweg folgt.</string>
+    <string name="ui_about_tiers_title">So sind die Signale eingeteilt</string>
+    <string name="ui_about_privacy_title">Datenschutz</string>
+    <string name="ui_about_privacy_body">Nichts, was Glimpse liest, verlässt dein %1$s, außer du exportierst es. Es gibt eine Ausnahme: Ist die Sicherung eingeschaltet, speichert Android eine kurze Liste der Zeitpunkte, zu denen Glimpse installiert wurde. „Tracking nach Neuinstallation“ zeigt damit, wie eine App dich wiedererkennen kann. Die Werte werden als Rohdaten angezeigt, ohne Gruppierung oder Hashing. Glimpse selbst lädt nichts hoch, synchronisiert nichts und teilt nichts.</string>
+    <string name="ui_about_loupe_title">Basiert auf Loupe</string>
+    <string name="ui_about_loupe_body">Glimpse ist eine Android-Portierung von Loupe, einer iOS-App von Mysk. Der Quellcode von Loupe ist unter der MIT License veröffentlicht. Name, Logo und Icon von Loupe gehören Mysk und werden hier nicht verwendet.</string>
+    <string name="ui_about_loupe_link">Loupe auf GitHub</string>
+    <string name="ui_about_show_license">Lizenz anzeigen</string>
+    <string name="ui_about_hide_license">Lizenz ausblenden</string>
+    <string name="ui_about_show_intro">Einführung erneut ansehen</string>
+
+    <!-- ========== Introduction (onboarding pages) ========== -->
+
+    <string name="ui_onboarding_welcome_title">Willkommen bei Glimpse</string>
+    <string name="ui_onboarding_welcome_body">Sieh dir an, was dein %1$s jeder App, die du installierst, unbemerkt verrät. Keine Konten, keine Tricks, nur dieselben öffentlichen APIs, die jede App aufrufen kann.</string>
+    <string name="ui_onboarding_fingerprinting_title">Was ist Fingerprinting?</string>
+    <string name="ui_onboarding_fingerprinting_body1">Apps brauchen weder deinen Namen noch eine Werbe-ID, um dich wiederzuerkennen. Sie können alltägliche Details kombinieren, etwa dein Modell, deine Region, deine Sprachen, deine Speichergröße und wie lange dein %1$s schon läuft.</string>
+    <string name="ui_onboarding_fingerprinting_body2">Jedes Detail haben viele Menschen gemeinsam. Kombiniert man genug davon, schrumpft die Gruppe, bis sie vielleicht nur noch dich enthält.</string>
+    <string name="ui_onboarding_highlights_title">Ein paar Dinge, die dein %1$s verrät</string>
+    <string name="ui_onboarding_highlights_body">Gerade eben auf diesem %1$s gelesen, ohne eine Berechtigung anzufordern.</string>
+    <string name="ui_onboarding_apps_title">Deine Apps verraten noch mehr</string>
+    <string name="ui_onboarding_apps_body">Android erlaubt Apps, nach anderen Apps zu suchen. Welche Apps du installiert hast, kann Hinweise auf deine Interessen und Gewohnheiten geben.</string>
+    <string name="ui_onboarding_tiers_title">Drei Arten von Signalen</string>
+    <string name="ui_onboarding_tiers_body">Glimpse ordnet, was es liest, danach, wie viel Aufwand eine App betreiben muss, um daran zu kommen.</string>
+    <string name="ui_onboarding_local_title">Alles bleibt hier</string>
+    <string name="ui_onboarding_local_body1">Glimpse liest alles auf deinem %1$s und zeigt es nur dir. Es lädt nichts hoch, synchronisiert nichts und teilt nichts. Wenn du einen Bericht exportierst, entscheidest du, wohin er geht.</string>
+    <string name="ui_onboarding_local_body2">Berechtigungen sind optional. Jede Kategorie, die eine braucht, erklärt dir den Grund, bevor Android dich fragt.</string>
+    <string name="ui_onboarding_next">Weiter</string>
+    <string name="ui_onboarding_done">Los geht\'s</string>
+
+    <!-- ========== Messages from the view model ========== -->
+
+    <string name="ui_permission_denied">Berechtigung abgelehnt</string>
+    <string name="ui_error_signal_name">Diese Kategorie konnte nicht gelesen werden</string>
+    <string name="ui_error_signal_why">Etwas auf diesem Gerät hat das Auslesen verhindert.</string>
+    <string name="ui_export_subject">Glimpse-Bericht</string>
+
+    <string name="ui_gate_settings_note">Wenn du auf „Aktivieren“ tippst, öffnen sich die Einstellungen. Schalte dort „%1$s“ für %2$s ein und komm dann zurück. Du kannst es jederzeit wieder ausschalten.</string>
+    <string name="ui_gate_restricted_note">Ist der Schalter ausgegraut? Android sperrt ihn bei manchen Apps, die nicht aus einem App-Store kommen. Tippe einmal auf den Schalter und schließe die Meldung. Öffne dann die App-Info, tippe oben auf die drei Punkte und wähle „Eingeschränkte Einstellungen zulassen“.</string>
+    <string name="ui_gate_app_info">App-Info öffnen</string>
+
+    <string name="ui_tip_title">Was du tun kannst</string>
+    <string name="ui_tip_none">Android hat keine Einstellung, die das verbirgt. Was hilft, sind weniger Apps: Eine deinstallierte App kann nichts mehr lesen.</string>
+    <string name="ui_tip_device_identity">Wenn dein Gerätename deinen eigenen Namen enthält, ändere ihn. Du findest ihn meist in den Einstellungen im Bereich mit den Geräteinformationen.</string>
+    <string name="ui_tip_advertising">Setz deine Werbe-ID zurück oder lösch sie. Eine neue ID trennt die Verbindung zu deinem Verlauf, und nach dem Löschen bekommen Apps nur noch Nullen. Wenn die Schaltfläche dich nicht dorthin bringt, such unter „Google“ oder „Datenschutz“ nach „Werbung“.</string>
+    <string name="ui_tip_right_now">Apps bemerken das nur, während sie laufen. In den Akkueinstellungen einer App kannst du verhindern, dass sie im Hintergrund läuft.</string>
+    <string name="ui_tip_system_info">Installier Systemupdates. Ein alter Sicherheitspatch verrät einer App, welche bekannten Lücken noch offen sind.</string>
+    <string name="ui_tip_system_settings">Richte eine Displaysperre ein und schalte die Entwickleroptionen und das USB-Debugging aus, wenn du sie nicht brauchst. Apps können alle drei prüfen.</string>
+    <string name="ui_tip_management">Sieh dir die Apps an, die deine Benachrichtigungen lesen, und schalte alle aus, die du nicht kennst.</string>
+    <string name="ui_tip_certificates">Entferne Zertifikate, die du nicht kennst, außer deine Arbeit oder Schule braucht sie. Mit dem falschen Zertifikat kann jemand deinen verschlüsselten Datenverkehr mitlesen.</string>
+    <string name="ui_tip_accessibility">Behalte die Einstellungen, die dir helfen. Prüf aber, welche Bedienungshilfen-Dienste eingeschaltet sind, denn sie können lesen, was auf deinem Bildschirm steht.</string>
+    <string name="ui_tip_clipboard">Seit Android 10 können nur deine Tastatur und die App, die du gerade benutzt, die Zwischenablage lesen. Kopier nach dem Einfügen eines Passworts etwas Harmloses, bevor du eine andere App öffnest.</string>
+    <string name="ui_tip_sensors">Mit eingeschalteten Entwickleroptionen kannst du den Schnelleinstellungen die Kachel „Sensoren aus“ hinzufügen. Sie sperrt den Zugriff für alle Apps, auch auf Kamera und Mikrofon.</string>
+    <string name="ui_tip_network">Ein VPN verbirgt deine IP-Adresse vor Apps und Websites. Dass du eines nutzt, erkennen sie trotzdem.</string>
+    <string name="ui_tip_activity">Entzieh Apps, die deine Schritte nicht zählen müssen, die Berechtigung „Körperliche Aktivität“.</string>
+    <string name="ui_tip_screen_time">Prüf, welche Apps Zugriff auf Nutzungsdaten haben. Außer Tools für Akku und Bildschirmzeit brauchen ihn nur wenige.</string>
+    <string name="ui_tip_location">Gib Apps nur deinen ungefähren Standort oder erlaub den Zugriff nur während der Nutzung. Eine Wetter-App braucht nicht deinen genauen Standort.</string>
+    <string name="ui_tip_bluetooth">Gib deinen Kopfhörern und deiner Uhr Namen, in denen deiner nicht vorkommt. Und nur wenige Apps brauchen die Berechtigung „Geräte in der Nähe“.</string>
+    <string name="ui_tip_google_account">Mit der Berechtigung „Kontakte“ sehen Apps auch dein Google-Konto. Gib sie nur Apps, die deine Kontakte wirklich brauchen.</string>
+    <string name="ui_tip_contacts">Nur wenige Apps brauchen deine Kontakte wirklich. Entzieh den anderen die Berechtigung, auch den Menschen in deiner Liste zuliebe.</string>
+    <string name="ui_tip_photos">Wenn eine App nach Fotos fragt, gib nur ausgewählte frei (ab Android 14). Damit in neuen Fotos kein Ort steht, schalte die Standort-Einstellung in deiner Kamera-App aus.</string>
+    <string name="ui_tip_calendar">Erlaub den Kalenderzugriff nur Apps, mit denen du deine Tage planst. Einträge enthalten oft Namen, Adressen und Links zu Besprechungen.</string>
+    <string name="ui_tip_phone">Außer den Apps, mit denen du telefonierst, brauchen nur wenige die Berechtigung „Telefon“. Entzieh sie den anderen.</string>
+    <string name="ui_tip_music">Außer Musik- und Podcast-Playern braucht kaum eine App die Berechtigung „Musik und Audio“.</string>
+    <string name="ui_tip_installed_apps">Viele Smartphones ab Android 15 haben in den Sicherheitseinstellungen ein vertrauliches Profil. Deine anderen Apps sehen nicht, was du dort installierst.</string>
+    <string name="ui_tip_app_permissions">Öffne in den Datenschutzeinstellungen den Berechtigungsmanager und entzieh Apps, was sie nicht brauchen. Du kannst es jederzeit wieder erlauben.</string>
+    <string name="ui_tip_webview">Öffne Links in deinem Browser statt in einer App. In ihrem eingebauten Browser kann eine App mitverfolgen, was du tust.</string>
+    <string name="ui_tip_reinstall">Wenn du einer App nicht vertraust, nutz stattdessen ihre Website. Browser geben diese IDs nicht an Websites weiter.</string>
+    <string name="ui_tip_local_network">Wenn dein Router ein Gastnetz hat, verbinde deine Smart-Home-Geräte damit. Apps in deinem Haupt-WLAN sehen sie dann meist nicht mehr.</string>
+</resources>

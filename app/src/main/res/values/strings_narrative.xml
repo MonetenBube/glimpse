@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Text from narrative/Narrative.kt: the cards on the Highlights screen and in the introduction.
+    Each card has a headline (a claim about the user) and a basis (one line on where the claim comes from).
+    "Device noun" below means the translated word for phone or tablet (noun_phone / noun_tablet).
+-->
+<resources>
+
+    <!-- ========== Uptime ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$s is a duration such as "3 days, 4 hours, 12 minutes, 9 seconds" -->
+    <string name="nar_uptime_headline">This %1$s has been running for %2$s.</string>
+    <string name="nar_uptime_basis">Read from the time of the last restart, which is visible to any app.</string>
+
+    <!-- ========== Region ========== -->
+
+    <!-- %1$s is a country or region name, such as Germany -->
+    <string name="nar_country_headline">Your region is set to %1$s.</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="nar_country_basis">Read from your %1$s\'s region setting. A VPN does not change this.</string>
+
+    <!-- ========== Languages ========== -->
+
+    <!-- %1$s is a list of language names, such as "English, German, and French" -->
+    <string name="nar_languages_keyboards_headline">Your keyboards suggest you use %1$s.</string>
+    <string name="nar_languages_keyboards_basis">Read from the enabled keyboard languages.</string>
+    <!-- %1$s is a list of language names, such as "English, German, and French" -->
+    <string name="nar_languages_settings_headline">Your language settings suggest you speak %1$s.</string>
+    <string name="nar_languages_settings_basis">Read from your list of preferred languages.</string>
+
+    <!-- ========== Travel ========== -->
+
+    <!-- %1$s is a country or region name, such as Japan -->
+    <string name="nar_travel_headline">Your time zone hints that you might be visiting or traveling in %1$s.</string>
+    <!-- %1$s is a time zone ID such as Asia/Tokyo (do not translate it), %2$s is the device noun (phone or tablet) -->
+    <string name="nar_travel_basis">Inferred from a time zone (%1$s) that doesn\'t match your %2$s\'s region setting.</string>
+
+    <!-- ========== Setup date ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$s is a long date and time, such as "March 3, 2024, 10:15:42 AM" -->
+    <string name="nar_birthday_headline">This %1$s was set up or last reset on %2$s.</string>
+    <!-- %1$s is the device maker and model, such as "Google Pixel 8 Pro" -->
+    <string name="nar_birthday_basis">Read from when Android first installed its own core apps. How many other %1$s devices do you think were set up at that exact second?</string>
+
+    <!-- ========== Device name ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$s is the device name the user chose, %3$s is a first name guessed from it -->
+    <string name="nar_device_name_owner_headline">Your %1$s is named \"%2$s\"… so your name might be %3$s?</string>
+    <!-- %1$s is the device noun (phone or tablet), %2$s is the device name the user chose -->
+    <string name="nar_device_name_headline">Your %1$s is named \"%2$s\".</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="nar_device_name_basis">Read from your %1$s\'s device name, which nearby devices can see too.</string>
+
+    <!-- ========== Headphones and other audio accessories ========== -->
+
+    <!-- %1$s is the name of the connected headphones or speaker, %2$s is a first name guessed from it -->
+    <string name="nar_headphones_owner_headline">Your audio accessory is named \"%1$s\"… so your name might be %2$s?</string>
+    <!-- %1$s is the name of the connected headphones or speaker -->
+    <string name="nar_headphones_headline">Your audio accessory is named \"%1$s\".</string>
+    <string name="nar_headphones_basis">Read from the connected audio device\'s name.</string>
+
+    <!-- ========== Region settings that differ from the region's defaults ==========
+         The headline lists one or more of the nar_region_*_clause phrases joined as a list ("A, B, and C").
+         Each clause continues the sentence after "but you", so it starts with a verb whose subject is "you". -->
+
+    <!-- %1$s is a country or region name, %2$s is a list of one or more nar_region_*_clause phrases -->
+    <string name="nar_region_headline">Your region is %1$s, but you %2$s.</string>
+    <string name="nar_region_basis">Comparing your region\'s defaults with the settings you\'ve customized.</string>
+    <!-- Clause after "but you". %1$s and %2$s are full calendar names already in the app's language, such as "Buddhist Calendar" and "Gregorian Calendar" -->
+    <string name="nar_region_calendar_clause">use the %1$s instead of the %2$s</string>
+    <!-- Clause after "but you": the user chose the 24-hour clock where the region uses the 12-hour clock -->
+    <string name="nar_region_clock_24_clause">prefer the 24-hour clock instead of the 12-hour clock</string>
+    <!-- Clause after "but you": the user chose the 12-hour clock where the region uses the 24-hour clock -->
+    <string name="nar_region_clock_12_clause">prefer the 12-hour clock instead of the 24-hour clock</string>
+    <!-- Clause after "but you". %1$s and %2$s are weekday names, such as Monday and Sunday -->
+    <string name="nar_region_week_clause">start your week on %1$s instead of %2$s</string>
+    <!-- Clause after "but you". %1$s and %2$s are measurement system names: nar_units_imperial, nar_units_metric or nar_units_imperial_uk -->
+    <string name="nar_region_units_clause">prefer %1$s units instead of %2$s</string>
+    <!-- Measurement system name used in nar_region_units_clause: US customary units (miles, pounds) -->
+    <string name="nar_units_imperial">imperial</string>
+    <!-- Measurement system name used in nar_region_units_clause: metric units (meters, kilograms) -->
+    <string name="nar_units_metric">metric</string>
+    <!-- Measurement system name used in nar_region_units_clause: the mixed system used in the United Kingdom -->
+    <string name="nar_units_imperial_uk">imperial (UK)</string>
+    <!-- Clause after "but you". %1$s and %2$s are temperature unit names: Celsius, Fahrenheit, or Kelvin -->
+    <string name="nar_region_temperature_clause">prefer %1$s over %2$s</string>
+    <!-- Clause after "but you". %1$s and %2$s are the same sample date in two formats, such as 27/05/2026 and 5/27/26 -->
+    <string name="nar_region_dates_clause">write dates as \"%1$s\" instead of \"%2$s\"</string>
+    <!-- Clause after "but you". %1$s and %2$s are the same sample number in two formats, such as 1.234,5 and 1,234.5 -->
+    <string name="nar_region_numbers_clause">write numbers as %1$s instead of %2$s</string>
+
+    <!-- ========== Accessibility settings ========== -->
+
+    <!-- %1$s is a list of one or more nar_vision_* items joined as a list ("A, B, and C") -->
+    <string name="nar_vision_headline">You have accessibility settings turned on: %1$s.</string>
+    <string name="nar_vision_basis">Read from accessibility settings any app can check.</string>
+    <!-- List item in nar_vision_headline: the font size is set very large -->
+    <string name="nar_vision_very_large_text">very large text</string>
+    <!-- List item in nar_vision_headline: the font size is set larger than default -->
+    <string name="nar_vision_larger_text">larger text</string>
+    <!-- List item in nar_vision_headline: the bold text setting is on -->
+    <string name="nar_vision_bold_text">bold text</string>
+    <!-- List item in nar_vision_headline: the display size (zoom) setting is larger than default -->
+    <string name="nar_vision_display_size">a larger display size</string>
+    <!-- List item in nar_vision_headline: the high contrast text setting is on -->
+    <string name="nar_vision_high_contrast">high contrast text</string>
+    <!-- List item in nar_vision_headline: the color inversion setting is on -->
+    <string name="nar_vision_inversion">color inversion</string>
+    <!-- List item in nar_vision_headline: the color correction (color blindness) setting is on -->
+    <string name="nar_vision_correction">color correction</string>
+    <!-- List item in nar_vision_headline: system animations are disabled -->
+    <string name="nar_vision_no_animations">animations turned off</string>
+    <!-- List item in nar_vision_headline: a screen reader such as TalkBack is running -->
+    <string name="nar_vision_screen_reader">a screen reader</string>
+
+    <!-- ========== Clipboard ========== -->
+
+    <!-- %1$s is a relative time, such as "3 minutes ago" or "just now" -->
+    <string name="nar_clipboard_headline">You last copied something %1$s.</string>
+    <!-- %1$s is a relative time, such as "3 minutes ago" or "just now" -->
+    <string name="nar_clipboard_headline_sensitive">You last copied something %1$s. It was marked as sensitive, like a password.</string>
+    <string name="nar_clipboard_basis">Read from the clipboard\'s timestamp. The app in front can read it without seeing what you copied.</string>
+
+    <!-- ========== Developer options ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="nar_developer_adb_headline">Developer options and USB debugging are turned on for this %1$s.</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="nar_developer_headline">Developer options are turned on for this %1$s.</string>
+    <string name="nar_developer_basis">Developer options are uncommon and have to be turned on by hand.</string>
+
+    <!-- ========== Advertising ID ========== -->
+
+    <string name="nar_ad_id_deleted_headline">You\'ve deleted your advertising ID.</string>
+    <string name="nar_ad_id_deleted_basis">Apps now get a row of zeros instead of an ID that links you across apps. Most people never do this.</string>
+    <string name="nar_ad_id_headline">Any app can read your advertising ID without asking.</string>
+    <!-- %1$s is the first 8 characters of the advertising ID, such as 3f2a9c1b -->
+    <string name="nar_ad_id_basis">Yours starts with %1$s. Ad networks use it to connect what you do across apps. On iPhone, this kind of ID sits behind a permission prompt.</string>
+
+    <!-- ========== Model origin ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$s is an Android version such as "10" or "API 29" -->
+    <string name="nar_origin_headline">Your %1$s\'s model first came out with Android %2$s.</string>
+    <!-- %1$s is the device noun (phone or tablet), %2$s is an Android version such as "10" or "API 29", %3$d is a year such as 2019 -->
+    <string name="nar_origin_headline_year">Your %1$s\'s model first came out with Android %2$s, around %3$d.</string>
+    <string name="nar_origin_basis">Set at the factory and readable by any app, even after updates.</string>
+    <!-- %1$s is the market a Samsung sales code points to, such as a country or carrier name -->
+    <string name="nar_origin_basis_sales">Set at the factory and readable by any app, even after updates. Its sales code points to %1$s.</string>
+
+    <!-- ========== User profiles ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$d is the number of user profiles (always 2 or more) -->
+    <plurals name="nar_profiles_headline">
+        <item quantity="one">This %1$s has %2$d profile, not just yours.</item>
+        <item quantity="other">This %1$s has %2$d profiles, not just yours.</item>
+    </plurals>
+    <string name="nar_profiles_basis">Any app can count them. A second profile usually means a work profile, or cloned apps like a second WhatsApp.</string>
+
+    <!-- ========== Device management ========== -->
+
+    <!-- %1$s is the device noun (phone or tablet), %2$s is the name of the management app, such as Intune -->
+    <string name="nar_managed_headline">An organization manages this %1$s through %2$s.</string>
+    <!-- %1$s is the device noun (phone or tablet) -->
+    <string name="nar_managed_basis">Any app can list the apps that manage a %1$s.</string>
+
+    <!-- ========== Added certificates ========== -->
+
+    <!-- %1$d is the number of added certificates, %2$s is the device noun (phone or tablet).
+         In English the "one" form is used for exactly one certificate and leaves out the number.
+         If "one" in your language also covers other numbers (such as 21), include %1$d. -->
+    <plurals name="nar_certificates_headline">
+        <item quantity="one">A security certificate was added to this %2$s.</item>
+        <item quantity="other">%1$d security certificates were added to this %2$s.</item>
+    </plurals>
+    <!-- Used when exactly one certificate was added. %1$s is the certificate name -->
+    <string name="nar_certificates_basis_single">It\'s named %1$s. Added certificates usually come from a work or school network, a monitoring app, or a tool that inspects traffic.</string>
+    <!-- Used when several certificates were added; names the first one. %1$s is the certificate name -->
+    <string name="nar_certificates_basis_multiple">One is named %1$s. Added certificates usually come from a work or school network, a monitoring app, or a tool that inspects traffic.</string>
+
+    <!-- ========== Boot count ========== -->
+
+    <!-- %1$s is the number of startups, already formatted with digit grouping (such as 1,234), %2$s is the device noun (phone or tablet).
+         In English the "one" form is used for exactly one startup ("once") and leaves out the number.
+         If "one" in your language also covers other numbers (such as 21), include %1$s. -->
+    <plurals name="nar_boot_count_headline">
+        <item quantity="one">This %2$s has started up once since it was set up.</item>
+        <item quantity="other">This %2$s has started up %1$s times since it was set up.</item>
+    </plurals>
+    <string name="nar_boot_count_basis">Read from a boot counter any app can read.</string>
+
+    <!-- ========== Interests guessed from installed apps ========== -->
+
+    <!-- Guess based on privacy apps (Signal, Proton, Bitwarden and others) being installed -->
+    <string name="nar_infer_privacy_headline">You seem to care about your privacy.</string>
+    <!-- Guess based on dating apps (Tinder, Bumble, Hinge, Grindr) being installed -->
+    <string name="nar_infer_dating_headline">You may be actively dating.</string>
+    <!-- Guess based on gaming apps (Steam, Twitch, Discord) being installed -->
+    <string name="nar_infer_gaming_headline">You may be a gamer.</string>
+    <!-- Guess based on developer apps (GitHub, Slack) being installed -->
+    <string name="nar_infer_developer_headline">You may be a developer or work in tech.</string>
+    <!-- Guess based on finance apps (Coinbase, PayPal, Revolut and others) being installed -->
+    <string name="nar_infer_finance_headline">You may be interested in finance or investing.</string>
+    <!-- Guess based on a language learning app (Duolingo) being installed -->
+    <string name="nar_infer_learner_headline">You may be into self-improvement.</string>
+    <!-- Guess based on the Tesla car app being installed. Tesla is a car brand. -->
+    <string name="nar_infer_tesla_headline">You likely own a Tesla.</string>
+    <!-- Guess based on travel apps (Airbnb, Booking.com) being installed -->
+    <string name="nar_infer_travel_headline">You may travel often.</string>
+    <!-- Guess based on a sports tracking app (Strava) being installed -->
+    <string name="nar_infer_fitness_headline">You may run or cycle regularly.</string>
+    <!-- Guess based on several social media apps being installed -->
+    <string name="nar_infer_social_headline">You may be a heavy social media user.</string>
+    <!-- %1$s is a list of app names, such as "Steam and Discord" -->
+    <string name="nar_infer_basis">Inferred from %1$s being installed.</string>
+    <string name="nar_infer_other_headline">You have a few other apps installed, too.</string>
+    <!-- %1$s is a list of app names, such as "Spotify, Uber, and Shazam" -->
+    <string name="nar_infer_other_basis">We also spotted %1$s. Each one isn\'t telling on its own, but it still adds to your fingerprint.</string>
+</resources>
