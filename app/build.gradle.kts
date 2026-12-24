@@ -18,8 +18,8 @@ android {
         applicationId = "io.github.monetenbube.glimpse"
         minSdk = 26
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     // Leaves out the encrypted dependency list only Google can read. F-Droid rejects APKs that have it.

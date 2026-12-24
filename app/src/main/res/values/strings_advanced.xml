@@ -147,4 +147,30 @@
     <string name="adv_perms_microphone_label">Microphone</string>
     <string name="adv_perms_sms_label">Texts</string>
     <string name="adv_perms_calls_label">Call log</string>
+
+    <!-- Special app access: switches under Settings > Apps > Special app access. Each value is a list of app names. -->
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_overlay_name">Can display over other apps</string>
+    <string name="adv_perms_overlay_why">Chat bubbles and screen dimmers use this. Scam apps use it to cover a real sign-in page with a fake one.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_files_name">Can open all your files</string>
+    <string name="adv_perms_files_why">Every document, download, and photo in your shared storage, not just the ones you pick. Few apps besides file managers and backup apps need that.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_usage_name">Can see which apps you use</string>
+    <string name="adv_perms_usage_why">When you open each app and for how long. That also shows roughly when you sleep.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_install_name">Can install other apps</string>
+    <string name="adv_perms_install_why">Mostly app stores, browsers, and file managers. Android usually asks you before each install.</string>
+    <!-- Signal name, followed by a list of apps -->
+    <string name="adv_perms_settings_name">Can change system settings</string>
+    <string name="adv_perms_settings_why">Such as brightness, screen timeout, and ringtone, but not your security settings.</string>
+    <!-- Signal name, followed by a list of apps. In the text below, %1$s is the device noun (phone or tablet) -->
+    <string name="adv_perms_battery_name">Can run without battery limits</string>
+    <string name="adv_perms_battery_why">Android holds most apps back while you\'re not using your %1$s, but not these.</string>
+    <!-- Short names for the special access above, listed next to an app in adv_perms_most_name -->
+    <string name="adv_perms_overlay_label">Display over apps</string>
+    <string name="adv_perms_files_label">All files</string>
+    <string name="adv_perms_usage_label">App usage</string>
+    <string name="adv_perms_install_label">Installing apps</string>
+    <string name="adv_perms_settings_label">System settings</string>
 </resources>

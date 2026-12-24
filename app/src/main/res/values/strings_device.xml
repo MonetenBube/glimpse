@@ -223,6 +223,14 @@
     <!-- Do Not Disturb mode: nothing gets through -->
     <string name="dev_settings_dnd_silence_value">Total silence</string>
 
+    <!-- Signal name: the next alarm in the clock app -->
+    <string name="dev_settings_alarm_name">Next alarm</string>
+    <string name="dev_settings_alarm_why">Any app can ask when your next alarm rings and which app set it. That often gives away when you get up.</string>
+    <!-- Row label, followed by a day and time: when the alarm rings -->
+    <string name="dev_settings_alarm_time_label">Rings</string>
+    <!-- Row label, followed by an app name: the app that set the alarm -->
+    <string name="dev_settings_alarm_app_label">Set by</string>
+
     <string name="dev_settings_dark_name">Dark theme</string>
     <!-- %1$s is the device noun (phone or tablet). -->
     <string name="dev_settings_dark_why">Whether your %1$s uses a dark theme.</string>

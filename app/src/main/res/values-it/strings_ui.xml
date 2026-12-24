@@ -96,6 +96,7 @@
     <string name="ui_error_signal_name">Impossibile leggere questa categoria</string>
     <string name="ui_error_signal_why">Qualcosa su questo dispositivo ha bloccato la lettura.</string>
     <string name="ui_export_subject">Report di Glimpse</string>
+    <string name="ui_export_failed">Impossibile salvare il report. Lo spazio di archiviazione potrebbe essere pieno.</string>
 
     <string name="ui_gate_settings_note">Se tocchi Abilita, si aprono le Impostazioni. Attiva lì %1$s per %2$s, poi torna qui. Puoi disattivarlo quando vuoi.</string>
     <string name="ui_gate_restricted_note">L\'interruttore è grigio? Android lo blocca per alcune app che non provengono da uno store. Toccalo una volta e chiudi il messaggio. Poi apri le informazioni sull\'app, tocca i tre puntini in alto e scegli «Consenti impostazioni con limitazioni».</string>
@@ -126,6 +127,7 @@
     <string name="ui_tip_music">A parte i lettori di musica e podcast, quasi nessuna app ha bisogno dell\'autorizzazione Musica e audio.</string>
     <string name="ui_tip_installed_apps">Molti telefoni con Android 15 o versioni successive hanno uno spazio privato nelle impostazioni di sicurezza. Le altre app non vedono cosa installi lì.</string>
     <string name="ui_tip_app_permissions">Apri la gestione autorizzazioni nelle impostazioni sulla privacy e togli a ogni app ciò che non le serve. Puoi sempre consentirlo di nuovo.</string>
+    <string name="ui_tip_app_permissions_special">La gestione autorizzazioni non mostra tutto. Di solito trovi gli accessi come mostrarsi sopra altre app o vedere quali app usi in Impostazioni &gt; App &gt; Accesso speciale per le app.</string>
     <string name="ui_tip_webview">Apri i link nel tuo browser invece che dentro un\'app. Un\'app può osservare ciò che fai nel suo browser integrato.</string>
     <string name="ui_tip_reinstall">Se non ti fidi di un\'app, usa il suo sito web. I browser non passano questi ID ai siti.</string>
     <string name="ui_tip_local_network">Se il tuo router ha una rete per gli ospiti, collega lì i tuoi dispositivi smart per la casa. Le app sulla tua rete Wi-Fi principale di solito non potranno più vederli.</string>

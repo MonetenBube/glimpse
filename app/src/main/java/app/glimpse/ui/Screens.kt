@@ -380,7 +380,11 @@ private fun PermissionGate(category: SignalCategory, state: LoadState, onEnable:
 }
 
 private fun openAppInfo(context: Context) {
-    context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null)))
+    try {
+        context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null)))
+    } catch (_: ActivityNotFoundException) {
+        // Some managed phones have no Settings app.
+    }
 }
 
 // MARK: - Highlights

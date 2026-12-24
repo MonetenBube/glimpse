@@ -95,4 +95,21 @@
     <string name="adv_perms_microphone_label">Mikrofon</string>
     <string name="adv_perms_sms_label">SMS</string>
     <string name="adv_perms_calls_label">Anrufliste</string>
+    <string name="adv_perms_overlay_name">Können sich über anderen Apps einblenden</string>
+    <string name="adv_perms_overlay_why">Chatblasen und Bildschirmdimmer nutzen das. Betrügerische Apps legen damit eine gefälschte Anmeldeseite über die echte.</string>
+    <string name="adv_perms_files_name">Können alle deine Dateien öffnen</string>
+    <string name="adv_perms_files_why">Jedes Dokument, jeden Download und jedes Foto im gemeinsamen Speicher, nicht nur das, was du auswählst. Außer Dateimanagern und Backup-Apps brauchen das nur wenige Apps.</string>
+    <string name="adv_perms_usage_name">Können sehen, welche Apps du benutzt</string>
+    <string name="adv_perms_usage_why">Wann du jede App öffnest und wie lange du sie benutzt. Das zeigt auch ungefähr, wann du schläfst.</string>
+    <string name="adv_perms_install_name">Können andere Apps installieren</string>
+    <string name="adv_perms_install_why">Vor allem App-Stores, Browser und Dateimanager. Android fragt dich normalerweise vor jeder Installation.</string>
+    <string name="adv_perms_settings_name">Können Systemeinstellungen ändern</string>
+    <string name="adv_perms_settings_why">Zum Beispiel Helligkeit, Bildschirm-Zeitlimit und Klingelton, aber nicht deine Sicherheitseinstellungen.</string>
+    <string name="adv_perms_battery_name">Können ohne Akkubeschränkungen laufen</string>
+    <string name="adv_perms_battery_why">Android bremst die meisten Apps, solange du dein %1$s nicht benutzt, diese aber nicht.</string>
+    <string name="adv_perms_overlay_label">Über Apps einblenden</string>
+    <string name="adv_perms_files_label">Alle Dateien</string>
+    <string name="adv_perms_usage_label">App-Nutzung</string>
+    <string name="adv_perms_install_label">Apps installieren</string>
+    <string name="adv_perms_settings_label">Systemeinstellungen</string>
 </resources>

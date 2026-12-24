@@ -96,4 +96,21 @@
     <string name="adv_perms_microphone_label">Microfono</string>
     <string name="adv_perms_sms_label">SMS</string>
     <string name="adv_perms_calls_label">Registro chiamate</string>
+    <string name="adv_perms_overlay_name">Possono mostrarsi sopra altre app</string>
+    <string name="adv_perms_overlay_why">Lo usano le bolle delle chat e le app che attenuano lo schermo. Le app truffa lo usano per coprire una vera pagina di accesso con una falsa.</string>
+    <string name="adv_perms_files_name">Possono aprire tutti i tuoi file</string>
+    <string name="adv_perms_files_why">Tutti i documenti, i download e le foto nell\'archiviazione condivisa, non solo quelli che scegli. A parte i gestori di file e le app di backup, poche app ne hanno bisogno.</string>
+    <string name="adv_perms_usage_name">Possono vedere quali app usi</string>
+    <string name="adv_perms_usage_why">Quando apri ogni app e per quanto tempo. Questo mostra anche più o meno quando dormi.</string>
+    <string name="adv_perms_install_name">Possono installare altre app</string>
+    <string name="adv_perms_install_why">Soprattutto app store, browser e gestori di file. Di solito Android ti chiede conferma prima di ogni installazione.</string>
+    <string name="adv_perms_settings_name">Possono modificare le impostazioni di sistema</string>
+    <string name="adv_perms_settings_why">Per esempio la luminosità, lo spegnimento dello schermo e la suoneria, ma non le tue impostazioni di sicurezza.</string>
+    <string name="adv_perms_battery_name">Possono funzionare senza limiti di batteria</string>
+    <string name="adv_perms_battery_why">Android frena la maggior parte delle app mentre non usi il tuo %1$s, ma non queste.</string>
+    <string name="adv_perms_overlay_label">Mostrarsi sopra altre app</string>
+    <string name="adv_perms_files_label">Tutti i file</string>
+    <string name="adv_perms_usage_label">Uso delle app</string>
+    <string name="adv_perms_install_label">Installare app</string>
+    <string name="adv_perms_settings_label">Impostazioni di sistema</string>
 </resources>

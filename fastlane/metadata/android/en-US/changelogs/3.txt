@@ -1,0 +1,1 @@
+System Settings now shows your next alarm, which any app can read. App Permissions now lists the apps with special access: those that can display over other apps, open all your files, see which apps you use, install apps, change system settings, or run without battery limits. It also fixes two rare crashes, and the Clipboard section on Android 8.

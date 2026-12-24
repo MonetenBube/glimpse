@@ -4,6 +4,7 @@ import android.app.Application
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.widget.Toast
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
@@ -35,6 +36,7 @@ import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
+import java.io.IOException
 
 sealed interface Screen {
     data object Home : Screen
@@ -218,7 +220,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
         val dir = exportDir(activity).apply { mkdirs() }
         val file = File(dir, "glimpse-report.json")
-        file.writeText(report.toString(2))
+        try {
+            file.writeText(report.toString(2))
+        } catch (_: IOException) {
+            Toast.makeText(activity, str(R.string.ui_export_failed), Toast.LENGTH_LONG).show()
+            return
+        }
         val uri = FileProvider.getUriForFile(activity, "${activity.packageName}.export", file)
         val send = Intent(Intent.ACTION_SEND)
             .setType("application/json")

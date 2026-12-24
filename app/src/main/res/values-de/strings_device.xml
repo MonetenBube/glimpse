@@ -154,6 +154,10 @@
     <string name="dev_settings_dnd_priority_value">Nur wichtige Unterbrechungen</string>
     <string name="dev_settings_dnd_alarms_value">Nur Wecker</string>
     <string name="dev_settings_dnd_silence_value">Lautlos</string>
+    <string name="dev_settings_alarm_name">Nächster Wecker</string>
+    <string name="dev_settings_alarm_why">Jede App kann abfragen, wann dein nächster Wecker klingelt und welche App ihn gestellt hat. Das verrät oft, wann du aufstehst.</string>
+    <string name="dev_settings_alarm_time_label">Klingelt</string>
+    <string name="dev_settings_alarm_app_label">Gestellt von</string>
 
     <string name="dev_settings_dark_name">Dunkles Design</string>
     <string name="dev_settings_dark_why">Ob dein %1$s ein dunkles Design verwendet.</string>

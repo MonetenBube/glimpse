@@ -10,7 +10,9 @@ import android.net.Uri
 import android.os.Build
 import android.provider.Settings
 import android.webkit.JavascriptInterface
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebView
+import android.webkit.WebViewClient
 import app.glimpse.R
 import app.glimpse.model.Device
 import app.glimpse.model.Fmt
@@ -139,7 +141,7 @@ object InstalledAppsProvider : SignalProvider {
 
 // MARK: - WebView fingerprint
 
-class WebViewBridge(private val result: CompletableDeferred<String>) {
+class WebViewBridge(private val result: CompletableDeferred<String?>) {
     @JavascriptInterface
     fun post(json: String) {
         result.complete(json)
@@ -237,10 +239,18 @@ object WebViewProvider : SignalProvider {
 
     @SuppressLint("SetJavaScriptEnabled")
     private suspend fun run(ctx: Context): JSONObject? = withContext(Dispatchers.Main) {
-        val result = CompletableDeferred<String>()
+        val result = CompletableDeferred<String?>()
         val webView = WebView(ctx.applicationContext)
         try {
             webView.settings.javaScriptEnabled = true
+            webView.webViewClient = object : WebViewClient() {
+                // Android can end the page's own process, for example when memory is short.
+                // Unless the app answers true here, Android closes the whole app with it.
+                override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
+                    result.complete(null)
+                    return true
+                }
+            }
             webView.addJavascriptInterface(WebViewBridge(result), "GlimpseBridge")
             webView.layout(0, 0, 1080, 1920)
             webView.loadDataWithBaseURL("https://glimpse.invalid/", html, "text/html", "utf-8", null)

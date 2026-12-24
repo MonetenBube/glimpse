@@ -95,6 +95,7 @@
     <string name="ui_error_signal_name">No se pudo leer esta categoría</string>
     <string name="ui_error_signal_why">Algo en este dispositivo impidió la lectura.</string>
     <string name="ui_export_subject">Informe de Glimpse</string>
+    <string name="ui_export_failed">No se pudo guardar el informe. Puede que el almacenamiento esté lleno.</string>
 
     <string name="ui_gate_settings_note">Al tocar Activar se abren los Ajustes. Activa ahí %1$s para %2$s y luego vuelve. Puedes desactivarlo cuando quieras.</string>
     <string name="ui_gate_restricted_note">¿El interruptor aparece en gris? Android lo bloquea en algunas apps que no vienen de una tienda de apps. Tócalo una vez y cierra el mensaje. Luego abre la información de la app, toca los tres puntos de arriba y elige «Permitir ajustes restringidos».</string>
@@ -125,6 +126,7 @@
     <string name="ui_tip_music">Aparte de los reproductores de música y pódcasts, casi ninguna app necesita el permiso Música y audio.</string>
     <string name="ui_tip_installed_apps">Muchos teléfonos con Android 15 o posterior tienen un espacio privado en los ajustes de seguridad. Tus otras apps no pueden ver lo que instalas ahí.</string>
     <string name="ui_tip_app_permissions">Abre el gestor de permisos en los ajustes de privacidad y quita a cada app lo que no necesite. Siempre puedes volver a permitirlo.</string>
+    <string name="ui_tip_app_permissions_special">El gestor de permisos no lo muestra todo. Los accesos como mostrarse sobre otras apps o ver qué apps usas suelen estar en Ajustes &gt; Aplicaciones &gt; Acceso especial de aplicaciones.</string>
     <string name="ui_tip_webview">Abre los enlaces en tu navegador y no dentro de una app. Una app puede ver lo que haces en su navegador integrado.</string>
     <string name="ui_tip_reinstall">Si no te fías de una app, usa su sitio web. Los navegadores no dan estos ID a los sitios web.</string>
     <string name="ui_tip_local_network">Si tu router tiene una red de invitados, conecta ahí tus dispositivos domésticos inteligentes. Así, las apps de tu red Wi-Fi principal normalmente no podrán verlos.</string>

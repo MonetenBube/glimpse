@@ -155,6 +155,10 @@
     <string name="dev_settings_dnd_priority_value">Solo priorità</string>
     <string name="dev_settings_dnd_alarms_value">Solo sveglie</string>
     <string name="dev_settings_dnd_silence_value">Silenzio totale</string>
+    <string name="dev_settings_alarm_name">Prossima sveglia</string>
+    <string name="dev_settings_alarm_why">Qualsiasi app può chiedere quando suonerà la tua prossima sveglia e quale app l\'ha impostata. Spesso questo rivela a che ora ti alzi.</string>
+    <string name="dev_settings_alarm_time_label">Suonerà</string>
+    <string name="dev_settings_alarm_app_label">Impostata da</string>
 
     <string name="dev_settings_dark_name">Tema scuro</string>
     <string name="dev_settings_dark_why">Se il tuo %1$s usa il tema scuro.</string>

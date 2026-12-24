@@ -2,6 +2,7 @@ package app.glimpse.providers
 
 import android.annotation.SuppressLint
 import android.app.ActivityManager
+import android.app.AlarmManager
 import android.app.KeyguardManager
 import android.app.NotificationManager
 import android.app.WallpaperColors
@@ -23,6 +24,7 @@ import android.os.StatFs
 import android.os.SystemClock
 import android.os.storage.StorageManager
 import android.provider.Settings
+import android.text.format.DateUtils
 import app.glimpse.R
 import app.glimpse.model.Device
 import app.glimpse.model.DisplayHint
@@ -173,6 +175,7 @@ object SystemSettingsProvider : SignalProvider {
                 advancedProtection(ctx)?.let { str(if (it) R.string.common_on else R.string.common_off) }
             }
         }
+        pairs("alarm", str(R.string.dev_settings_alarm_name), str(R.string.dev_settings_alarm_why)) { nextAlarm(ctx) }
         add("timeout", str(R.string.dev_settings_timeout_name), str(R.string.dev_settings_timeout_why)) {
             system(Settings.System.SCREEN_OFF_TIMEOUT)?.toLongOrNull()?.let { Fmt.duration(it) }
         }
@@ -264,6 +267,21 @@ object SystemSettingsProvider : SignalProvider {
                 ).map { (label, color) -> str(label) to hexColor(ctx.getColor(color)) }
             }
         }
+    }
+
+    /** When the next alarm rings and the app that set it, which Android tells any app. Empty when no alarm is set. */
+    private fun nextAlarm(ctx: Context): List<Pair<String, String?>> {
+        val alarm = ctx.getSystemService(AlarmManager::class.java).nextAlarmClock ?: return emptyList()
+        val format = DateUtils.FORMAT_SHOW_WEEKDAY or DateUtils.FORMAT_SHOW_DATE or DateUtils.FORMAT_SHOW_TIME or DateUtils.FORMAT_ABBREV_ALL
+        val pm = ctx.packageManager
+        // The app's name is only visible for apps with a home screen icon, so fall back to its package name.
+        val app = alarm.showIntent?.creatorPackage?.let { pkg ->
+            runCatching { pm.getApplicationLabel(pm.getApplicationInfo(pkg, 0)).toString() }.getOrDefault(pkg)
+        }
+        return listOf(
+            str(R.string.dev_settings_alarm_time_label) to DateUtils.formatDateTime(ctx, alarm.triggerTime, format),
+            str(R.string.dev_settings_alarm_app_label) to app,
+        )
     }
 
     /** Android 16's AdvancedProtectionManager, called by name because Glimpse is compiled against Android 15. */

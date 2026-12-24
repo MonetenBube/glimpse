@@ -161,6 +161,8 @@
     <string name="ui_error_signal_why">Something on this device stopped the reading.</string>
     <!-- Subject line of the exported report when shared, for example by email -->
     <string name="ui_export_subject">Glimpse report</string>
+    <!-- Short pop-up message when the exported report couldn't be written -->
+    <string name="ui_export_failed">The report couldn\'t be saved. Your storage may be full.</string>
 
     <!-- ========== Added with screen time, other profiles, and wallpaper colors ========== -->
     <!-- Shown before opening Settings for a special permission. %1$s is the permission name (cat_screen_time_perm_title), %2$s is the app name. "Enable" refers to the button ui_gate_enable_button. -->
@@ -202,6 +204,8 @@
     <string name="ui_tip_installed_apps">Many phones with Android 15 or later have a private space in their security settings. Your other apps can\'t see what you install there.</string>
     <!-- "Permission manager" is a page in Android's privacy settings; use the name Android uses in your language -->
     <string name="ui_tip_app_permissions">Open the permission manager in the privacy settings and take back what an app doesn\'t need. You can always allow it again.</string>
+    <!-- Second paragraph of the tip above. "Special app access" is a page in Android's settings; use the names Android uses in your language -->
+    <string name="ui_tip_app_permissions_special">The permission manager doesn\'t show everything. You usually find access such as displaying over other apps or seeing your app usage under Settings &gt; Apps &gt; Special app access.</string>
     <string name="ui_tip_webview">Open links in your browser instead of inside an app. An app can watch what you do in its built-in browser.</string>
     <string name="ui_tip_reinstall">If you don\'t trust an app, use its website instead. Browsers don\'t hand these IDs to websites.</string>
     <string name="ui_tip_local_network">If your router has a guest network, put your smart home devices on it. Apps on your main Wi-Fi then usually can\'t see them.</string>

@@ -85,7 +85,7 @@ private fun tipFor(category: SignalCategory, context: Context): Tip = when (cate
     SignalCategory.MUSIC -> Tip(R.string.ui_tip_music, *PERMISSION_PAGES)
 
     SignalCategory.INSTALLED_APPS -> Tip(R.string.ui_tip_installed_apps, Settings.ACTION_SECURITY_SETTINGS)
-    SignalCategory.APP_PERMISSIONS -> Tip(R.string.ui_tip_app_permissions, *PERMISSION_PAGES)
+    SignalCategory.APP_PERMISSIONS -> Tip(R.string.ui_tip_app_permissions, *PERMISSION_PAGES, note = R.string.ui_tip_app_permissions_special)
     SignalCategory.WEBVIEW -> Tip(R.string.ui_tip_webview)
     SignalCategory.REINSTALL -> Tip(R.string.ui_tip_reinstall)
     // Android 17 asks first, but only for apps that target it. Once Glimpse does, the text for 17 is wrong.

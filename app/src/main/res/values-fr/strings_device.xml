@@ -148,6 +148,10 @@
     <string name="dev_settings_dnd_priority_value">Prioritaires uniquement</string>
     <string name="dev_settings_dnd_alarms_value">Alarmes uniquement</string>
     <string name="dev_settings_dnd_silence_value">Aucune interruption</string>
+    <string name="dev_settings_alarm_name">Prochaine alarme</string>
+    <string name="dev_settings_alarm_why">N\'importe quelle application peut demander quand votre prochaine alarme sonnera et quelle application l\'a réglée. Cela révèle souvent l\'heure à laquelle vous vous levez.</string>
+    <string name="dev_settings_alarm_time_label">Sonnera</string>
+    <string name="dev_settings_alarm_app_label">Réglée par</string>
 
     <string name="dev_settings_dark_name">Thème sombre</string>
     <string name="dev_settings_dark_why">Indique si votre %1$s utilise un thème sombre.</string>

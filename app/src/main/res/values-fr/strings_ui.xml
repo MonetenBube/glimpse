@@ -75,6 +75,7 @@
     <string name="ui_error_signal_name">Impossible de lire cette catégorie</string>
     <string name="ui_error_signal_why">Un élément de cet appareil a empêché la lecture.</string>
     <string name="ui_export_subject">Rapport Glimpse</string>
+    <string name="ui_export_failed">Le rapport n\'a pas pu être enregistré. Votre stockage est peut-être plein.</string>
 
     <string name="ui_gate_settings_note">Appuyez sur Activer pour ouvrir les paramètres. Activez-y « %1$s » pour %2$s, puis revenez. Vous pourrez le désactiver à tout moment.</string>
     <string name="ui_gate_restricted_note">L\'interrupteur est grisé ? Android le bloque pour certaines applications qui ne viennent pas d\'une boutique d\'applications. Appuyez une fois dessus et fermez le message. Ouvrez ensuite les infos de l\'application, appuyez sur les trois points en haut, puis choisissez « Autoriser les paramètres restreints ».</string>
@@ -105,6 +106,7 @@
     <string name="ui_tip_music">À part les lecteurs de musique et de podcasts, presque aucune application n\'a besoin de l\'autorisation « Musique et audio ».</string>
     <string name="ui_tip_installed_apps">Beaucoup de téléphones sous Android 15 ou version ultérieure ont un espace privé dans les paramètres de sécurité. Vos autres applications ne voient pas ce que vous y installez.</string>
     <string name="ui_tip_app_permissions">Ouvrez le gestionnaire d\'autorisations dans les paramètres de confidentialité et retirez à chaque application ce dont elle n\'a pas besoin. Vous pourrez toujours l\'autoriser à nouveau.</string>
+    <string name="ui_tip_app_permissions_special">Le gestionnaire d\'autorisations ne montre pas tout. Les accès comme la superposition sur d\'autres applications ou l\'utilisation de vos applications se trouvent en général dans Paramètres &gt; Applications &gt; Accès spéciaux.</string>
     <string name="ui_tip_webview">Ouvrez les liens dans votre navigateur plutôt que dans une application. Une application peut observer ce que vous faites dans son navigateur intégré.</string>
     <string name="ui_tip_reinstall">Si vous ne faites pas confiance à une application, utilisez plutôt son site web. Les navigateurs ne transmettent pas ces identifiants aux sites.</string>
     <string name="ui_tip_local_network">Si votre routeur a un réseau invité, connectez-y vos appareils domestiques connectés. Les applications sur votre réseau Wi-Fi principal ne peuvent alors généralement plus les voir.</string>

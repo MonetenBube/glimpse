@@ -95,6 +95,7 @@
     <string name="ui_error_signal_name">Diese Kategorie konnte nicht gelesen werden</string>
     <string name="ui_error_signal_why">Etwas auf diesem Gerät hat das Auslesen verhindert.</string>
     <string name="ui_export_subject">Glimpse-Bericht</string>
+    <string name="ui_export_failed">Der Bericht konnte nicht gespeichert werden. Vielleicht ist dein Speicher voll.</string>
 
     <string name="ui_gate_settings_note">Wenn du auf „Aktivieren“ tippst, öffnen sich die Einstellungen. Schalte dort „%1$s“ für %2$s ein und komm dann zurück. Du kannst es jederzeit wieder ausschalten.</string>
     <string name="ui_gate_restricted_note">Ist der Schalter ausgegraut? Android sperrt ihn bei manchen Apps, die nicht aus einem App-Store kommen. Tippe einmal auf den Schalter und schließe die Meldung. Öffne dann die App-Info, tippe oben auf die drei Punkte und wähle „Eingeschränkte Einstellungen zulassen“.</string>
@@ -125,6 +126,7 @@
     <string name="ui_tip_music">Außer Musik- und Podcast-Playern braucht kaum eine App die Berechtigung „Musik und Audio“.</string>
     <string name="ui_tip_installed_apps">Viele Smartphones ab Android 15 haben in den Sicherheitseinstellungen ein vertrauliches Profil. Deine anderen Apps sehen nicht, was du dort installierst.</string>
     <string name="ui_tip_app_permissions">Öffne in den Datenschutzeinstellungen den Berechtigungsmanager und entzieh Apps, was sie nicht brauchen. Du kannst es jederzeit wieder erlauben.</string>
+    <string name="ui_tip_app_permissions_special">Der Berechtigungsmanager zeigt nicht alles. Zugriffe wie das Einblenden über anderen Apps oder auf deine App-Nutzung findest du meist unter „Einstellungen &gt; Apps &gt; Spezieller App-Zugriff“.</string>
     <string name="ui_tip_webview">Öffne Links in deinem Browser statt in einer App. In ihrem eingebauten Browser kann eine App mitverfolgen, was du tust.</string>
     <string name="ui_tip_reinstall">Wenn du einer App nicht vertraust, nutz stattdessen ihre Website. Browser geben diese IDs nicht an Websites weiter.</string>
     <string name="ui_tip_local_network">Wenn dein Router ein Gastnetz hat, verbinde deine Smart-Home-Geräte damit. Apps in deinem Haupt-WLAN sehen sie dann meist nicht mehr.</string>

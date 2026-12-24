@@ -95,4 +95,21 @@
     <string name="adv_perms_microphone_label">Micrófono</string>
     <string name="adv_perms_sms_label">SMS</string>
     <string name="adv_perms_calls_label">Registro de llamadas</string>
+    <string name="adv_perms_overlay_name">Pueden mostrarse sobre otras apps</string>
+    <string name="adv_perms_overlay_why">Lo usan las burbujas de chat y las apps que atenúan la pantalla. Las apps fraudulentas lo usan para tapar una página de inicio de sesión real con una falsa.</string>
+    <string name="adv_perms_files_name">Pueden abrir todos tus archivos</string>
+    <string name="adv_perms_files_why">Todos los documentos, descargas y fotos del almacenamiento compartido, no solo los que eliges. Aparte de los gestores de archivos y las apps de copias de seguridad, pocas lo necesitan.</string>
+    <string name="adv_perms_usage_name">Pueden ver qué apps usas</string>
+    <string name="adv_perms_usage_why">Cuándo abres cada app y durante cuánto tiempo. Eso también muestra aproximadamente cuándo duermes.</string>
+    <string name="adv_perms_install_name">Pueden instalar otras apps</string>
+    <string name="adv_perms_install_why">Sobre todo tiendas de apps, navegadores y gestores de archivos. Android suele preguntarte antes de cada instalación.</string>
+    <string name="adv_perms_settings_name">Pueden cambiar los ajustes del sistema</string>
+    <string name="adv_perms_settings_why">Por ejemplo, el brillo, el tiempo de espera de la pantalla y el tono de llamada, pero no tus ajustes de seguridad.</string>
+    <string name="adv_perms_battery_name">Pueden funcionar sin límites de batería</string>
+    <string name="adv_perms_battery_why">Android frena la mayoría de las apps mientras no usas tu %1$s, pero no estas.</string>
+    <string name="adv_perms_overlay_label">Mostrarse sobre otras apps</string>
+    <string name="adv_perms_files_label">Todos los archivos</string>
+    <string name="adv_perms_usage_label">Uso de apps</string>
+    <string name="adv_perms_install_label">Instalar apps</string>
+    <string name="adv_perms_settings_label">Ajustes del sistema</string>
 </resources>

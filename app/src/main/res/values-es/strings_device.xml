@@ -154,6 +154,10 @@
     <string name="dev_settings_dnd_priority_value">Solo prioritarias</string>
     <string name="dev_settings_dnd_alarms_value">Solo alarmas</string>
     <string name="dev_settings_dnd_silence_value">Silencio total</string>
+    <string name="dev_settings_alarm_name">Próxima alarma</string>
+    <string name="dev_settings_alarm_why">Cualquier app puede consultar cuándo suena tu próxima alarma y qué app la ha puesto. Eso suele delatar a qué hora te levantas.</string>
+    <string name="dev_settings_alarm_time_label">Suena</string>
+    <string name="dev_settings_alarm_app_label">Puesta por</string>
 
     <string name="dev_settings_dark_name">Tema oscuro</string>
     <string name="dev_settings_dark_why">Si tu %1$s usa el tema oscuro.</string>

@@ -89,4 +89,21 @@
     <string name="adv_perms_microphone_label">Micro</string>
     <string name="adv_perms_sms_label">SMS</string>
     <string name="adv_perms_calls_label">Journal d\'appels</string>
+    <string name="adv_perms_overlay_name">Peuvent s\'afficher par-dessus d\'autres applications</string>
+    <string name="adv_perms_overlay_why">Les bulles de discussion et les applications qui assombrissent l\'écran s\'en servent. Les applications frauduleuses l\'utilisent pour recouvrir une vraie page de connexion par une fausse.</string>
+    <string name="adv_perms_files_name">Peuvent ouvrir tous vos fichiers</string>
+    <string name="adv_perms_files_why">Tous les documents, téléchargements et photos du stockage partagé, pas seulement ceux que vous choisissez. À part les gestionnaires de fichiers et les applications de sauvegarde, peu d\'applications en ont besoin.</string>
+    <string name="adv_perms_usage_name">Peuvent voir quelles applications vous utilisez</string>
+    <string name="adv_perms_usage_why">Quand vous ouvrez chaque application et pendant combien de temps. Cela montre aussi à peu près quand vous dormez.</string>
+    <string name="adv_perms_install_name">Peuvent installer d\'autres applications</string>
+    <string name="adv_perms_install_why">Surtout des boutiques d\'applications, des navigateurs et des gestionnaires de fichiers. En général, Android vous demande votre accord avant chaque installation.</string>
+    <string name="adv_perms_settings_name">Peuvent modifier les paramètres système</string>
+    <string name="adv_perms_settings_why">Par exemple la luminosité, la mise en veille de l\'écran et la sonnerie, mais pas vos paramètres de sécurité.</string>
+    <string name="adv_perms_battery_name">Peuvent fonctionner sans limite de batterie</string>
+    <string name="adv_perms_battery_why">Android freine la plupart des applications quand vous n\'utilisez pas votre %1$s, mais pas celles-ci.</string>
+    <string name="adv_perms_overlay_label">Superposition</string>
+    <string name="adv_perms_files_label">Tous les fichiers</string>
+    <string name="adv_perms_usage_label">Utilisation des applications</string>
+    <string name="adv_perms_install_label">Installation d\'applications</string>
+    <string name="adv_perms_settings_label">Paramètres système</string>
 </resources>

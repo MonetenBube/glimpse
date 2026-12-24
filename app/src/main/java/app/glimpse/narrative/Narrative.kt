@@ -290,7 +290,8 @@ object Narrative {
     }
 
     private fun clipboard(ctx: Context): NarrativeItem? {
-        val desc = ctx.getSystemService(ClipboardManager::class.java).primaryClipDescription ?: return null
+        // From the application context, for Android 8. See GlimpseApplication.
+        val desc = ctx.applicationContext.getSystemService(ClipboardManager::class.java).primaryClipDescription ?: return null
         val ts = desc.timestamp.takeIf { it > 0 } ?: return null
         val sensitive = Build.VERSION.SDK_INT >= 33 && desc.extras?.getBoolean(ClipDescription.EXTRA_IS_SENSITIVE) == true
         return NarrativeItem(
